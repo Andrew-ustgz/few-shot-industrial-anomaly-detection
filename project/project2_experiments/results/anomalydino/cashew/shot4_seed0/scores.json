@@ -1,0 +1,1532 @@
+[
+  {
+    "image": "cashew/test/bad/000.JPG",
+    "kind": "bad",
+    "label": 1,
+    "score": 0.1687218278646469,
+    "map": "anomaly_maps/seed=0/cashew/test/bad/000.npy",
+    "cached_pipeline_seconds": 0.03520917892456055,
+    "prediction": "OK"
+  },
+  {
+    "image": "cashew/test/bad/001.JPG",
+    "kind": "bad",
+    "label": 1,
+    "score": 0.18002421259880066,
+    "map": "anomaly_maps/seed=0/cashew/test/bad/001.npy",
+    "cached_pipeline_seconds": 0.03477311134338379,
+    "prediction": "OK"
+  },
+  {
+    "image": "cashew/test/bad/002.JPG",
+    "kind": "bad",
+    "label": 1,
+    "score": 0.17279886901378633,
+    "map": "anomaly_maps/seed=0/cashew/test/bad/002.npy",
+    "cached_pipeline_seconds": 0.03505253791809082,
+    "prediction": "OK"
+  },
+  {
+    "image": "cashew/test/bad/003.JPG",
+    "kind": "bad",
+    "label": 1,
+    "score": 0.1553624838590622,
+    "map": "anomaly_maps/seed=0/cashew/test/bad/003.npy",
+    "cached_pipeline_seconds": 0.03512167930603027,
+    "prediction": "OK"
+  },
+  {
+    "image": "cashew/test/bad/004.JPG",
+    "kind": "bad",
+    "label": 1,
+    "score": 0.19030533134937286,
+    "map": "anomaly_maps/seed=0/cashew/test/bad/004.npy",
+    "cached_pipeline_seconds": 0.03502058982849121,
+    "prediction": "NG"
+  },
+  {
+    "image": "cashew/test/bad/005.JPG",
+    "kind": "bad",
+    "label": 1,
+    "score": 0.20201772451400757,
+    "map": "anomaly_maps/seed=0/cashew/test/bad/005.npy",
+    "cached_pipeline_seconds": 0.035150766372680664,
+    "prediction": "NG"
+  },
+  {
+    "image": "cashew/test/bad/006.JPG",
+    "kind": "bad",
+    "label": 1,
+    "score": 0.20829948484897615,
+    "map": "anomaly_maps/seed=0/cashew/test/bad/006.npy",
+    "cached_pipeline_seconds": 0.03473544120788574,
+    "prediction": "NG"
+  },
+  {
+    "image": "cashew/test/bad/007.JPG",
+    "kind": "bad",
+    "label": 1,
+    "score": 0.16430397629737853,
+    "map": "anomaly_maps/seed=0/cashew/test/bad/007.npy",
+    "cached_pipeline_seconds": 0.0348050594329834,
+    "prediction": "OK"
+  },
+  {
+    "image": "cashew/test/bad/008.JPG",
+    "kind": "bad",
+    "label": 1,
+    "score": 0.15620197653770446,
+    "map": "anomaly_maps/seed=0/cashew/test/bad/008.npy",
+    "cached_pipeline_seconds": 0.03486061096191406,
+    "prediction": "OK"
+  },
+  {
+    "image": "cashew/test/bad/009.JPG",
+    "kind": "bad",
+    "label": 1,
+    "score": 0.1798170030117035,
+    "map": "anomaly_maps/seed=0/cashew/test/bad/009.npy",
+    "cached_pipeline_seconds": 0.03505825996398926,
+    "prediction": "OK"
+  },
+  {
+    "image": "cashew/test/bad/010.JPG",
+    "kind": "bad",
+    "label": 1,
+    "score": 0.16485070884227754,
+    "map": "anomaly_maps/seed=0/cashew/test/bad/010.npy",
+    "cached_pipeline_seconds": 0.03522539138793945,
+    "prediction": "OK"
+  },
+  {
+    "image": "cashew/test/bad/011.JPG",
+    "kind": "bad",
+    "label": 1,
+    "score": 0.21848138570785522,
+    "map": "anomaly_maps/seed=0/cashew/test/bad/011.npy",
+    "cached_pipeline_seconds": 0.03514981269836426,
+    "prediction": "NG"
+  },
+  {
+    "image": "cashew/test/bad/012.JPG",
+    "kind": "bad",
+    "label": 1,
+    "score": 0.2713931202888489,
+    "map": "anomaly_maps/seed=0/cashew/test/bad/012.npy",
+    "cached_pipeline_seconds": 0.035025835037231445,
+    "prediction": "NG"
+  },
+  {
+    "image": "cashew/test/bad/013.JPG",
+    "kind": "bad",
+    "label": 1,
+    "score": 0.19580593705177307,
+    "map": "anomaly_maps/seed=0/cashew/test/bad/013.npy",
+    "cached_pipeline_seconds": 0.03601956367492676,
+    "prediction": "NG"
+  },
+  {
+    "image": "cashew/test/bad/014.JPG",
+    "kind": "bad",
+    "label": 1,
+    "score": 0.27042476534843446,
+    "map": "anomaly_maps/seed=0/cashew/test/bad/014.npy",
+    "cached_pipeline_seconds": 0.035334110260009766,
+    "prediction": "NG"
+  },
+  {
+    "image": "cashew/test/bad/015.JPG",
+    "kind": "bad",
+    "label": 1,
+    "score": 0.19782380759716034,
+    "map": "anomaly_maps/seed=0/cashew/test/bad/015.npy",
+    "cached_pipeline_seconds": 0.03551125526428223,
+    "prediction": "NG"
+  },
+  {
+    "image": "cashew/test/bad/016.JPG",
+    "kind": "bad",
+    "label": 1,
+    "score": 0.2208690196275711,
+    "map": "anomaly_maps/seed=0/cashew/test/bad/016.npy",
+    "cached_pipeline_seconds": 0.03559994697570801,
+    "prediction": "NG"
+  },
+  {
+    "image": "cashew/test/bad/017.JPG",
+    "kind": "bad",
+    "label": 1,
+    "score": 0.2790329337120056,
+    "map": "anomaly_maps/seed=0/cashew/test/bad/017.npy",
+    "cached_pipeline_seconds": 0.035295963287353516,
+    "prediction": "NG"
+  },
+  {
+    "image": "cashew/test/bad/018.JPG",
+    "kind": "bad",
+    "label": 1,
+    "score": 0.26157824099063876,
+    "map": "anomaly_maps/seed=0/cashew/test/bad/018.npy",
+    "cached_pipeline_seconds": 0.03562140464782715,
+    "prediction": "NG"
+  },
+  {
+    "image": "cashew/test/bad/019.JPG",
+    "kind": "bad",
+    "label": 1,
+    "score": 0.23725743889808654,
+    "map": "anomaly_maps/seed=0/cashew/test/bad/019.npy",
+    "cached_pipeline_seconds": 0.03563570976257324,
+    "prediction": "NG"
+  },
+  {
+    "image": "cashew/test/bad/020.JPG",
+    "kind": "bad",
+    "label": 1,
+    "score": 0.26606312990188596,
+    "map": "anomaly_maps/seed=0/cashew/test/bad/020.npy",
+    "cached_pipeline_seconds": 0.03589606285095215,
+    "prediction": "NG"
+  },
+  {
+    "image": "cashew/test/bad/021.JPG",
+    "kind": "bad",
+    "label": 1,
+    "score": 0.20099671185016632,
+    "map": "anomaly_maps/seed=0/cashew/test/bad/021.npy",
+    "cached_pipeline_seconds": 0.036116838455200195,
+    "prediction": "NG"
+  },
+  {
+    "image": "cashew/test/bad/022.JPG",
+    "kind": "bad",
+    "label": 1,
+    "score": 0.2115871012210846,
+    "map": "anomaly_maps/seed=0/cashew/test/bad/022.npy",
+    "cached_pipeline_seconds": 0.03478217124938965,
+    "prediction": "NG"
+  },
+  {
+    "image": "cashew/test/bad/023.JPG",
+    "kind": "bad",
+    "label": 1,
+    "score": 0.22887981832027435,
+    "map": "anomaly_maps/seed=0/cashew/test/bad/023.npy",
+    "cached_pipeline_seconds": 0.0353548526763916,
+    "prediction": "NG"
+  },
+  {
+    "image": "cashew/test/bad/024.JPG",
+    "kind": "bad",
+    "label": 1,
+    "score": 0.2308993548154831,
+    "map": "anomaly_maps/seed=0/cashew/test/bad/024.npy",
+    "cached_pipeline_seconds": 0.03524589538574219,
+    "prediction": "NG"
+  },
+  {
+    "image": "cashew/test/bad/025.JPG",
+    "kind": "bad",
+    "label": 1,
+    "score": 0.28204032182693484,
+    "map": "anomaly_maps/seed=0/cashew/test/bad/025.npy",
+    "cached_pipeline_seconds": 0.03530287742614746,
+    "prediction": "NG"
+  },
+  {
+    "image": "cashew/test/bad/026.JPG",
+    "kind": "bad",
+    "label": 1,
+    "score": 0.28837850689888,
+    "map": "anomaly_maps/seed=0/cashew/test/bad/026.npy",
+    "cached_pipeline_seconds": 0.03568291664123535,
+    "prediction": "NG"
+  },
+  {
+    "image": "cashew/test/bad/027.JPG",
+    "kind": "bad",
+    "label": 1,
+    "score": 0.29178606271743773,
+    "map": "anomaly_maps/seed=0/cashew/test/bad/027.npy",
+    "cached_pipeline_seconds": 0.035446882247924805,
+    "prediction": "NG"
+  },
+  {
+    "image": "cashew/test/bad/028.JPG",
+    "kind": "bad",
+    "label": 1,
+    "score": 0.25718494951725007,
+    "map": "anomaly_maps/seed=0/cashew/test/bad/028.npy",
+    "cached_pipeline_seconds": 0.03517270088195801,
+    "prediction": "NG"
+  },
+  {
+    "image": "cashew/test/bad/029.JPG",
+    "kind": "bad",
+    "label": 1,
+    "score": 0.23426296412944794,
+    "map": "anomaly_maps/seed=0/cashew/test/bad/029.npy",
+    "cached_pipeline_seconds": 0.035300493240356445,
+    "prediction": "NG"
+  },
+  {
+    "image": "cashew/test/bad/030.JPG",
+    "kind": "bad",
+    "label": 1,
+    "score": 0.32404262125492095,
+    "map": "anomaly_maps/seed=0/cashew/test/bad/030.npy",
+    "cached_pipeline_seconds": 0.035347700119018555,
+    "prediction": "NG"
+  },
+  {
+    "image": "cashew/test/bad/031.JPG",
+    "kind": "bad",
+    "label": 1,
+    "score": 0.343723925948143,
+    "map": "anomaly_maps/seed=0/cashew/test/bad/031.npy",
+    "cached_pipeline_seconds": 0.03485226631164551,
+    "prediction": "NG"
+  },
+  {
+    "image": "cashew/test/bad/032.JPG",
+    "kind": "bad",
+    "label": 1,
+    "score": 0.3268714636564255,
+    "map": "anomaly_maps/seed=0/cashew/test/bad/032.npy",
+    "cached_pipeline_seconds": 0.03527402877807617,
+    "prediction": "NG"
+  },
+  {
+    "image": "cashew/test/bad/033.JPG",
+    "kind": "bad",
+    "label": 1,
+    "score": 0.3328496962785721,
+    "map": "anomaly_maps/seed=0/cashew/test/bad/033.npy",
+    "cached_pipeline_seconds": 0.035683631896972656,
+    "prediction": "NG"
+  },
+  {
+    "image": "cashew/test/bad/034.JPG",
+    "kind": "bad",
+    "label": 1,
+    "score": 0.32209140360355376,
+    "map": "anomaly_maps/seed=0/cashew/test/bad/034.npy",
+    "cached_pipeline_seconds": 0.035360097885131836,
+    "prediction": "NG"
+  },
+  {
+    "image": "cashew/test/bad/035.JPG",
+    "kind": "bad",
+    "label": 1,
+    "score": 0.3611483871936798,
+    "map": "anomaly_maps/seed=0/cashew/test/bad/035.npy",
+    "cached_pipeline_seconds": 0.035457611083984375,
+    "prediction": "NG"
+  },
+  {
+    "image": "cashew/test/bad/036.JPG",
+    "kind": "bad",
+    "label": 1,
+    "score": 0.33260869681835176,
+    "map": "anomaly_maps/seed=0/cashew/test/bad/036.npy",
+    "cached_pipeline_seconds": 0.03509235382080078,
+    "prediction": "NG"
+  },
+  {
+    "image": "cashew/test/bad/037.JPG",
+    "kind": "bad",
+    "label": 1,
+    "score": 0.33259413838386537,
+    "map": "anomaly_maps/seed=0/cashew/test/bad/037.npy",
+    "cached_pipeline_seconds": 0.03545117378234863,
+    "prediction": "NG"
+  },
+  {
+    "image": "cashew/test/bad/038.JPG",
+    "kind": "bad",
+    "label": 1,
+    "score": 0.3158560931682587,
+    "map": "anomaly_maps/seed=0/cashew/test/bad/038.npy",
+    "cached_pipeline_seconds": 0.0354456901550293,
+    "prediction": "NG"
+  },
+  {
+    "image": "cashew/test/bad/039.JPG",
+    "kind": "bad",
+    "label": 1,
+    "score": 0.3109063237905502,
+    "map": "anomaly_maps/seed=0/cashew/test/bad/039.npy",
+    "cached_pipeline_seconds": 0.035578012466430664,
+    "prediction": "NG"
+  },
+  {
+    "image": "cashew/test/bad/040.JPG",
+    "kind": "bad",
+    "label": 1,
+    "score": 0.29888389706611634,
+    "map": "anomaly_maps/seed=0/cashew/test/bad/040.npy",
+    "cached_pipeline_seconds": 0.03543877601623535,
+    "prediction": "NG"
+  },
+  {
+    "image": "cashew/test/bad/041.JPG",
+    "kind": "bad",
+    "label": 1,
+    "score": 0.315520116686821,
+    "map": "anomaly_maps/seed=0/cashew/test/bad/041.npy",
+    "cached_pipeline_seconds": 0.03564858436584473,
+    "prediction": "NG"
+  },
+  {
+    "image": "cashew/test/bad/042.JPG",
+    "kind": "bad",
+    "label": 1,
+    "score": 0.248131063580513,
+    "map": "anomaly_maps/seed=0/cashew/test/bad/042.npy",
+    "cached_pipeline_seconds": 0.03538775444030762,
+    "prediction": "NG"
+  },
+  {
+    "image": "cashew/test/bad/043.JPG",
+    "kind": "bad",
+    "label": 1,
+    "score": 0.2747896909713745,
+    "map": "anomaly_maps/seed=0/cashew/test/bad/043.npy",
+    "cached_pipeline_seconds": 0.03521013259887695,
+    "prediction": "NG"
+  },
+  {
+    "image": "cashew/test/bad/044.JPG",
+    "kind": "bad",
+    "label": 1,
+    "score": 0.17744521498680116,
+    "map": "anomaly_maps/seed=0/cashew/test/bad/044.npy",
+    "cached_pipeline_seconds": 0.035017967224121094,
+    "prediction": "OK"
+  },
+  {
+    "image": "cashew/test/bad/045.JPG",
+    "kind": "bad",
+    "label": 1,
+    "score": 0.14929444193840027,
+    "map": "anomaly_maps/seed=0/cashew/test/bad/045.npy",
+    "cached_pipeline_seconds": 0.03561806678771973,
+    "prediction": "OK"
+  },
+  {
+    "image": "cashew/test/bad/046.JPG",
+    "kind": "bad",
+    "label": 1,
+    "score": 0.17745503187179565,
+    "map": "anomaly_maps/seed=0/cashew/test/bad/046.npy",
+    "cached_pipeline_seconds": 0.03555774688720703,
+    "prediction": "OK"
+  },
+  {
+    "image": "cashew/test/bad/047.JPG",
+    "kind": "bad",
+    "label": 1,
+    "score": 0.18690744936466216,
+    "map": "anomaly_maps/seed=0/cashew/test/bad/047.npy",
+    "cached_pipeline_seconds": 0.034958600997924805,
+    "prediction": "NG"
+  },
+  {
+    "image": "cashew/test/bad/048.JPG",
+    "kind": "bad",
+    "label": 1,
+    "score": 0.15439042150974275,
+    "map": "anomaly_maps/seed=0/cashew/test/bad/048.npy",
+    "cached_pipeline_seconds": 0.03497815132141113,
+    "prediction": "OK"
+  },
+  {
+    "image": "cashew/test/bad/049.JPG",
+    "kind": "bad",
+    "label": 1,
+    "score": 0.15440955758094788,
+    "map": "anomaly_maps/seed=0/cashew/test/bad/049.npy",
+    "cached_pipeline_seconds": 0.03518414497375488,
+    "prediction": "OK"
+  },
+  {
+    "image": "cashew/test/bad/050.JPG",
+    "kind": "bad",
+    "label": 1,
+    "score": 0.17931526899337769,
+    "map": "anomaly_maps/seed=0/cashew/test/bad/050.npy",
+    "cached_pipeline_seconds": 0.03519392013549805,
+    "prediction": "OK"
+  },
+  {
+    "image": "cashew/test/bad/051.JPG",
+    "kind": "bad",
+    "label": 1,
+    "score": 0.12980729341506958,
+    "map": "anomaly_maps/seed=0/cashew/test/bad/051.npy",
+    "cached_pipeline_seconds": 0.035454750061035156,
+    "prediction": "OK"
+  },
+  {
+    "image": "cashew/test/bad/052.JPG",
+    "kind": "bad",
+    "label": 1,
+    "score": 0.13484349846839905,
+    "map": "anomaly_maps/seed=0/cashew/test/bad/052.npy",
+    "cached_pipeline_seconds": 0.03577876091003418,
+    "prediction": "OK"
+  },
+  {
+    "image": "cashew/test/bad/053.JPG",
+    "kind": "bad",
+    "label": 1,
+    "score": 0.1725737452507019,
+    "map": "anomaly_maps/seed=0/cashew/test/bad/053.npy",
+    "cached_pipeline_seconds": 0.0352482795715332,
+    "prediction": "OK"
+  },
+  {
+    "image": "cashew/test/bad/054.JPG",
+    "kind": "bad",
+    "label": 1,
+    "score": 0.17309891283512116,
+    "map": "anomaly_maps/seed=0/cashew/test/bad/054.npy",
+    "cached_pipeline_seconds": 0.03528022766113281,
+    "prediction": "OK"
+  },
+  {
+    "image": "cashew/test/bad/055.JPG",
+    "kind": "bad",
+    "label": 1,
+    "score": 0.1446818083524704,
+    "map": "anomaly_maps/seed=0/cashew/test/bad/055.npy",
+    "cached_pipeline_seconds": 0.03536844253540039,
+    "prediction": "OK"
+  },
+  {
+    "image": "cashew/test/bad/056.JPG",
+    "kind": "bad",
+    "label": 1,
+    "score": 0.13995172679424286,
+    "map": "anomaly_maps/seed=0/cashew/test/bad/056.npy",
+    "cached_pipeline_seconds": 0.03501772880554199,
+    "prediction": "OK"
+  },
+  {
+    "image": "cashew/test/bad/057.JPG",
+    "kind": "bad",
+    "label": 1,
+    "score": 0.21787459254264832,
+    "map": "anomaly_maps/seed=0/cashew/test/bad/057.npy",
+    "cached_pipeline_seconds": 0.03506875038146973,
+    "prediction": "NG"
+  },
+  {
+    "image": "cashew/test/bad/058.JPG",
+    "kind": "bad",
+    "label": 1,
+    "score": 0.177582049369812,
+    "map": "anomaly_maps/seed=0/cashew/test/bad/058.npy",
+    "cached_pipeline_seconds": 0.03584790229797363,
+    "prediction": "OK"
+  },
+  {
+    "image": "cashew/test/bad/059.JPG",
+    "kind": "bad",
+    "label": 1,
+    "score": 0.17367101311683655,
+    "map": "anomaly_maps/seed=0/cashew/test/bad/059.npy",
+    "cached_pipeline_seconds": 0.03559160232543945,
+    "prediction": "OK"
+  },
+  {
+    "image": "cashew/test/bad/060.JPG",
+    "kind": "bad",
+    "label": 1,
+    "score": 0.1954248547554016,
+    "map": "anomaly_maps/seed=0/cashew/test/bad/060.npy",
+    "cached_pipeline_seconds": 0.03525805473327637,
+    "prediction": "NG"
+  },
+  {
+    "image": "cashew/test/bad/061.JPG",
+    "kind": "bad",
+    "label": 1,
+    "score": 0.1614695519208908,
+    "map": "anomaly_maps/seed=0/cashew/test/bad/061.npy",
+    "cached_pipeline_seconds": 0.036017656326293945,
+    "prediction": "OK"
+  },
+  {
+    "image": "cashew/test/bad/062.JPG",
+    "kind": "bad",
+    "label": 1,
+    "score": 0.1761377274990082,
+    "map": "anomaly_maps/seed=0/cashew/test/bad/062.npy",
+    "cached_pipeline_seconds": 0.035189151763916016,
+    "prediction": "OK"
+  },
+  {
+    "image": "cashew/test/bad/063.JPG",
+    "kind": "bad",
+    "label": 1,
+    "score": 0.1242527574300766,
+    "map": "anomaly_maps/seed=0/cashew/test/bad/063.npy",
+    "cached_pipeline_seconds": 0.035208702087402344,
+    "prediction": "OK"
+  },
+  {
+    "image": "cashew/test/bad/064.JPG",
+    "kind": "bad",
+    "label": 1,
+    "score": 0.1758039563894272,
+    "map": "anomaly_maps/seed=0/cashew/test/bad/064.npy",
+    "cached_pipeline_seconds": 0.03403425216674805,
+    "prediction": "OK"
+  },
+  {
+    "image": "cashew/test/bad/065.JPG",
+    "kind": "bad",
+    "label": 1,
+    "score": 0.2134444773197174,
+    "map": "anomaly_maps/seed=0/cashew/test/bad/065.npy",
+    "cached_pipeline_seconds": 0.035433053970336914,
+    "prediction": "NG"
+  },
+  {
+    "image": "cashew/test/bad/066.JPG",
+    "kind": "bad",
+    "label": 1,
+    "score": 0.15291885137557984,
+    "map": "anomaly_maps/seed=0/cashew/test/bad/066.npy",
+    "cached_pipeline_seconds": 0.03622841835021973,
+    "prediction": "OK"
+  },
+  {
+    "image": "cashew/test/bad/067.JPG",
+    "kind": "bad",
+    "label": 1,
+    "score": 0.132497900724411,
+    "map": "anomaly_maps/seed=0/cashew/test/bad/067.npy",
+    "cached_pipeline_seconds": 0.03441977500915527,
+    "prediction": "OK"
+  },
+  {
+    "image": "cashew/test/bad/068.JPG",
+    "kind": "bad",
+    "label": 1,
+    "score": 0.1643461048603058,
+    "map": "anomaly_maps/seed=0/cashew/test/bad/068.npy",
+    "cached_pipeline_seconds": 0.03571462631225586,
+    "prediction": "OK"
+  },
+  {
+    "image": "cashew/test/bad/069.JPG",
+    "kind": "bad",
+    "label": 1,
+    "score": 0.15023221969604492,
+    "map": "anomaly_maps/seed=0/cashew/test/bad/069.npy",
+    "cached_pipeline_seconds": 0.03551745414733887,
+    "prediction": "OK"
+  },
+  {
+    "image": "cashew/test/bad/070.JPG",
+    "kind": "bad",
+    "label": 1,
+    "score": 0.17304205596446992,
+    "map": "anomaly_maps/seed=0/cashew/test/bad/070.npy",
+    "cached_pipeline_seconds": 0.035658836364746094,
+    "prediction": "OK"
+  },
+  {
+    "image": "cashew/test/bad/071.JPG",
+    "kind": "bad",
+    "label": 1,
+    "score": 0.1415714740753174,
+    "map": "anomaly_maps/seed=0/cashew/test/bad/071.npy",
+    "cached_pipeline_seconds": 0.03574943542480469,
+    "prediction": "OK"
+  },
+  {
+    "image": "cashew/test/bad/072.JPG",
+    "kind": "bad",
+    "label": 1,
+    "score": 0.22144795060157776,
+    "map": "anomaly_maps/seed=0/cashew/test/bad/072.npy",
+    "cached_pipeline_seconds": 0.03570437431335449,
+    "prediction": "NG"
+  },
+  {
+    "image": "cashew/test/bad/073.JPG",
+    "kind": "bad",
+    "label": 1,
+    "score": 0.15248088538646698,
+    "map": "anomaly_maps/seed=0/cashew/test/bad/073.npy",
+    "cached_pipeline_seconds": 0.03592538833618164,
+    "prediction": "OK"
+  },
+  {
+    "image": "cashew/test/bad/074.JPG",
+    "kind": "bad",
+    "label": 1,
+    "score": 0.180553537607193,
+    "map": "anomaly_maps/seed=0/cashew/test/bad/074.npy",
+    "cached_pipeline_seconds": 0.03525090217590332,
+    "prediction": "OK"
+  },
+  {
+    "image": "cashew/test/bad/075.JPG",
+    "kind": "bad",
+    "label": 1,
+    "score": 0.13118549883365632,
+    "map": "anomaly_maps/seed=0/cashew/test/bad/075.npy",
+    "cached_pipeline_seconds": 0.03584885597229004,
+    "prediction": "OK"
+  },
+  {
+    "image": "cashew/test/bad/076.JPG",
+    "kind": "bad",
+    "label": 1,
+    "score": 0.19303592741489412,
+    "map": "anomaly_maps/seed=0/cashew/test/bad/076.npy",
+    "cached_pipeline_seconds": 0.03565835952758789,
+    "prediction": "NG"
+  },
+  {
+    "image": "cashew/test/bad/077.JPG",
+    "kind": "bad",
+    "label": 1,
+    "score": 0.1630482941865921,
+    "map": "anomaly_maps/seed=0/cashew/test/bad/077.npy",
+    "cached_pipeline_seconds": 0.03523564338684082,
+    "prediction": "OK"
+  },
+  {
+    "image": "cashew/test/bad/078.JPG",
+    "kind": "bad",
+    "label": 1,
+    "score": 0.24445491433143615,
+    "map": "anomaly_maps/seed=0/cashew/test/bad/078.npy",
+    "cached_pipeline_seconds": 0.035120487213134766,
+    "prediction": "NG"
+  },
+  {
+    "image": "cashew/test/bad/079.JPG",
+    "kind": "bad",
+    "label": 1,
+    "score": 0.3167788565158844,
+    "map": "anomaly_maps/seed=0/cashew/test/bad/079.npy",
+    "cached_pipeline_seconds": 0.03515219688415527,
+    "prediction": "NG"
+  },
+  {
+    "image": "cashew/test/bad/080.JPG",
+    "kind": "bad",
+    "label": 1,
+    "score": 0.2056576132774353,
+    "map": "anomaly_maps/seed=0/cashew/test/bad/080.npy",
+    "cached_pipeline_seconds": 0.03512716293334961,
+    "prediction": "NG"
+  },
+  {
+    "image": "cashew/test/bad/081.JPG",
+    "kind": "bad",
+    "label": 1,
+    "score": 0.23329109847545623,
+    "map": "anomaly_maps/seed=0/cashew/test/bad/081.npy",
+    "cached_pipeline_seconds": 0.035489797592163086,
+    "prediction": "NG"
+  },
+  {
+    "image": "cashew/test/bad/082.JPG",
+    "kind": "bad",
+    "label": 1,
+    "score": 0.22442705035209656,
+    "map": "anomaly_maps/seed=0/cashew/test/bad/082.npy",
+    "cached_pipeline_seconds": 0.03460550308227539,
+    "prediction": "NG"
+  },
+  {
+    "image": "cashew/test/bad/083.JPG",
+    "kind": "bad",
+    "label": 1,
+    "score": 0.25223602056503297,
+    "map": "anomaly_maps/seed=0/cashew/test/bad/083.npy",
+    "cached_pipeline_seconds": 0.034811973571777344,
+    "prediction": "NG"
+  },
+  {
+    "image": "cashew/test/bad/084.JPG",
+    "kind": "bad",
+    "label": 1,
+    "score": 0.23199320137500762,
+    "map": "anomaly_maps/seed=0/cashew/test/bad/084.npy",
+    "cached_pipeline_seconds": 0.03535604476928711,
+    "prediction": "NG"
+  },
+  {
+    "image": "cashew/test/bad/085.JPG",
+    "kind": "bad",
+    "label": 1,
+    "score": 0.2445136457681656,
+    "map": "anomaly_maps/seed=0/cashew/test/bad/085.npy",
+    "cached_pipeline_seconds": 0.03930497169494629,
+    "prediction": "NG"
+  },
+  {
+    "image": "cashew/test/bad/086.JPG",
+    "kind": "bad",
+    "label": 1,
+    "score": 0.1980488121509552,
+    "map": "anomaly_maps/seed=0/cashew/test/bad/086.npy",
+    "cached_pipeline_seconds": 0.04747748374938965,
+    "prediction": "NG"
+  },
+  {
+    "image": "cashew/test/bad/087.JPG",
+    "kind": "bad",
+    "label": 1,
+    "score": 0.20135340690612794,
+    "map": "anomaly_maps/seed=0/cashew/test/bad/087.npy",
+    "cached_pipeline_seconds": 0.053267478942871094,
+    "prediction": "NG"
+  },
+  {
+    "image": "cashew/test/bad/088.JPG",
+    "kind": "bad",
+    "label": 1,
+    "score": 0.17673712074756623,
+    "map": "anomaly_maps/seed=0/cashew/test/bad/088.npy",
+    "cached_pipeline_seconds": 0.05383753776550293,
+    "prediction": "OK"
+  },
+  {
+    "image": "cashew/test/bad/089.JPG",
+    "kind": "bad",
+    "label": 1,
+    "score": 0.21700461208820343,
+    "map": "anomaly_maps/seed=0/cashew/test/bad/089.npy",
+    "cached_pipeline_seconds": 0.053427696228027344,
+    "prediction": "NG"
+  },
+  {
+    "image": "cashew/test/bad/090.JPG",
+    "kind": "bad",
+    "label": 1,
+    "score": 0.1890438973903656,
+    "map": "anomaly_maps/seed=0/cashew/test/bad/090.npy",
+    "cached_pipeline_seconds": 0.05444955825805664,
+    "prediction": "NG"
+  },
+  {
+    "image": "cashew/test/bad/091.JPG",
+    "kind": "bad",
+    "label": 1,
+    "score": 0.2738248735666275,
+    "map": "anomaly_maps/seed=0/cashew/test/bad/091.npy",
+    "cached_pipeline_seconds": 0.05339789390563965,
+    "prediction": "NG"
+  },
+  {
+    "image": "cashew/test/bad/092.JPG",
+    "kind": "bad",
+    "label": 1,
+    "score": 0.23442292213439941,
+    "map": "anomaly_maps/seed=0/cashew/test/bad/092.npy",
+    "cached_pipeline_seconds": 0.0538487434387207,
+    "prediction": "NG"
+  },
+  {
+    "image": "cashew/test/bad/093.JPG",
+    "kind": "bad",
+    "label": 1,
+    "score": 0.20695635676383972,
+    "map": "anomaly_maps/seed=0/cashew/test/bad/093.npy",
+    "cached_pipeline_seconds": 0.053110361099243164,
+    "prediction": "NG"
+  },
+  {
+    "image": "cashew/test/bad/094.JPG",
+    "kind": "bad",
+    "label": 1,
+    "score": 0.3643895655870438,
+    "map": "anomaly_maps/seed=0/cashew/test/bad/094.npy",
+    "cached_pipeline_seconds": 0.052735328674316406,
+    "prediction": "NG"
+  },
+  {
+    "image": "cashew/test/bad/095.JPG",
+    "kind": "bad",
+    "label": 1,
+    "score": 0.3861246705055237,
+    "map": "anomaly_maps/seed=0/cashew/test/bad/095.npy",
+    "cached_pipeline_seconds": 0.05251812934875488,
+    "prediction": "NG"
+  },
+  {
+    "image": "cashew/test/bad/096.JPG",
+    "kind": "bad",
+    "label": 1,
+    "score": 0.295118460059166,
+    "map": "anomaly_maps/seed=0/cashew/test/bad/096.npy",
+    "cached_pipeline_seconds": 0.05267667770385742,
+    "prediction": "NG"
+  },
+  {
+    "image": "cashew/test/bad/097.JPG",
+    "kind": "bad",
+    "label": 1,
+    "score": 0.38016706705093384,
+    "map": "anomaly_maps/seed=0/cashew/test/bad/097.npy",
+    "cached_pipeline_seconds": 0.053252458572387695,
+    "prediction": "NG"
+  },
+  {
+    "image": "cashew/test/bad/098.JPG",
+    "kind": "bad",
+    "label": 1,
+    "score": 0.35881451070308684,
+    "map": "anomaly_maps/seed=0/cashew/test/bad/098.npy",
+    "cached_pipeline_seconds": 0.05225539207458496,
+    "prediction": "NG"
+  },
+  {
+    "image": "cashew/test/bad/099.JPG",
+    "kind": "bad",
+    "label": 1,
+    "score": 0.32449582815170286,
+    "map": "anomaly_maps/seed=0/cashew/test/bad/099.npy",
+    "cached_pipeline_seconds": 0.0518038272857666,
+    "prediction": "NG"
+  },
+  {
+    "image": "cashew/test/good/006.JPG",
+    "kind": "good",
+    "label": 0,
+    "score": 0.15171802639961243,
+    "map": "anomaly_maps/seed=0/cashew/test/good/006.npy",
+    "cached_pipeline_seconds": 0.0359039306640625,
+    "prediction": "OK"
+  },
+  {
+    "image": "cashew/test/good/012.JPG",
+    "kind": "good",
+    "label": 0,
+    "score": 0.1097392350435257,
+    "map": "anomaly_maps/seed=0/cashew/test/good/012.npy",
+    "cached_pipeline_seconds": 0.0351259708404541,
+    "prediction": "OK"
+  },
+  {
+    "image": "cashew/test/good/013.JPG",
+    "kind": "good",
+    "label": 0,
+    "score": 0.11550251841545105,
+    "map": "anomaly_maps/seed=0/cashew/test/good/013.npy",
+    "cached_pipeline_seconds": 0.03534674644470215,
+    "prediction": "OK"
+  },
+  {
+    "image": "cashew/test/good/023.JPG",
+    "kind": "good",
+    "label": 0,
+    "score": 0.14138731062412263,
+    "map": "anomaly_maps/seed=0/cashew/test/good/023.npy",
+    "cached_pipeline_seconds": 0.03488564491271973,
+    "prediction": "OK"
+  },
+  {
+    "image": "cashew/test/good/050.JPG",
+    "kind": "good",
+    "label": 0,
+    "score": 0.1253182202577591,
+    "map": "anomaly_maps/seed=0/cashew/test/good/050.npy",
+    "cached_pipeline_seconds": 0.034787654876708984,
+    "prediction": "OK"
+  },
+  {
+    "image": "cashew/test/good/084.JPG",
+    "kind": "good",
+    "label": 0,
+    "score": 0.12138035893440247,
+    "map": "anomaly_maps/seed=0/cashew/test/good/084.npy",
+    "cached_pipeline_seconds": 0.03488469123840332,
+    "prediction": "OK"
+  },
+  {
+    "image": "cashew/test/good/087.JPG",
+    "kind": "good",
+    "label": 0,
+    "score": 0.13062503635883332,
+    "map": "anomaly_maps/seed=0/cashew/test/good/087.npy",
+    "cached_pipeline_seconds": 0.034941673278808594,
+    "prediction": "OK"
+  },
+  {
+    "image": "cashew/test/good/089.JPG",
+    "kind": "good",
+    "label": 0,
+    "score": 0.12380906641483307,
+    "map": "anomaly_maps/seed=0/cashew/test/good/089.npy",
+    "cached_pipeline_seconds": 0.03463912010192871,
+    "prediction": "OK"
+  },
+  {
+    "image": "cashew/test/good/093.JPG",
+    "kind": "good",
+    "label": 0,
+    "score": 0.1393904745578766,
+    "map": "anomaly_maps/seed=0/cashew/test/good/093.npy",
+    "cached_pipeline_seconds": 0.0347750186920166,
+    "prediction": "OK"
+  },
+  {
+    "image": "cashew/test/good/098.JPG",
+    "kind": "good",
+    "label": 0,
+    "score": 0.15354008972644806,
+    "map": "anomaly_maps/seed=0/cashew/test/good/098.npy",
+    "cached_pipeline_seconds": 0.034741878509521484,
+    "prediction": "OK"
+  },
+  {
+    "image": "cashew/test/good/104.JPG",
+    "kind": "good",
+    "label": 0,
+    "score": 0.14984451234340668,
+    "map": "anomaly_maps/seed=0/cashew/test/good/104.npy",
+    "cached_pipeline_seconds": 0.03483271598815918,
+    "prediction": "OK"
+  },
+  {
+    "image": "cashew/test/good/130.JPG",
+    "kind": "good",
+    "label": 0,
+    "score": 0.14147992432117462,
+    "map": "anomaly_maps/seed=0/cashew/test/good/130.npy",
+    "cached_pipeline_seconds": 0.034554481506347656,
+    "prediction": "OK"
+  },
+  {
+    "image": "cashew/test/good/143.JPG",
+    "kind": "good",
+    "label": 0,
+    "score": 0.1387970745563507,
+    "map": "anomaly_maps/seed=0/cashew/test/good/143.npy",
+    "cached_pipeline_seconds": 0.03470468521118164,
+    "prediction": "OK"
+  },
+  {
+    "image": "cashew/test/good/148.JPG",
+    "kind": "good",
+    "label": 0,
+    "score": 0.1324737161397934,
+    "map": "anomaly_maps/seed=0/cashew/test/good/148.npy",
+    "cached_pipeline_seconds": 0.034917354583740234,
+    "prediction": "OK"
+  },
+  {
+    "image": "cashew/test/good/166.JPG",
+    "kind": "good",
+    "label": 0,
+    "score": 0.10885423421859741,
+    "map": "anomaly_maps/seed=0/cashew/test/good/166.npy",
+    "cached_pipeline_seconds": 0.03466796875,
+    "prediction": "OK"
+  },
+  {
+    "image": "cashew/test/good/181.JPG",
+    "kind": "good",
+    "label": 0,
+    "score": 0.12703332006931306,
+    "map": "anomaly_maps/seed=0/cashew/test/good/181.npy",
+    "cached_pipeline_seconds": 0.03500032424926758,
+    "prediction": "OK"
+  },
+  {
+    "image": "cashew/test/good/213.JPG",
+    "kind": "good",
+    "label": 0,
+    "score": 0.16064662635326385,
+    "map": "anomaly_maps/seed=0/cashew/test/good/213.npy",
+    "cached_pipeline_seconds": 0.03471851348876953,
+    "prediction": "OK"
+  },
+  {
+    "image": "cashew/test/good/228.JPG",
+    "kind": "good",
+    "label": 0,
+    "score": 0.10801987946033478,
+    "map": "anomaly_maps/seed=0/cashew/test/good/228.npy",
+    "cached_pipeline_seconds": 0.03469657897949219,
+    "prediction": "OK"
+  },
+  {
+    "image": "cashew/test/good/239.JPG",
+    "kind": "good",
+    "label": 0,
+    "score": 0.09977112114429473,
+    "map": "anomaly_maps/seed=0/cashew/test/good/239.npy",
+    "cached_pipeline_seconds": 0.03494739532470703,
+    "prediction": "OK"
+  },
+  {
+    "image": "cashew/test/good/244.JPG",
+    "kind": "good",
+    "label": 0,
+    "score": 0.12109862267971039,
+    "map": "anomaly_maps/seed=0/cashew/test/good/244.npy",
+    "cached_pipeline_seconds": 0.034578800201416016,
+    "prediction": "OK"
+  },
+  {
+    "image": "cashew/test/good/245.JPG",
+    "kind": "good",
+    "label": 0,
+    "score": 0.10245576202869415,
+    "map": "anomaly_maps/seed=0/cashew/test/good/245.npy",
+    "cached_pipeline_seconds": 0.03481435775756836,
+    "prediction": "OK"
+  },
+  {
+    "image": "cashew/test/good/260.JPG",
+    "kind": "good",
+    "label": 0,
+    "score": 0.13133203685283662,
+    "map": "anomaly_maps/seed=0/cashew/test/good/260.npy",
+    "cached_pipeline_seconds": 0.03497457504272461,
+    "prediction": "OK"
+  },
+  {
+    "image": "cashew/test/good/272.JPG",
+    "kind": "good",
+    "label": 0,
+    "score": 0.1649802565574646,
+    "map": "anomaly_maps/seed=0/cashew/test/good/272.npy",
+    "cached_pipeline_seconds": 0.03470945358276367,
+    "prediction": "OK"
+  },
+  {
+    "image": "cashew/test/good/276.JPG",
+    "kind": "good",
+    "label": 0,
+    "score": 0.13414865136146545,
+    "map": "anomaly_maps/seed=0/cashew/test/good/276.npy",
+    "cached_pipeline_seconds": 0.03456926345825195,
+    "prediction": "OK"
+  },
+  {
+    "image": "cashew/test/good/284.JPG",
+    "kind": "good",
+    "label": 0,
+    "score": 0.1403082549571991,
+    "map": "anomaly_maps/seed=0/cashew/test/good/284.npy",
+    "cached_pipeline_seconds": 0.036106109619140625,
+    "prediction": "OK"
+  },
+  {
+    "image": "cashew/test/good/307.JPG",
+    "kind": "good",
+    "label": 0,
+    "score": 0.1064324676990509,
+    "map": "anomaly_maps/seed=0/cashew/test/good/307.npy",
+    "cached_pipeline_seconds": 0.034662723541259766,
+    "prediction": "OK"
+  },
+  {
+    "image": "cashew/test/good/309.JPG",
+    "kind": "good",
+    "label": 0,
+    "score": 0.13134632408618926,
+    "map": "anomaly_maps/seed=0/cashew/test/good/309.npy",
+    "cached_pipeline_seconds": 0.03487825393676758,
+    "prediction": "OK"
+  },
+  {
+    "image": "cashew/test/good/324.JPG",
+    "kind": "good",
+    "label": 0,
+    "score": 0.11988232135772706,
+    "map": "anomaly_maps/seed=0/cashew/test/good/324.npy",
+    "cached_pipeline_seconds": 0.03500247001647949,
+    "prediction": "OK"
+  },
+  {
+    "image": "cashew/test/good/337.JPG",
+    "kind": "good",
+    "label": 0,
+    "score": 0.13425547182559966,
+    "map": "anomaly_maps/seed=0/cashew/test/good/337.npy",
+    "cached_pipeline_seconds": 0.03497457504272461,
+    "prediction": "OK"
+  },
+  {
+    "image": "cashew/test/good/342.JPG",
+    "kind": "good",
+    "label": 0,
+    "score": 0.12742648720741273,
+    "map": "anomaly_maps/seed=0/cashew/test/good/342.npy",
+    "cached_pipeline_seconds": 0.03444838523864746,
+    "prediction": "OK"
+  },
+  {
+    "image": "cashew/test/good/344.JPG",
+    "kind": "good",
+    "label": 0,
+    "score": 0.1627265155315399,
+    "map": "anomaly_maps/seed=0/cashew/test/good/344.npy",
+    "cached_pipeline_seconds": 0.034590959548950195,
+    "prediction": "OK"
+  },
+  {
+    "image": "cashew/test/good/352.JPG",
+    "kind": "good",
+    "label": 0,
+    "score": 0.12991514801979065,
+    "map": "anomaly_maps/seed=0/cashew/test/good/352.npy",
+    "cached_pipeline_seconds": 0.03494119644165039,
+    "prediction": "OK"
+  },
+  {
+    "image": "cashew/test/good/367.JPG",
+    "kind": "good",
+    "label": 0,
+    "score": 0.20814664661884308,
+    "map": "anomaly_maps/seed=0/cashew/test/good/367.npy",
+    "cached_pipeline_seconds": 0.03449678421020508,
+    "prediction": "NG"
+  },
+  {
+    "image": "cashew/test/good/369.JPG",
+    "kind": "good",
+    "label": 0,
+    "score": 0.11977244019508362,
+    "map": "anomaly_maps/seed=0/cashew/test/good/369.npy",
+    "cached_pipeline_seconds": 0.034216880798339844,
+    "prediction": "OK"
+  },
+  {
+    "image": "cashew/test/good/377.JPG",
+    "kind": "good",
+    "label": 0,
+    "score": 0.11440285742282867,
+    "map": "anomaly_maps/seed=0/cashew/test/good/377.npy",
+    "cached_pipeline_seconds": 0.035137176513671875,
+    "prediction": "OK"
+  },
+  {
+    "image": "cashew/test/good/384.JPG",
+    "kind": "good",
+    "label": 0,
+    "score": 0.11364725530147553,
+    "map": "anomaly_maps/seed=0/cashew/test/good/384.npy",
+    "cached_pipeline_seconds": 0.035454511642456055,
+    "prediction": "OK"
+  },
+  {
+    "image": "cashew/test/good/389.JPG",
+    "kind": "good",
+    "label": 0,
+    "score": 0.1431993305683136,
+    "map": "anomaly_maps/seed=0/cashew/test/good/389.npy",
+    "cached_pipeline_seconds": 0.035360097885131836,
+    "prediction": "OK"
+  },
+  {
+    "image": "cashew/test/good/392.JPG",
+    "kind": "good",
+    "label": 0,
+    "score": 0.13582026064395905,
+    "map": "anomaly_maps/seed=0/cashew/test/good/392.npy",
+    "cached_pipeline_seconds": 0.035201311111450195,
+    "prediction": "OK"
+  },
+  {
+    "image": "cashew/test/good/398.JPG",
+    "kind": "good",
+    "label": 0,
+    "score": 0.12347156405448914,
+    "map": "anomaly_maps/seed=0/cashew/test/good/398.npy",
+    "cached_pipeline_seconds": 0.03537726402282715,
+    "prediction": "OK"
+  },
+  {
+    "image": "cashew/test/good/400.JPG",
+    "kind": "good",
+    "label": 0,
+    "score": 0.15738598704338075,
+    "map": "anomaly_maps/seed=0/cashew/test/good/400.npy",
+    "cached_pipeline_seconds": 0.03513455390930176,
+    "prediction": "OK"
+  },
+  {
+    "image": "cashew/test/good/402.JPG",
+    "kind": "good",
+    "label": 0,
+    "score": 0.15294807851314546,
+    "map": "anomaly_maps/seed=0/cashew/test/good/402.npy",
+    "cached_pipeline_seconds": 0.03551030158996582,
+    "prediction": "OK"
+  },
+  {
+    "image": "cashew/test/good/405.JPG",
+    "kind": "good",
+    "label": 0,
+    "score": 0.14716659784317015,
+    "map": "anomaly_maps/seed=0/cashew/test/good/405.npy",
+    "cached_pipeline_seconds": 0.03500056266784668,
+    "prediction": "OK"
+  },
+  {
+    "image": "cashew/test/good/435.JPG",
+    "kind": "good",
+    "label": 0,
+    "score": 0.13592061400413513,
+    "map": "anomaly_maps/seed=0/cashew/test/good/435.npy",
+    "cached_pipeline_seconds": 0.03542661666870117,
+    "prediction": "OK"
+  },
+  {
+    "image": "cashew/test/good/446.JPG",
+    "kind": "good",
+    "label": 0,
+    "score": 0.12601448297500611,
+    "map": "anomaly_maps/seed=0/cashew/test/good/446.npy",
+    "cached_pipeline_seconds": 0.036254167556762695,
+    "prediction": "OK"
+  },
+  {
+    "image": "cashew/test/good/460.JPG",
+    "kind": "good",
+    "label": 0,
+    "score": 0.12194914221763611,
+    "map": "anomaly_maps/seed=0/cashew/test/good/460.npy",
+    "cached_pipeline_seconds": 0.03495478630065918,
+    "prediction": "OK"
+  },
+  {
+    "image": "cashew/test/good/461.JPG",
+    "kind": "good",
+    "label": 0,
+    "score": 0.11819179356098175,
+    "map": "anomaly_maps/seed=0/cashew/test/good/461.npy",
+    "cached_pipeline_seconds": 0.03464937210083008,
+    "prediction": "OK"
+  },
+  {
+    "image": "cashew/test/good/467.JPG",
+    "kind": "good",
+    "label": 0,
+    "score": 0.11306946277618408,
+    "map": "anomaly_maps/seed=0/cashew/test/good/467.npy",
+    "cached_pipeline_seconds": 0.03557252883911133,
+    "prediction": "OK"
+  },
+  {
+    "image": "cashew/test/good/482.JPG",
+    "kind": "good",
+    "label": 0,
+    "score": 0.14139444828033448,
+    "map": "anomaly_maps/seed=0/cashew/test/good/482.npy",
+    "cached_pipeline_seconds": 0.036200523376464844,
+    "prediction": "OK"
+  },
+  {
+    "image": "cashew/test/good/484.JPG",
+    "kind": "good",
+    "label": 0,
+    "score": 0.1409451812505722,
+    "map": "anomaly_maps/seed=0/cashew/test/good/484.npy",
+    "cached_pipeline_seconds": 0.03532767295837402,
+    "prediction": "OK"
+  },
+  {
+    "image": "cashew/test/good/487.JPG",
+    "kind": "good",
+    "label": 0,
+    "score": 0.13448479175567626,
+    "map": "anomaly_maps/seed=0/cashew/test/good/487.npy",
+    "cached_pipeline_seconds": 0.03526806831359863,
+    "prediction": "OK"
+  },
+  {
+    "image": "cashew/train/good/000.JPG",
+    "kind": "calibration",
+    "label": 0,
+    "score": 0.1429502010345459,
+    "map": "anomaly_maps/seed=0/cashew/test/calibration/000.npy",
+    "cached_pipeline_seconds": 0.035099029541015625,
+    "prediction": "OK"
+  },
+  {
+    "image": "cashew/train/good/001.JPG",
+    "kind": "calibration",
+    "label": 0,
+    "score": 0.15455401241779326,
+    "map": "anomaly_maps/seed=0/cashew/test/calibration/001.npy",
+    "cached_pipeline_seconds": 0.03488612174987793,
+    "prediction": "OK"
+  },
+  {
+    "image": "cashew/train/good/002.JPG",
+    "kind": "calibration",
+    "label": 0,
+    "score": 0.1439391553401947,
+    "map": "anomaly_maps/seed=0/cashew/test/calibration/002.npy",
+    "cached_pipeline_seconds": 0.035123348236083984,
+    "prediction": "OK"
+  },
+  {
+    "image": "cashew/train/good/003.JPG",
+    "kind": "calibration",
+    "label": 0,
+    "score": 0.14337172508239746,
+    "map": "anomaly_maps/seed=0/cashew/test/calibration/003.npy",
+    "cached_pipeline_seconds": 0.03474092483520508,
+    "prediction": "OK"
+  },
+  {
+    "image": "cashew/train/good/004.JPG",
+    "kind": "calibration",
+    "label": 0,
+    "score": 0.13058512210845946,
+    "map": "anomaly_maps/seed=0/cashew/test/calibration/004.npy",
+    "cached_pipeline_seconds": 0.03507256507873535,
+    "prediction": "OK"
+  },
+  {
+    "image": "cashew/train/good/005.JPG",
+    "kind": "calibration",
+    "label": 0,
+    "score": 0.12962881922721864,
+    "map": "anomaly_maps/seed=0/cashew/test/calibration/005.npy",
+    "cached_pipeline_seconds": 0.0346221923828125,
+    "prediction": "OK"
+  },
+  {
+    "image": "cashew/train/good/007.JPG",
+    "kind": "calibration",
+    "label": 0,
+    "score": 0.12897452414035798,
+    "map": "anomaly_maps/seed=0/cashew/test/calibration/007.npy",
+    "cached_pipeline_seconds": 0.03461718559265137,
+    "prediction": "OK"
+  },
+  {
+    "image": "cashew/train/good/008.JPG",
+    "kind": "calibration",
+    "label": 0,
+    "score": 0.12319263219833373,
+    "map": "anomaly_maps/seed=0/cashew/test/calibration/008.npy",
+    "cached_pipeline_seconds": 0.03439021110534668,
+    "prediction": "OK"
+  },
+  {
+    "image": "cashew/train/good/009.JPG",
+    "kind": "calibration",
+    "label": 0,
+    "score": 0.11341660618782043,
+    "map": "anomaly_maps/seed=0/cashew/test/calibration/009.npy",
+    "cached_pipeline_seconds": 0.03484153747558594,
+    "prediction": "OK"
+  },
+  {
+    "image": "cashew/train/good/010.JPG",
+    "kind": "calibration",
+    "label": 0,
+    "score": 0.1410817176103592,
+    "map": "anomaly_maps/seed=0/cashew/test/calibration/010.npy",
+    "cached_pipeline_seconds": 0.03469109535217285,
+    "prediction": "OK"
+  },
+  {
+    "image": "cashew/train/good/011.JPG",
+    "kind": "calibration",
+    "label": 0,
+    "score": 0.12943824231624604,
+    "map": "anomaly_maps/seed=0/cashew/test/calibration/011.npy",
+    "cached_pipeline_seconds": 0.03530430793762207,
+    "prediction": "OK"
+  },
+  {
+    "image": "cashew/train/good/014.JPG",
+    "kind": "calibration",
+    "label": 0,
+    "score": 0.13091125786304475,
+    "map": "anomaly_maps/seed=0/cashew/test/calibration/014.npy",
+    "cached_pipeline_seconds": 0.03484082221984863,
+    "prediction": "OK"
+  },
+  {
+    "image": "cashew/train/good/015.JPG",
+    "kind": "calibration",
+    "label": 0,
+    "score": 0.12302764058113098,
+    "map": "anomaly_maps/seed=0/cashew/test/calibration/015.npy",
+    "cached_pipeline_seconds": 0.03438282012939453,
+    "prediction": "OK"
+  },
+  {
+    "image": "cashew/train/good/016.JPG",
+    "kind": "calibration",
+    "label": 0,
+    "score": 0.13886123895645142,
+    "map": "anomaly_maps/seed=0/cashew/test/calibration/016.npy",
+    "cached_pipeline_seconds": 0.03469133377075195,
+    "prediction": "OK"
+  },
+  {
+    "image": "cashew/train/good/017.JPG",
+    "kind": "calibration",
+    "label": 0,
+    "score": 0.18534518480300904,
+    "map": "anomaly_maps/seed=0/cashew/test/calibration/017.npy",
+    "cached_pipeline_seconds": 0.0345919132232666,
+    "prediction": "NG"
+  },
+  {
+    "image": "cashew/train/good/018.JPG",
+    "kind": "calibration",
+    "label": 0,
+    "score": 0.14983301758766174,
+    "map": "anomaly_maps/seed=0/cashew/test/calibration/018.npy",
+    "cached_pipeline_seconds": 0.03507399559020996,
+    "prediction": "OK"
+  },
+  {
+    "image": "cashew/train/good/019.JPG",
+    "kind": "calibration",
+    "label": 0,
+    "score": 0.18170489072799684,
+    "map": "anomaly_maps/seed=0/cashew/test/calibration/019.npy",
+    "cached_pipeline_seconds": 0.035219430923461914,
+    "prediction": "OK"
+  },
+  {
+    "image": "cashew/train/good/020.JPG",
+    "kind": "calibration",
+    "label": 0,
+    "score": 0.1242294043302536,
+    "map": "anomaly_maps/seed=0/cashew/test/calibration/020.npy",
+    "cached_pipeline_seconds": 0.034581661224365234,
+    "prediction": "OK"
+  },
+  {
+    "image": "cashew/train/good/021.JPG",
+    "kind": "calibration",
+    "label": 0,
+    "score": 0.1442916989326477,
+    "map": "anomaly_maps/seed=0/cashew/test/calibration/021.npy",
+    "cached_pipeline_seconds": 0.0344395637512207,
+    "prediction": "OK"
+  },
+  {
+    "image": "cashew/train/good/022.JPG",
+    "kind": "calibration",
+    "label": 0,
+    "score": 0.13616066575050353,
+    "map": "anomaly_maps/seed=0/cashew/test/calibration/022.npy",
+    "cached_pipeline_seconds": 0.034440040588378906,
+    "prediction": "OK"
+  }
+]

@@ -1,0 +1,36 @@
+{
+  "name": "Project 2 sketch representation comparison",
+  "frozen_before_sketch_test_scores": true,
+  "test_set_exposure": "The same test set and labels were inspected during prior RGB baseline and AnomalyDINO error analysis. Sketch results are exploratory and are not an independent confirmation result.",
+  "scope": "One new sketch representation compared with the existing RGB nearest-template baseline. No outline-only method, learned method, or additional model.",
+  "categories": ["candle", "capsules", "cashew", "chewinggum", "fryum", "pipe_fryum"],
+  "shots": [1, 2, 4, 8],
+  "seeds": [0, 1, 2],
+  "references_sha256": "14B1C30B82F6D7F2BA61D1972D860E6A252818B865E5C1456DEF4CAE7C080AAB",
+  "prior_protocol_sha256": "F0C34896FC4498156419B17F271F65E47919FB002F33A8137AB2B8A9C71B8824",
+  "prior_pretest_freeze_sha256": "403966FC842B1108B160938BF2673DE9212BA56F0C474ED28B407C9337458D19",
+  "runner_sha256": "1964F569E58A20216C7BB6D64246846D32D954C17027AD4350FBB9C056AC65C5",
+  "representation": {
+    "geometry": "PIL bicubic resize short edge 448 preserving aspect ratio, top-left crop to multiples of 14",
+    "grayscale": "OpenCV COLOR_RGB2GRAY on uint8 RGB",
+    "blur": "OpenCV GaussianBlur 5x5, sigmaX=sigmaY=1.0, BORDER_REFLECT_101",
+    "edge_detector": "OpenCV Canny thresholds 50 and 150, apertureSize=3, L2gradient=true",
+    "edge_values": "binary edge pixels 1.0, background 0.0",
+    "reference_shape_mismatch": "resize reference edge map with INTER_NEAREST",
+    "reference_selection": "one reference with the lowest whole-map mean absolute difference",
+    "anomaly_map": "pixelwise absolute difference of binary sketches",
+    "map_smoothing": "Gaussian sigma=1, reflect mode, truncate=4 in input coordinates",
+    "image_score": "mean of highest max(1,floor(0.01*N)) input-map pixels"
+  },
+  "evaluation": {
+    "references_and_calibration": "reuse the exact Part 1/Part 2 manifests; the first 20 sorted normal training images remain calibration-only",
+    "ok_ng_threshold": "per-setting 95th percentile of 20 calibration image scores, NumPy linear method; NG iff score > threshold",
+    "image_auroc": "all normal and anomalous test images, raw scores, no per-image normalization",
+    "pixel_auroc": "exact AUROC over all original-resolution pixels for all normal and anomalous test images, including all-zero masks for normal images",
+    "map_resize_for_pixel_metric": "OpenCV INTER_LINEAR to original width and height",
+    "per_category_aggregation": "six-category unweighted mean within each seed; report mean and sample standard deviation, ddof=1, across seeds",
+    "fixed_category_comparison": "1-shot seed 0",
+    "test_labels_used_for_parameter_selection": false
+  },
+  "storage": "save score and threshold records for all 160 calibration/test images per setting; save compressed float32 maps; remove per-setting pixel AUROC temporary memmaps after use"
+}

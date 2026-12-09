@@ -1,0 +1,3002 @@
+[
+  {
+    "image": "macaroni1/test/bad/000.JPG",
+    "kind": "bad",
+    "label": 1,
+    "score": 0.1218819260597229,
+    "map": "anomaly_maps/seed=7/macaroni1/test/bad/000.npy",
+    "cached_pipeline_seconds": 0.05021381378173828,
+    "prediction": "OK",
+    "map_sha256": "d0c9adbc678eaf904a904230b2dbad6e1e7b6bfe9dbaa9565506afd8cb2a90b2"
+  },
+  {
+    "image": "macaroni1/test/bad/001.JPG",
+    "kind": "bad",
+    "label": 1,
+    "score": 0.13587591648101807,
+    "map": "anomaly_maps/seed=7/macaroni1/test/bad/001.npy",
+    "cached_pipeline_seconds": 0.051314592361450195,
+    "prediction": "OK",
+    "map_sha256": "64612a44bc9899b797278b99f7804dd74258cbabcc1062196e23f0055483d2c2"
+  },
+  {
+    "image": "macaroni1/test/bad/002.JPG",
+    "kind": "bad",
+    "label": 1,
+    "score": 0.14137412508328756,
+    "map": "anomaly_maps/seed=7/macaroni1/test/bad/002.npy",
+    "cached_pipeline_seconds": 0.050933837890625,
+    "prediction": "OK",
+    "map_sha256": "306642e4101a9f9b4a668a9e10fa0bb55403ca053fa1aa41781d88df2481cb51"
+  },
+  {
+    "image": "macaroni1/test/bad/003.JPG",
+    "kind": "bad",
+    "label": 1,
+    "score": 0.1487534741560618,
+    "map": "anomaly_maps/seed=7/macaroni1/test/bad/003.npy",
+    "cached_pipeline_seconds": 0.05121469497680664,
+    "prediction": "OK",
+    "map_sha256": "6e0fce10676883506631b477597e19b6935663dfdb0d099f7b1a903a68ed554f"
+  },
+  {
+    "image": "macaroni1/test/bad/004.JPG",
+    "kind": "bad",
+    "label": 1,
+    "score": 0.1679523805777232,
+    "map": "anomaly_maps/seed=7/macaroni1/test/bad/004.npy",
+    "cached_pipeline_seconds": 0.0507817268371582,
+    "prediction": "NG",
+    "map_sha256": "2d1ed705b77850de6af7ae64a56f3dd796d9f59023e455e084e3bfa2352ef297"
+  },
+  {
+    "image": "macaroni1/test/bad/005.JPG",
+    "kind": "bad",
+    "label": 1,
+    "score": 0.1528524438540141,
+    "map": "anomaly_maps/seed=7/macaroni1/test/bad/005.npy",
+    "cached_pipeline_seconds": 0.05308032035827637,
+    "prediction": "NG",
+    "map_sha256": "8fdcb5a9ae0690c9c6ba8a78e820f52f9f8a35bb524346c979b17b344f476761"
+  },
+  {
+    "image": "macaroni1/test/bad/006.JPG",
+    "kind": "bad",
+    "label": 1,
+    "score": 0.14418885509173077,
+    "map": "anomaly_maps/seed=7/macaroni1/test/bad/006.npy",
+    "cached_pipeline_seconds": 0.05083107948303223,
+    "prediction": "OK",
+    "map_sha256": "4cf671dc82af66561611094e5ae2e6261c368fc8737b538278d851cd6899a98b"
+  },
+  {
+    "image": "macaroni1/test/bad/007.JPG",
+    "kind": "bad",
+    "label": 1,
+    "score": 0.12799254854520162,
+    "map": "anomaly_maps/seed=7/macaroni1/test/bad/007.npy",
+    "cached_pipeline_seconds": 0.052310943603515625,
+    "prediction": "OK",
+    "map_sha256": "7edd28f25ada2047b0526e37e734a7e5e91e01e3a5ef427665505861f1ea8eb1"
+  },
+  {
+    "image": "macaroni1/test/bad/008.JPG",
+    "kind": "bad",
+    "label": 1,
+    "score": 0.14448517362276714,
+    "map": "anomaly_maps/seed=7/macaroni1/test/bad/008.npy",
+    "cached_pipeline_seconds": 0.050537824630737305,
+    "prediction": "OK",
+    "map_sha256": "1e51d336e9355d2fcb32b3a4487ae7c45f8190248fc630863c89aaa0fbecbffe"
+  },
+  {
+    "image": "macaroni1/test/bad/009.JPG",
+    "kind": "bad",
+    "label": 1,
+    "score": 0.16994157632191975,
+    "map": "anomaly_maps/seed=7/macaroni1/test/bad/009.npy",
+    "cached_pipeline_seconds": 0.05156707763671875,
+    "prediction": "NG",
+    "map_sha256": "434100330fb98313933298af2debe8626a0173912a3127f75688762968246880"
+  },
+  {
+    "image": "macaroni1/test/bad/010.JPG",
+    "kind": "bad",
+    "label": 1,
+    "score": 0.12706127365430195,
+    "map": "anomaly_maps/seed=7/macaroni1/test/bad/010.npy",
+    "cached_pipeline_seconds": 0.0510561466217041,
+    "prediction": "OK",
+    "map_sha256": "fdbcfe9cb51cea16c69d3e5a20efeb5224efdbfcb6e0d10852a7b13f1166e503"
+  },
+  {
+    "image": "macaroni1/test/bad/011.JPG",
+    "kind": "bad",
+    "label": 1,
+    "score": 0.14065862099329632,
+    "map": "anomaly_maps/seed=7/macaroni1/test/bad/011.npy",
+    "cached_pipeline_seconds": 0.05250811576843262,
+    "prediction": "OK",
+    "map_sha256": "9564bfb5da72927244c99c45c0a628300bb5caeaad8bad6fd776a203250ba41c"
+  },
+  {
+    "image": "macaroni1/test/bad/012.JPG",
+    "kind": "bad",
+    "label": 1,
+    "score": 0.1258159597714742,
+    "map": "anomaly_maps/seed=7/macaroni1/test/bad/012.npy",
+    "cached_pipeline_seconds": 0.05145668983459473,
+    "prediction": "OK",
+    "map_sha256": "ecb2fab84bb864c48ad6f3f751612cca31ffa2480a4fa8cd63a7cd88eabed323"
+  },
+  {
+    "image": "macaroni1/test/bad/013.JPG",
+    "kind": "bad",
+    "label": 1,
+    "score": 0.14512729446093242,
+    "map": "anomaly_maps/seed=7/macaroni1/test/bad/013.npy",
+    "cached_pipeline_seconds": 0.052220821380615234,
+    "prediction": "OK",
+    "map_sha256": "4df3c867261bb1486239c7694e81959084c37a7e4fea53f6d4d1f3bb0f124e86"
+  },
+  {
+    "image": "macaroni1/test/bad/014.JPG",
+    "kind": "bad",
+    "label": 1,
+    "score": 0.14608864982922873,
+    "map": "anomaly_maps/seed=7/macaroni1/test/bad/014.npy",
+    "cached_pipeline_seconds": 0.05260920524597168,
+    "prediction": "OK",
+    "map_sha256": "5bf75017e2edac965307b2e6c5241484fd54cdb39b2d9495808fb86c3bbe998c"
+  },
+  {
+    "image": "macaroni1/test/bad/015.JPG",
+    "kind": "bad",
+    "label": 1,
+    "score": 0.12517944773038228,
+    "map": "anomaly_maps/seed=7/macaroni1/test/bad/015.npy",
+    "cached_pipeline_seconds": 0.057469844818115234,
+    "prediction": "OK",
+    "map_sha256": "f47dfeee7b4f9b436d4c571b4beab3ec92157fe18657dc01157b849d7bc1c8aa"
+  },
+  {
+    "image": "macaroni1/test/bad/016.JPG",
+    "kind": "bad",
+    "label": 1,
+    "score": 0.1343867023785909,
+    "map": "anomaly_maps/seed=7/macaroni1/test/bad/016.npy",
+    "cached_pipeline_seconds": 0.052060842514038086,
+    "prediction": "OK",
+    "map_sha256": "f74df78ff1bf030b2e9754df2f039ba4cd0a387657e955d1481630b7e75ca3aa"
+  },
+  {
+    "image": "macaroni1/test/bad/017.JPG",
+    "kind": "bad",
+    "label": 1,
+    "score": 0.1252971589565277,
+    "map": "anomaly_maps/seed=7/macaroni1/test/bad/017.npy",
+    "cached_pipeline_seconds": 0.053507089614868164,
+    "prediction": "OK",
+    "map_sha256": "b3b745521e688aa505b27fde587329ab5e3b3918b297e96cf2b559f8f4e86474"
+  },
+  {
+    "image": "macaroni1/test/bad/018.JPG",
+    "kind": "bad",
+    "label": 1,
+    "score": 0.16554365555445352,
+    "map": "anomaly_maps/seed=7/macaroni1/test/bad/018.npy",
+    "cached_pipeline_seconds": 0.04995608329772949,
+    "prediction": "NG",
+    "map_sha256": "8a92c0923d10636f315a24b3d70a3b993db057e779f982e056523fb0bbd24abe"
+  },
+  {
+    "image": "macaroni1/test/bad/019.JPG",
+    "kind": "bad",
+    "label": 1,
+    "score": 0.1339995304743449,
+    "map": "anomaly_maps/seed=7/macaroni1/test/bad/019.npy",
+    "cached_pipeline_seconds": 0.051424264907836914,
+    "prediction": "OK",
+    "map_sha256": "239df3e98300c0f6f26055a929b20f8260eccd116a46fddaec6c3d829a1287b8"
+  },
+  {
+    "image": "macaroni1/test/bad/020.JPG",
+    "kind": "bad",
+    "label": 1,
+    "score": 0.139165327946345,
+    "map": "anomaly_maps/seed=7/macaroni1/test/bad/020.npy",
+    "cached_pipeline_seconds": 0.049867868423461914,
+    "prediction": "OK",
+    "map_sha256": "ee2f2d0009a226f2b4dbdf39e15ffadbeca9fb9f62e5a3d515cfe865ec390c43"
+  },
+  {
+    "image": "macaroni1/test/bad/021.JPG",
+    "kind": "bad",
+    "label": 1,
+    "score": 0.14519391258557637,
+    "map": "anomaly_maps/seed=7/macaroni1/test/bad/021.npy",
+    "cached_pipeline_seconds": 0.05192399024963379,
+    "prediction": "OK",
+    "map_sha256": "31756e9b3b330a05602dca44b72991bc96b03b002bfd327e5c347f206fe007de"
+  },
+  {
+    "image": "macaroni1/test/bad/022.JPG",
+    "kind": "bad",
+    "label": 1,
+    "score": 0.16867873867352803,
+    "map": "anomaly_maps/seed=7/macaroni1/test/bad/022.npy",
+    "cached_pipeline_seconds": 0.0502619743347168,
+    "prediction": "NG",
+    "map_sha256": "2c667f4997c20857c0856b8d8e5491960e35603e103ca7650c1c35b523494382"
+  },
+  {
+    "image": "macaroni1/test/bad/023.JPG",
+    "kind": "bad",
+    "label": 1,
+    "score": 0.12990986506144206,
+    "map": "anomaly_maps/seed=7/macaroni1/test/bad/023.npy",
+    "cached_pipeline_seconds": 0.05207324028015137,
+    "prediction": "OK",
+    "map_sha256": "19bb8f2d83e095842906e97657871f033c79f55a185a89cef955533e6a8d15b9"
+  },
+  {
+    "image": "macaroni1/test/bad/024.JPG",
+    "kind": "bad",
+    "label": 1,
+    "score": 0.1520607848962148,
+    "map": "anomaly_maps/seed=7/macaroni1/test/bad/024.npy",
+    "cached_pipeline_seconds": 0.05066847801208496,
+    "prediction": "NG",
+    "map_sha256": "f74b1f39ebac9707ed588968b78bf57a1a9e08fe57f4884abb1b828b42fa517d"
+  },
+  {
+    "image": "macaroni1/test/bad/025.JPG",
+    "kind": "bad",
+    "label": 1,
+    "score": 0.16756233374277751,
+    "map": "anomaly_maps/seed=7/macaroni1/test/bad/025.npy",
+    "cached_pipeline_seconds": 0.05155205726623535,
+    "prediction": "NG",
+    "map_sha256": "0387d66c9d37cfb5fd1c41d762315965834ffebb75f2687096ec542a7342f184"
+  },
+  {
+    "image": "macaroni1/test/bad/026.JPG",
+    "kind": "bad",
+    "label": 1,
+    "score": 0.14810396830240885,
+    "map": "anomaly_maps/seed=7/macaroni1/test/bad/026.npy",
+    "cached_pipeline_seconds": 0.050598859786987305,
+    "prediction": "OK",
+    "map_sha256": "3ec11b145d77cb38ff5e4c3265fe3b6d4a67b7793e6a8500f6dd08874b86ac47"
+  },
+  {
+    "image": "macaroni1/test/bad/027.JPG",
+    "kind": "bad",
+    "label": 1,
+    "score": 0.15009207924207052,
+    "map": "anomaly_maps/seed=7/macaroni1/test/bad/027.npy",
+    "cached_pipeline_seconds": 0.05146384239196777,
+    "prediction": "NG",
+    "map_sha256": "78f70b0e418b2039ddde826badbc6064931abb300a2e0c8449952d94d13b9ab9"
+  },
+  {
+    "image": "macaroni1/test/bad/028.JPG",
+    "kind": "bad",
+    "label": 1,
+    "score": 0.13749860127766927,
+    "map": "anomaly_maps/seed=7/macaroni1/test/bad/028.npy",
+    "cached_pipeline_seconds": 0.0497584342956543,
+    "prediction": "OK",
+    "map_sha256": "490634599c3219a4c0a3690dc5651dba36ac7f7201d3901da99d2c249e0ec195"
+  },
+  {
+    "image": "macaroni1/test/bad/029.JPG",
+    "kind": "bad",
+    "label": 1,
+    "score": 0.15607994198799133,
+    "map": "anomaly_maps/seed=7/macaroni1/test/bad/029.npy",
+    "cached_pipeline_seconds": 0.05228543281555176,
+    "prediction": "NG",
+    "map_sha256": "17aa7f7cf20c997c93eadbc816dad4fa1b54c171b11626152cd841fe6a1f615b"
+  },
+  {
+    "image": "macaroni1/test/bad/030.JPG",
+    "kind": "bad",
+    "label": 1,
+    "score": 0.22239959239959717,
+    "map": "anomaly_maps/seed=7/macaroni1/test/bad/030.npy",
+    "cached_pipeline_seconds": 0.050200462341308594,
+    "prediction": "NG",
+    "map_sha256": "96a9d8f31a105bc34319dd2b44f2083bfc5c2c26b930d0cb4bd8def6df6f0c51"
+  },
+  {
+    "image": "macaroni1/test/bad/031.JPG",
+    "kind": "bad",
+    "label": 1,
+    "score": 0.19600727359453837,
+    "map": "anomaly_maps/seed=7/macaroni1/test/bad/031.npy",
+    "cached_pipeline_seconds": 0.05100417137145996,
+    "prediction": "NG",
+    "map_sha256": "3dc657834f29fd71a7878a007666a2dea05d94bcb48e926871d9cb020c999d85"
+  },
+  {
+    "image": "macaroni1/test/bad/032.JPG",
+    "kind": "bad",
+    "label": 1,
+    "score": 0.12993343671162924,
+    "map": "anomaly_maps/seed=7/macaroni1/test/bad/032.npy",
+    "cached_pipeline_seconds": 0.049507856369018555,
+    "prediction": "OK",
+    "map_sha256": "ffdb5c1bfd7ddd63bed13ffbfc4d711e349fe17ff4735c7aed85c82fb0b45c80"
+  },
+  {
+    "image": "macaroni1/test/bad/033.JPG",
+    "kind": "bad",
+    "label": 1,
+    "score": 0.1313381552696228,
+    "map": "anomaly_maps/seed=7/macaroni1/test/bad/033.npy",
+    "cached_pipeline_seconds": 0.05163145065307617,
+    "prediction": "OK",
+    "map_sha256": "52ea3514f4c2ae1e6a28cb7571a93f2b745d8bce369d23ce2e485ccf9d737470"
+  },
+  {
+    "image": "macaroni1/test/bad/034.JPG",
+    "kind": "bad",
+    "label": 1,
+    "score": 0.12883534034093222,
+    "map": "anomaly_maps/seed=7/macaroni1/test/bad/034.npy",
+    "cached_pipeline_seconds": 0.04996824264526367,
+    "prediction": "OK",
+    "map_sha256": "ebce6863314eb3a8cca4606a811cc00c0d68d67b8220b41f2cdbd4dc0e931769"
+  },
+  {
+    "image": "macaroni1/test/bad/035.JPG",
+    "kind": "bad",
+    "label": 1,
+    "score": 0.12758103609085084,
+    "map": "anomaly_maps/seed=7/macaroni1/test/bad/035.npy",
+    "cached_pipeline_seconds": 0.050206661224365234,
+    "prediction": "OK",
+    "map_sha256": "a366e2b304f25d5a85c3511656e54b4964cbd35ffc9e4da1e5cdf6501e5e41ee"
+  },
+  {
+    "image": "macaroni1/test/bad/036.JPG",
+    "kind": "bad",
+    "label": 1,
+    "score": 0.1627829134464264,
+    "map": "anomaly_maps/seed=7/macaroni1/test/bad/036.npy",
+    "cached_pipeline_seconds": 0.04989051818847656,
+    "prediction": "NG",
+    "map_sha256": "a5308225731e2b5c65bfc4169f99396cc7576c5cea4e03e92c866c3340876847"
+  },
+  {
+    "image": "macaroni1/test/bad/037.JPG",
+    "kind": "bad",
+    "label": 1,
+    "score": 0.17379936178525288,
+    "map": "anomaly_maps/seed=7/macaroni1/test/bad/037.npy",
+    "cached_pipeline_seconds": 0.050122737884521484,
+    "prediction": "NG",
+    "map_sha256": "8796acd170189abcbbdfae166e510ed2ac1db784472ef135b04351dab245e9d1"
+  },
+  {
+    "image": "macaroni1/test/bad/038.JPG",
+    "kind": "bad",
+    "label": 1,
+    "score": 0.2406131406625112,
+    "map": "anomaly_maps/seed=7/macaroni1/test/bad/038.npy",
+    "cached_pipeline_seconds": 0.04977703094482422,
+    "prediction": "NG",
+    "map_sha256": "b77080cdc2d5ecd9bbf7dff05122c4441a834cdc93fffaa78de67d7fe2eb2e4f"
+  },
+  {
+    "image": "macaroni1/test/bad/039.JPG",
+    "kind": "bad",
+    "label": 1,
+    "score": 0.18259966969490052,
+    "map": "anomaly_maps/seed=7/macaroni1/test/bad/039.npy",
+    "cached_pipeline_seconds": 0.05084800720214844,
+    "prediction": "NG",
+    "map_sha256": "1256533156da0701046feee900590dacafdbe4434e30ae628782fbba28c2fb63"
+  },
+  {
+    "image": "macaroni1/test/bad/040.JPG",
+    "kind": "bad",
+    "label": 1,
+    "score": 0.19290515581766765,
+    "map": "anomaly_maps/seed=7/macaroni1/test/bad/040.npy",
+    "cached_pipeline_seconds": 0.0492548942565918,
+    "prediction": "NG",
+    "map_sha256": "50a01718b80401ffed43d2897a4a56dfec60eb8734f18bc2b135fdff472155b9"
+  },
+  {
+    "image": "macaroni1/test/bad/041.JPG",
+    "kind": "bad",
+    "label": 1,
+    "score": 0.22886953155199688,
+    "map": "anomaly_maps/seed=7/macaroni1/test/bad/041.npy",
+    "cached_pipeline_seconds": 0.050499916076660156,
+    "prediction": "NG",
+    "map_sha256": "b601381c217c785f01a8e96f26cc5ef5ac2e3bd7e9e98ad70c13232fdd1abdef"
+  },
+  {
+    "image": "macaroni1/test/bad/042.JPG",
+    "kind": "bad",
+    "label": 1,
+    "score": 0.24226862986882527,
+    "map": "anomaly_maps/seed=7/macaroni1/test/bad/042.npy",
+    "cached_pipeline_seconds": 0.04989051818847656,
+    "prediction": "NG",
+    "map_sha256": "5e8266e6b44817f091acfde5be793e80b058c8a27762421ede51ab390e0a729a"
+  },
+  {
+    "image": "macaroni1/test/bad/043.JPG",
+    "kind": "bad",
+    "label": 1,
+    "score": 0.21529791355133057,
+    "map": "anomaly_maps/seed=7/macaroni1/test/bad/043.npy",
+    "cached_pipeline_seconds": 0.05066108703613281,
+    "prediction": "NG",
+    "map_sha256": "2a641cded865f6478272bce078e99b1b4b3aefe6b0b2e7dd39b4d1de3eb36c98"
+  },
+  {
+    "image": "macaroni1/test/bad/044.JPG",
+    "kind": "bad",
+    "label": 1,
+    "score": 0.24993212620417277,
+    "map": "anomaly_maps/seed=7/macaroni1/test/bad/044.npy",
+    "cached_pipeline_seconds": 0.051076412200927734,
+    "prediction": "NG",
+    "map_sha256": "91447cfa76ea1065b2849b6e0ba7e86553c2a7b0e9c19b9bb4af0a416ee157e4"
+  },
+  {
+    "image": "macaroni1/test/bad/045.JPG",
+    "kind": "bad",
+    "label": 1,
+    "score": 0.23094142079353333,
+    "map": "anomaly_maps/seed=7/macaroni1/test/bad/045.npy",
+    "cached_pipeline_seconds": 0.050776004791259766,
+    "prediction": "NG",
+    "map_sha256": "d3908df8fcd99249113fa77a3acf1da0e152b2df7236966beb0005321ee11461"
+  },
+  {
+    "image": "macaroni1/test/bad/046.JPG",
+    "kind": "bad",
+    "label": 1,
+    "score": 0.23600086967150372,
+    "map": "anomaly_maps/seed=7/macaroni1/test/bad/046.npy",
+    "cached_pipeline_seconds": 0.050591468811035156,
+    "prediction": "NG",
+    "map_sha256": "14181d7248824710480d22b65111e0514f00667417d5bb966afc7d1ac4447f0e"
+  },
+  {
+    "image": "macaroni1/test/bad/047.JPG",
+    "kind": "bad",
+    "label": 1,
+    "score": 0.2058677554130554,
+    "map": "anomaly_maps/seed=7/macaroni1/test/bad/047.npy",
+    "cached_pipeline_seconds": 0.0502016544342041,
+    "prediction": "NG",
+    "map_sha256": "6dcfca8a209d08d7fe9f4391d8314b083282d1dfd50fb14a6df14e1b5849b38a"
+  },
+  {
+    "image": "macaroni1/test/bad/048.JPG",
+    "kind": "bad",
+    "label": 1,
+    "score": 0.16464127699534098,
+    "map": "anomaly_maps/seed=7/macaroni1/test/bad/048.npy",
+    "cached_pipeline_seconds": 0.05042076110839844,
+    "prediction": "NG",
+    "map_sha256": "51da6c18a8cf58ffa344f2378367ecb5201df3638da5d7fd4f615ba8ad510064"
+  },
+  {
+    "image": "macaroni1/test/bad/049.JPG",
+    "kind": "bad",
+    "label": 1,
+    "score": 0.13936671614646912,
+    "map": "anomaly_maps/seed=7/macaroni1/test/bad/049.npy",
+    "cached_pipeline_seconds": 0.0574946403503418,
+    "prediction": "OK",
+    "map_sha256": "4dcea1c0e580c971936af732c898d507c247f7784f0288ea0331fa1799f9b41d"
+  },
+  {
+    "image": "macaroni1/test/bad/050.JPG",
+    "kind": "bad",
+    "label": 1,
+    "score": 0.1567270835240682,
+    "map": "anomaly_maps/seed=7/macaroni1/test/bad/050.npy",
+    "cached_pipeline_seconds": 0.05318260192871094,
+    "prediction": "NG",
+    "map_sha256": "f5172319c3b0f401fdd934643f6cbd8b1db45f8cde25eac9fdf8b1daa403f033"
+  },
+  {
+    "image": "macaroni1/test/bad/051.JPG",
+    "kind": "bad",
+    "label": 1,
+    "score": 0.13402525583902994,
+    "map": "anomaly_maps/seed=7/macaroni1/test/bad/051.npy",
+    "cached_pipeline_seconds": 0.052197933197021484,
+    "prediction": "OK",
+    "map_sha256": "e4475a87ca57f7ed5a14a1e683b07e93f1c22144ec49fd2898e44bc9bd891cb3"
+  },
+  {
+    "image": "macaroni1/test/bad/052.JPG",
+    "kind": "bad",
+    "label": 1,
+    "score": 0.18971626758575438,
+    "map": "anomaly_maps/seed=7/macaroni1/test/bad/052.npy",
+    "cached_pipeline_seconds": 0.05044674873352051,
+    "prediction": "NG",
+    "map_sha256": "3913762e47b697af9017be936483581be7baf08415ca726cadcf25275c029c2f"
+  },
+  {
+    "image": "macaroni1/test/bad/053.JPG",
+    "kind": "bad",
+    "label": 1,
+    "score": 0.14549834529558817,
+    "map": "anomaly_maps/seed=7/macaroni1/test/bad/053.npy",
+    "cached_pipeline_seconds": 0.05091547966003418,
+    "prediction": "OK",
+    "map_sha256": "736d40fc5e9c12a4f263d0894f3a3a1ebdb7b0186790ec2f6fc3f533dc1c6315"
+  },
+  {
+    "image": "macaroni1/test/bad/054.JPG",
+    "kind": "bad",
+    "label": 1,
+    "score": 0.17093692819277445,
+    "map": "anomaly_maps/seed=7/macaroni1/test/bad/054.npy",
+    "cached_pipeline_seconds": 0.050209760665893555,
+    "prediction": "NG",
+    "map_sha256": "a11f3a8a563147b728681a521b64891e3405c6e5744bc205548572646ac319ba"
+  },
+  {
+    "image": "macaroni1/test/bad/055.JPG",
+    "kind": "bad",
+    "label": 1,
+    "score": 0.1552955905596415,
+    "map": "anomaly_maps/seed=7/macaroni1/test/bad/055.npy",
+    "cached_pipeline_seconds": 0.05094146728515625,
+    "prediction": "NG",
+    "map_sha256": "d7ffc2b57e14353a735cd61a7e303d92b6c4f45a23fbc7e508ca88c684aba8b7"
+  },
+  {
+    "image": "macaroni1/test/bad/056.JPG",
+    "kind": "bad",
+    "label": 1,
+    "score": 0.157947572072347,
+    "map": "anomaly_maps/seed=7/macaroni1/test/bad/056.npy",
+    "cached_pipeline_seconds": 0.05108952522277832,
+    "prediction": "NG",
+    "map_sha256": "e7b010d4ab040a423d6c0133c1c85ac492b8b4e3cf5578f90d5f42741924cd7b"
+  },
+  {
+    "image": "macaroni1/test/bad/057.JPG",
+    "kind": "bad",
+    "label": 1,
+    "score": 0.17300026019414266,
+    "map": "anomaly_maps/seed=7/macaroni1/test/bad/057.npy",
+    "cached_pipeline_seconds": 0.05058550834655762,
+    "prediction": "NG",
+    "map_sha256": "cb432f083304c608192727a55bac548d7c8211e67a2c518b470f58fd84d066d9"
+  },
+  {
+    "image": "macaroni1/test/bad/058.JPG",
+    "kind": "bad",
+    "label": 1,
+    "score": 0.18163340290387472,
+    "map": "anomaly_maps/seed=7/macaroni1/test/bad/058.npy",
+    "cached_pipeline_seconds": 0.050235748291015625,
+    "prediction": "NG",
+    "map_sha256": "423ada3a568c37f5e7934b707c41c36ee5442cb6c162e12000f66032564fc01a"
+  },
+  {
+    "image": "macaroni1/test/bad/059.JPG",
+    "kind": "bad",
+    "label": 1,
+    "score": 0.14875049392382303,
+    "map": "anomaly_maps/seed=7/macaroni1/test/bad/059.npy",
+    "cached_pipeline_seconds": 0.052364349365234375,
+    "prediction": "OK",
+    "map_sha256": "2e7db6b4cfaee904fa9239069813aceb61111dbab10f7a94d10b7db56480974e"
+  },
+  {
+    "image": "macaroni1/test/bad/060.JPG",
+    "kind": "bad",
+    "label": 1,
+    "score": 0.2227972686290741,
+    "map": "anomaly_maps/seed=7/macaroni1/test/bad/060.npy",
+    "cached_pipeline_seconds": 0.05003690719604492,
+    "prediction": "NG",
+    "map_sha256": "d0f1ca923d5c288a99e07aaa167ba56bb5d87b8d94b0311bf2d110310daf4f58"
+  },
+  {
+    "image": "macaroni1/test/bad/061.JPG",
+    "kind": "bad",
+    "label": 1,
+    "score": 0.17230391303698223,
+    "map": "anomaly_maps/seed=7/macaroni1/test/bad/061.npy",
+    "cached_pipeline_seconds": 0.05115318298339844,
+    "prediction": "NG",
+    "map_sha256": "9b74a6d2a2021b36e309f11f4a823e67dd467d772ffbed7a1e4de701ba5c80f2"
+  },
+  {
+    "image": "macaroni1/test/bad/062.JPG",
+    "kind": "bad",
+    "label": 1,
+    "score": 0.17674858768781027,
+    "map": "anomaly_maps/seed=7/macaroni1/test/bad/062.npy",
+    "cached_pipeline_seconds": 0.05660104751586914,
+    "prediction": "NG",
+    "map_sha256": "54364fc3d095c31fc9945a1985ccd9f6bbcf691b3ea2ff15e71323664bdd1604"
+  },
+  {
+    "image": "macaroni1/test/bad/063.JPG",
+    "kind": "bad",
+    "label": 1,
+    "score": 0.18764548699061076,
+    "map": "anomaly_maps/seed=7/macaroni1/test/bad/063.npy",
+    "cached_pipeline_seconds": 0.0723876953125,
+    "prediction": "NG",
+    "map_sha256": "f2723fb2ea4fd5e1809088e1f7050d968457b3ead9d58609c6523d6836b5ac90"
+  },
+  {
+    "image": "macaroni1/test/bad/064.JPG",
+    "kind": "bad",
+    "label": 1,
+    "score": 0.1428447941939036,
+    "map": "anomaly_maps/seed=7/macaroni1/test/bad/064.npy",
+    "cached_pipeline_seconds": 0.09358882904052734,
+    "prediction": "OK",
+    "map_sha256": "22772c2212aec14c0a5e24a3070ea8b4da09a456b39283d930ba456708c6f854"
+  },
+  {
+    "image": "macaroni1/test/bad/065.JPG",
+    "kind": "bad",
+    "label": 1,
+    "score": 0.19622265100479125,
+    "map": "anomaly_maps/seed=7/macaroni1/test/bad/065.npy",
+    "cached_pipeline_seconds": 0.09946990013122559,
+    "prediction": "NG",
+    "map_sha256": "c825de6b2804a42fb31a5a06d55251ef280aa69f6f33eef7251b1f322f4ec58c"
+  },
+  {
+    "image": "macaroni1/test/bad/066.JPG",
+    "kind": "bad",
+    "label": 1,
+    "score": 0.1704167604446411,
+    "map": "anomaly_maps/seed=7/macaroni1/test/bad/066.npy",
+    "cached_pipeline_seconds": 0.09469008445739746,
+    "prediction": "NG",
+    "map_sha256": "09af718639fc9771b3e6f5e1a08a6f741899b214ae28e0e1bb9767df50ab0f8a"
+  },
+  {
+    "image": "macaroni1/test/bad/067.JPG",
+    "kind": "bad",
+    "label": 1,
+    "score": 0.18007618586222332,
+    "map": "anomaly_maps/seed=7/macaroni1/test/bad/067.npy",
+    "cached_pipeline_seconds": 0.10143756866455078,
+    "prediction": "NG",
+    "map_sha256": "e832d24e29c56abd7a977854a17d223ddb176a89f54e98ca78dc9c57afd65eee"
+  },
+  {
+    "image": "macaroni1/test/bad/068.JPG",
+    "kind": "bad",
+    "label": 1,
+    "score": 0.1887018124262492,
+    "map": "anomaly_maps/seed=7/macaroni1/test/bad/068.npy",
+    "cached_pipeline_seconds": 0.1009221076965332,
+    "prediction": "NG",
+    "map_sha256": "b93e8150e7c287aca8406299b61d44896c88e2da7b05f2d6c47d22e78b659057"
+  },
+  {
+    "image": "macaroni1/test/bad/069.JPG",
+    "kind": "bad",
+    "label": 1,
+    "score": 0.15762482086817423,
+    "map": "anomaly_maps/seed=7/macaroni1/test/bad/069.npy",
+    "cached_pipeline_seconds": 0.10132217407226562,
+    "prediction": "NG",
+    "map_sha256": "b5ac22beb7559b366ac1d2c460663658c08fd2b3c6dfb1c4714f9780fcc01134"
+  },
+  {
+    "image": "macaroni1/test/bad/070.JPG",
+    "kind": "bad",
+    "label": 1,
+    "score": 0.13465320865313213,
+    "map": "anomaly_maps/seed=7/macaroni1/test/bad/070.npy",
+    "cached_pipeline_seconds": 0.10265612602233887,
+    "prediction": "OK",
+    "map_sha256": "6d91e3359e04e457c0dd46efedd2f8a3b264353f7798395b157330d93f2785ad"
+  },
+  {
+    "image": "macaroni1/test/bad/071.JPG",
+    "kind": "bad",
+    "label": 1,
+    "score": 0.15267569621404012,
+    "map": "anomaly_maps/seed=7/macaroni1/test/bad/071.npy",
+    "cached_pipeline_seconds": 0.10538053512573242,
+    "prediction": "NG",
+    "map_sha256": "e4e017f76338271b7057ed022e5d7891a3a8d88525600fe929b9b5ca402f19ea"
+  },
+  {
+    "image": "macaroni1/test/bad/072.JPG",
+    "kind": "bad",
+    "label": 1,
+    "score": 0.16795425216356913,
+    "map": "anomaly_maps/seed=7/macaroni1/test/bad/072.npy",
+    "cached_pipeline_seconds": 0.1017613410949707,
+    "prediction": "NG",
+    "map_sha256": "70f27544899537937e2cbb2cf6b1b09a68a65c81977d895ae40a71f4d85f77ef"
+  },
+  {
+    "image": "macaroni1/test/bad/073.JPG",
+    "kind": "bad",
+    "label": 1,
+    "score": 0.20791409214337667,
+    "map": "anomaly_maps/seed=7/macaroni1/test/bad/073.npy",
+    "cached_pipeline_seconds": 0.10283231735229492,
+    "prediction": "NG",
+    "map_sha256": "ae7914b6565e3a7c75df824e5707f743a8f86ffe2e1f5c34e0365a8a0abb0e6e"
+  },
+  {
+    "image": "macaroni1/test/bad/074.JPG",
+    "kind": "bad",
+    "label": 1,
+    "score": 0.1843791683514913,
+    "map": "anomaly_maps/seed=7/macaroni1/test/bad/074.npy",
+    "cached_pipeline_seconds": 0.10027599334716797,
+    "prediction": "NG",
+    "map_sha256": "b264d796d14dd4dea98e4931ba27f257c93d3912ba702aa55878e5078481718e"
+  },
+  {
+    "image": "macaroni1/test/bad/075.JPG",
+    "kind": "bad",
+    "label": 1,
+    "score": 0.154675563176473,
+    "map": "anomaly_maps/seed=7/macaroni1/test/bad/075.npy",
+    "cached_pipeline_seconds": 0.09884142875671387,
+    "prediction": "NG",
+    "map_sha256": "4395d83b066d8d75f814e1f7dd522e0d339773b4beea3caff46a47deb2a3e242"
+  },
+  {
+    "image": "macaroni1/test/bad/076.JPG",
+    "kind": "bad",
+    "label": 1,
+    "score": 0.15559454957644145,
+    "map": "anomaly_maps/seed=7/macaroni1/test/bad/076.npy",
+    "cached_pipeline_seconds": 0.09835147857666016,
+    "prediction": "NG",
+    "map_sha256": "bc25f40c67133716959d75f438583e32413f39414c03fb167d7b85eb9c37c9d0"
+  },
+  {
+    "image": "macaroni1/test/bad/077.JPG",
+    "kind": "bad",
+    "label": 1,
+    "score": 0.16742336750030518,
+    "map": "anomaly_maps/seed=7/macaroni1/test/bad/077.npy",
+    "cached_pipeline_seconds": 0.10160422325134277,
+    "prediction": "NG",
+    "map_sha256": "d274c821a5bc14286e9de242e19315baa8dd9b61206f03c19729aeed3b981dbc"
+  },
+  {
+    "image": "macaroni1/test/bad/078.JPG",
+    "kind": "bad",
+    "label": 1,
+    "score": 0.2458239217599233,
+    "map": "anomaly_maps/seed=7/macaroni1/test/bad/078.npy",
+    "cached_pipeline_seconds": 0.09794998168945312,
+    "prediction": "NG",
+    "map_sha256": "aeb56233cf0c29c1ec67437f4e4b29e1e31ceb1057666825ea63e60d10dd9118"
+  },
+  {
+    "image": "macaroni1/test/bad/079.JPG",
+    "kind": "bad",
+    "label": 1,
+    "score": 0.22616409262021384,
+    "map": "anomaly_maps/seed=7/macaroni1/test/bad/079.npy",
+    "cached_pipeline_seconds": 0.10267782211303711,
+    "prediction": "NG",
+    "map_sha256": "34957708e8751fa423cbfaa02fd022fe6432119f509ddce363a85d5f6ab889a3"
+  },
+  {
+    "image": "macaroni1/test/bad/080.JPG",
+    "kind": "bad",
+    "label": 1,
+    "score": 0.13314589858055115,
+    "map": "anomaly_maps/seed=7/macaroni1/test/bad/080.npy",
+    "cached_pipeline_seconds": 0.09736299514770508,
+    "prediction": "OK",
+    "map_sha256": "8c0a56b7a14a2d168554ffce702b6118786c9446c6e9c0ded23b669098c32023"
+  },
+  {
+    "image": "macaroni1/test/bad/081.JPG",
+    "kind": "bad",
+    "label": 1,
+    "score": 0.17240952253341674,
+    "map": "anomaly_maps/seed=7/macaroni1/test/bad/081.npy",
+    "cached_pipeline_seconds": 0.1019277572631836,
+    "prediction": "NG",
+    "map_sha256": "24ce6ade1f3e0c040ae656ff0ec491a87a85c9da4242608168b27a26c3e30be6"
+  },
+  {
+    "image": "macaroni1/test/bad/082.JPG",
+    "kind": "bad",
+    "label": 1,
+    "score": 0.1625433385372162,
+    "map": "anomaly_maps/seed=7/macaroni1/test/bad/082.npy",
+    "cached_pipeline_seconds": 0.09886860847473145,
+    "prediction": "NG",
+    "map_sha256": "37963f83af99836fc7ffa9e20d535c092e4424e70af1df1e6a2c269810b1b9cb"
+  },
+  {
+    "image": "macaroni1/test/bad/083.JPG",
+    "kind": "bad",
+    "label": 1,
+    "score": 0.16131321986516317,
+    "map": "anomaly_maps/seed=7/macaroni1/test/bad/083.npy",
+    "cached_pipeline_seconds": 0.10266494750976562,
+    "prediction": "NG",
+    "map_sha256": "838c98a740f630c752c0cd26ddc6c4d1695f7df7f0942cd0c9849d6bc1ac8b48"
+  },
+  {
+    "image": "macaroni1/test/bad/084.JPG",
+    "kind": "bad",
+    "label": 1,
+    "score": 0.18580905199050904,
+    "map": "anomaly_maps/seed=7/macaroni1/test/bad/084.npy",
+    "cached_pipeline_seconds": 0.10421943664550781,
+    "prediction": "NG",
+    "map_sha256": "07b5d46ecd9adc113157e76a1d029d7817785dcd8cec396db0fed819b79515d3"
+  },
+  {
+    "image": "macaroni1/test/bad/085.JPG",
+    "kind": "bad",
+    "label": 1,
+    "score": 0.15436622500419617,
+    "map": "anomaly_maps/seed=7/macaroni1/test/bad/085.npy",
+    "cached_pipeline_seconds": 0.10273480415344238,
+    "prediction": "NG",
+    "map_sha256": "c4b0beb2afb26e8dd092092d9e1b26b4c53241d344f76de2dfa4878d563a5f9a"
+  },
+  {
+    "image": "macaroni1/test/bad/086.JPG",
+    "kind": "bad",
+    "label": 1,
+    "score": 0.16707728306452432,
+    "map": "anomaly_maps/seed=7/macaroni1/test/bad/086.npy",
+    "cached_pipeline_seconds": 0.09833502769470215,
+    "prediction": "NG",
+    "map_sha256": "d92f6019f87fd26801834c8360d32918b57b31f7535ea50e95b22880f8bfc3ac"
+  },
+  {
+    "image": "macaroni1/test/bad/087.JPG",
+    "kind": "bad",
+    "label": 1,
+    "score": 0.13810025850931804,
+    "map": "anomaly_maps/seed=7/macaroni1/test/bad/087.npy",
+    "cached_pipeline_seconds": 0.09913969039916992,
+    "prediction": "OK",
+    "map_sha256": "08c75c5cc4eb2d6d946b01dcab5975d2b609e9251f7ba90087c5cbaf252a4e64"
+  },
+  {
+    "image": "macaroni1/test/bad/088.JPG",
+    "kind": "bad",
+    "label": 1,
+    "score": 0.16776708761850992,
+    "map": "anomaly_maps/seed=7/macaroni1/test/bad/088.npy",
+    "cached_pipeline_seconds": 0.09959959983825684,
+    "prediction": "NG",
+    "map_sha256": "6c6fc0d059ee089073fe32faa3c81dc8f8b52605488459f7af4386a4cd60f4d5"
+  },
+  {
+    "image": "macaroni1/test/bad/089.JPG",
+    "kind": "bad",
+    "label": 1,
+    "score": 0.16506227056185405,
+    "map": "anomaly_maps/seed=7/macaroni1/test/bad/089.npy",
+    "cached_pipeline_seconds": 0.09610462188720703,
+    "prediction": "NG",
+    "map_sha256": "2d0a0cd53ea9be1f4572e735bba0e555103b7f54017b24f7882558cfa70654bc"
+  },
+  {
+    "image": "macaroni1/test/bad/090.JPG",
+    "kind": "bad",
+    "label": 1,
+    "score": 0.14995327591896057,
+    "map": "anomaly_maps/seed=7/macaroni1/test/bad/090.npy",
+    "cached_pipeline_seconds": 0.09410595893859863,
+    "prediction": "NG",
+    "map_sha256": "168c161dacff3c139cc9bda281a1a4573afbaef0c479d2e373bf6184cb60e249"
+  },
+  {
+    "image": "macaroni1/test/bad/091.JPG",
+    "kind": "bad",
+    "label": 1,
+    "score": 0.1443495512008667,
+    "map": "anomaly_maps/seed=7/macaroni1/test/bad/091.npy",
+    "cached_pipeline_seconds": 0.09784460067749023,
+    "prediction": "OK",
+    "map_sha256": "cf7aee94c80442fcfa957575bdb7a5f5d3ee9e16a24431cb286c4b6dfef3acd6"
+  },
+  {
+    "image": "macaroni1/test/bad/092.JPG",
+    "kind": "bad",
+    "label": 1,
+    "score": 0.1728817065556844,
+    "map": "anomaly_maps/seed=7/macaroni1/test/bad/092.npy",
+    "cached_pipeline_seconds": 0.09982967376708984,
+    "prediction": "NG",
+    "map_sha256": "83b78212042af46d2d29f89ab1d58aa7f63d7e17b0df60daad087acad9645f97"
+  },
+  {
+    "image": "macaroni1/test/bad/093.JPG",
+    "kind": "bad",
+    "label": 1,
+    "score": 0.1380940874417623,
+    "map": "anomaly_maps/seed=7/macaroni1/test/bad/093.npy",
+    "cached_pipeline_seconds": 0.09035778045654297,
+    "prediction": "OK",
+    "map_sha256": "6cc3ce4524bf16628ddf1e009ab78e8ccb39e8775a246231dc4d4740e857e30c"
+  },
+  {
+    "image": "macaroni1/test/bad/094.JPG",
+    "kind": "bad",
+    "label": 1,
+    "score": 0.12551514506340028,
+    "map": "anomaly_maps/seed=7/macaroni1/test/bad/094.npy",
+    "cached_pipeline_seconds": 0.09978890419006348,
+    "prediction": "OK",
+    "map_sha256": "97f0db9c6f6f99348a82f51b979d98bf0c120c730e7e429a3db33cfd5c66701e"
+  },
+  {
+    "image": "macaroni1/test/bad/095.JPG",
+    "kind": "bad",
+    "label": 1,
+    "score": 0.17552847067515057,
+    "map": "anomaly_maps/seed=7/macaroni1/test/bad/095.npy",
+    "cached_pipeline_seconds": 0.059198856353759766,
+    "prediction": "NG",
+    "map_sha256": "0a4dbf1cb84b2288ed39d1813fd4bc877ee33a740330856068bf72375e9314b5"
+  },
+  {
+    "image": "macaroni1/test/bad/096.JPG",
+    "kind": "bad",
+    "label": 1,
+    "score": 0.14992795983950297,
+    "map": "anomaly_maps/seed=7/macaroni1/test/bad/096.npy",
+    "cached_pipeline_seconds": 0.05884718894958496,
+    "prediction": "NG",
+    "map_sha256": "d9103dc22794b512ea0bff73972e4052c167647dc86be55efcd67f7c02523e99"
+  },
+  {
+    "image": "macaroni1/test/bad/097.JPG",
+    "kind": "bad",
+    "label": 1,
+    "score": 0.14946364959081013,
+    "map": "anomaly_maps/seed=7/macaroni1/test/bad/097.npy",
+    "cached_pipeline_seconds": 0.07052326202392578,
+    "prediction": "OK",
+    "map_sha256": "ba70055af1cca6f05d04c1d9fa8b80283a75f6a938d2491ba345dd5e44c53f13"
+  },
+  {
+    "image": "macaroni1/test/bad/098.JPG",
+    "kind": "bad",
+    "label": 1,
+    "score": 0.16717018683751425,
+    "map": "anomaly_maps/seed=7/macaroni1/test/bad/098.npy",
+    "cached_pipeline_seconds": 0.09573054313659668,
+    "prediction": "NG",
+    "map_sha256": "b1a06eec7759f9e5c0e0b848d20e0ff3a5945689ef7e2a3cb9df13635cfbcc52"
+  },
+  {
+    "image": "macaroni1/test/bad/099.JPG",
+    "kind": "bad",
+    "label": 1,
+    "score": 0.19092648824055988,
+    "map": "anomaly_maps/seed=7/macaroni1/test/bad/099.npy",
+    "cached_pipeline_seconds": 0.0581817626953125,
+    "prediction": "NG",
+    "map_sha256": "cce310a3531dd997e44762c9c5c3d66c59c03021648335a7e6751c07ce475e56"
+  },
+  {
+    "image": "macaroni1/test/good/0011.JPG",
+    "kind": "good",
+    "label": 0,
+    "score": 0.12866937518119811,
+    "map": "anomaly_maps/seed=7/macaroni1/test/good/0011.npy",
+    "cached_pipeline_seconds": 0.049860239028930664,
+    "prediction": "OK",
+    "map_sha256": "42c6d4941a20f0a601324ac791e9e17c2a0b941316a62c63a05231a6b530f4e7"
+  },
+  {
+    "image": "macaroni1/test/good/0013.JPG",
+    "kind": "good",
+    "label": 0,
+    "score": 0.1250036120414734,
+    "map": "anomaly_maps/seed=7/macaroni1/test/good/0013.npy",
+    "cached_pipeline_seconds": 0.052613258361816406,
+    "prediction": "OK",
+    "map_sha256": "65114bc1ec66de4fcf639cbd697e52c92231cb3bcfbf0543466ee38d2a42981e"
+  },
+  {
+    "image": "macaroni1/test/good/0016.JPG",
+    "kind": "good",
+    "label": 0,
+    "score": 0.12266195019086203,
+    "map": "anomaly_maps/seed=7/macaroni1/test/good/0016.npy",
+    "cached_pipeline_seconds": 0.04951930046081543,
+    "prediction": "OK",
+    "map_sha256": "4fa11fa7c97d8d8176595cc7a060b848910360166e71edeb5cd2cf525c52e93d"
+  },
+  {
+    "image": "macaroni1/test/good/0024.JPG",
+    "kind": "good",
+    "label": 0,
+    "score": 0.1284165859222412,
+    "map": "anomaly_maps/seed=7/macaroni1/test/good/0024.npy",
+    "cached_pipeline_seconds": 0.050301551818847656,
+    "prediction": "OK",
+    "map_sha256": "2ffa9cbcc229e0b977afd77272f3269442ea0f3fe6eb8ed220df3b4a6e1cba33"
+  },
+  {
+    "image": "macaroni1/test/good/0026.JPG",
+    "kind": "good",
+    "label": 0,
+    "score": 0.12635212739308674,
+    "map": "anomaly_maps/seed=7/macaroni1/test/good/0026.npy",
+    "cached_pipeline_seconds": 0.050843000411987305,
+    "prediction": "OK",
+    "map_sha256": "f69389603dc7c27377e4ac778dda8aca648908e73c926e9e9f60e4b81c4e11b5"
+  },
+  {
+    "image": "macaroni1/test/good/0027.JPG",
+    "kind": "good",
+    "label": 0,
+    "score": 0.12974246740341186,
+    "map": "anomaly_maps/seed=7/macaroni1/test/good/0027.npy",
+    "cached_pipeline_seconds": 0.051165103912353516,
+    "prediction": "OK",
+    "map_sha256": "7fb0be30d0c2c76dbc841221c3f4d85f5b11b2d78ce916a386f0a1df5c1c3e11"
+  },
+  {
+    "image": "macaroni1/test/good/0046.JPG",
+    "kind": "good",
+    "label": 0,
+    "score": 0.15631293257077536,
+    "map": "anomaly_maps/seed=7/macaroni1/test/good/0046.npy",
+    "cached_pipeline_seconds": 0.05069756507873535,
+    "prediction": "NG",
+    "map_sha256": "4d849aed3d92aa0591b4cf8f7304913517bb4bf41b3d1af387babc2bd294d38c"
+  },
+  {
+    "image": "macaroni1/test/good/0100.JPG",
+    "kind": "good",
+    "label": 0,
+    "score": 0.15676949818929037,
+    "map": "anomaly_maps/seed=7/macaroni1/test/good/0100.npy",
+    "cached_pipeline_seconds": 0.05063629150390625,
+    "prediction": "NG",
+    "map_sha256": "180cc45331c22dab6f7ca37aebfa494112e2d3d9afbe0c67e5b621421ba20951"
+  },
+  {
+    "image": "macaroni1/test/good/0107.JPG",
+    "kind": "good",
+    "label": 0,
+    "score": 0.1397113800048828,
+    "map": "anomaly_maps/seed=7/macaroni1/test/good/0107.npy",
+    "cached_pipeline_seconds": 0.052747488021850586,
+    "prediction": "OK",
+    "map_sha256": "69626e0c8d316b67ba40dd81581bdf86fcfef0ddc684e8b42d7b1fd9df1c9ef6"
+  },
+  {
+    "image": "macaroni1/test/good/0159.JPG",
+    "kind": "good",
+    "label": 0,
+    "score": 0.1291916569073995,
+    "map": "anomaly_maps/seed=7/macaroni1/test/good/0159.npy",
+    "cached_pipeline_seconds": 0.05168509483337402,
+    "prediction": "OK",
+    "map_sha256": "cd4a415a36260b385c345a0e28e0aa1a59ef89cc413d3b2116356de2b6761687"
+  },
+  {
+    "image": "macaroni1/test/good/0168.JPG",
+    "kind": "good",
+    "label": 0,
+    "score": 0.12154910365740458,
+    "map": "anomaly_maps/seed=7/macaroni1/test/good/0168.npy",
+    "cached_pipeline_seconds": 0.049902915954589844,
+    "prediction": "OK",
+    "map_sha256": "7f1e51a9b5dc175fd4eb191ebf8c179deeda1bd6dad2a1c50a3199bbdf368157"
+  },
+  {
+    "image": "macaroni1/test/good/0170.JPG",
+    "kind": "good",
+    "label": 0,
+    "score": 0.11444072326024374,
+    "map": "anomaly_maps/seed=7/macaroni1/test/good/0170.npy",
+    "cached_pipeline_seconds": 0.052631378173828125,
+    "prediction": "OK",
+    "map_sha256": "cbe6080616fa68bfc498eaca9248b5602a5d9ef30c743808b0585040c07d405e"
+  },
+  {
+    "image": "macaroni1/test/good/0172.JPG",
+    "kind": "good",
+    "label": 0,
+    "score": 0.12921334505081178,
+    "map": "anomaly_maps/seed=7/macaroni1/test/good/0172.npy",
+    "cached_pipeline_seconds": 0.05149078369140625,
+    "prediction": "OK",
+    "map_sha256": "01492bd802d15827163dad509055d2ea2c9419a02955535228057236ff62107a"
+  },
+  {
+    "image": "macaroni1/test/good/0174.JPG",
+    "kind": "good",
+    "label": 0,
+    "score": 0.15541224678357443,
+    "map": "anomaly_maps/seed=7/macaroni1/test/good/0174.npy",
+    "cached_pipeline_seconds": 0.051755666732788086,
+    "prediction": "NG",
+    "map_sha256": "344f7cdaf4347aff30d67a698f00e494bd275e6cdec7c8851871c2647d75db14"
+  },
+  {
+    "image": "macaroni1/test/good/0178.JPG",
+    "kind": "good",
+    "label": 0,
+    "score": 0.12134801348050435,
+    "map": "anomaly_maps/seed=7/macaroni1/test/good/0178.npy",
+    "cached_pipeline_seconds": 0.05108451843261719,
+    "prediction": "OK",
+    "map_sha256": "4457fc7187849cbf47f8099d5125eacd16795db350d6c3375a3e54b4b3e241ec"
+  },
+  {
+    "image": "macaroni1/test/good/0187.JPG",
+    "kind": "good",
+    "label": 0,
+    "score": 0.13121168812115988,
+    "map": "anomaly_maps/seed=7/macaroni1/test/good/0187.npy",
+    "cached_pipeline_seconds": 0.05233883857727051,
+    "prediction": "OK",
+    "map_sha256": "3c2311b93b30887a004bcbd5170c8b159cdf50ee460a9e3f7f287362f8eb123d"
+  },
+  {
+    "image": "macaroni1/test/good/0196.JPG",
+    "kind": "good",
+    "label": 0,
+    "score": 0.13884737491607665,
+    "map": "anomaly_maps/seed=7/macaroni1/test/good/0196.npy",
+    "cached_pipeline_seconds": 0.05059194564819336,
+    "prediction": "OK",
+    "map_sha256": "3f98a3014d7d5a294f4add23848b7835265bab6226c03e3f0c886b1516fb1395"
+  },
+  {
+    "image": "macaroni1/test/good/0208.JPG",
+    "kind": "good",
+    "label": 0,
+    "score": 0.16250305970509846,
+    "map": "anomaly_maps/seed=7/macaroni1/test/good/0208.npy",
+    "cached_pipeline_seconds": 0.05253267288208008,
+    "prediction": "NG",
+    "map_sha256": "7093dc106296606b38350575e158ea0e5eb29f0324a57fbff2824c70db1148f4"
+  },
+  {
+    "image": "macaroni1/test/good/0214.JPG",
+    "kind": "good",
+    "label": 0,
+    "score": 0.1282995859781901,
+    "map": "anomaly_maps/seed=7/macaroni1/test/good/0214.npy",
+    "cached_pipeline_seconds": 0.05167841911315918,
+    "prediction": "OK",
+    "map_sha256": "45a0599af47a755a5ab5b3d432b19c6d599ee7b4283d484f910070f79b1f79ed"
+  },
+  {
+    "image": "macaroni1/test/good/0215.JPG",
+    "kind": "good",
+    "label": 0,
+    "score": 0.11952538092931111,
+    "map": "anomaly_maps/seed=7/macaroni1/test/good/0215.npy",
+    "cached_pipeline_seconds": 0.05162668228149414,
+    "prediction": "OK",
+    "map_sha256": "ca846d7b47a1c4299ced7847606f90b324a033cece96b2d5234de0cd4daedef9"
+  },
+  {
+    "image": "macaroni1/test/good/0237.JPG",
+    "kind": "good",
+    "label": 0,
+    "score": 0.1336996336778005,
+    "map": "anomaly_maps/seed=7/macaroni1/test/good/0237.npy",
+    "cached_pipeline_seconds": 0.05099034309387207,
+    "prediction": "OK",
+    "map_sha256": "8c83c2a4e7081bbb26a886a91e0dc6f5af4c1f8e06905f251098f8ca0c34bc2d"
+  },
+  {
+    "image": "macaroni1/test/good/0261.JPG",
+    "kind": "good",
+    "label": 0,
+    "score": 0.12248889009157816,
+    "map": "anomaly_maps/seed=7/macaroni1/test/good/0261.npy",
+    "cached_pipeline_seconds": 0.051513671875,
+    "prediction": "OK",
+    "map_sha256": "df5953e3c061020a868a5d4f7c867ec6de09e54311c5ae5797833f0b17ed913a"
+  },
+  {
+    "image": "macaroni1/test/good/0286.JPG",
+    "kind": "good",
+    "label": 0,
+    "score": 0.11681036154429118,
+    "map": "anomaly_maps/seed=7/macaroni1/test/good/0286.npy",
+    "cached_pipeline_seconds": 0.05329179763793945,
+    "prediction": "OK",
+    "map_sha256": "5ea34bcc09dda14b15476c70eba48cd6b4bcb807d001978a8097402a5af9b2b4"
+  },
+  {
+    "image": "macaroni1/test/good/0294.JPG",
+    "kind": "good",
+    "label": 0,
+    "score": 0.1256265600522359,
+    "map": "anomaly_maps/seed=7/macaroni1/test/good/0294.npy",
+    "cached_pipeline_seconds": 0.05252480506896973,
+    "prediction": "OK",
+    "map_sha256": "9252ef91fc0df3d528aa7dc68a3c62a2da70bc04b94c90a6b8b2b2d2250cdf2c"
+  },
+  {
+    "image": "macaroni1/test/good/0297.JPG",
+    "kind": "good",
+    "label": 0,
+    "score": 0.1328445017337799,
+    "map": "anomaly_maps/seed=7/macaroni1/test/good/0297.npy",
+    "cached_pipeline_seconds": 0.05090522766113281,
+    "prediction": "OK",
+    "map_sha256": "051fca61b66685d5429e7d909a69eb0278e99f08c6fbeaeb8ad097c7b72ce7ba"
+  },
+  {
+    "image": "macaroni1/test/good/0303.JPG",
+    "kind": "good",
+    "label": 0,
+    "score": 0.13311683734258015,
+    "map": "anomaly_maps/seed=7/macaroni1/test/good/0303.npy",
+    "cached_pipeline_seconds": 0.05238842964172363,
+    "prediction": "OK",
+    "map_sha256": "9379cea65b96291ccece98e4f70ab1d080306410d9188f4910a92d888ce512c3"
+  },
+  {
+    "image": "macaroni1/test/good/0306.JPG",
+    "kind": "good",
+    "label": 0,
+    "score": 0.17190857330958048,
+    "map": "anomaly_maps/seed=7/macaroni1/test/good/0306.npy",
+    "cached_pipeline_seconds": 0.05141592025756836,
+    "prediction": "NG",
+    "map_sha256": "e1e1a5de7c0039ab97bef942d283e6d1100bc110bdffb8a5c0d6e1fede2a6456"
+  },
+  {
+    "image": "macaroni1/test/good/0320.JPG",
+    "kind": "good",
+    "label": 0,
+    "score": 0.12321193814277649,
+    "map": "anomaly_maps/seed=7/macaroni1/test/good/0320.npy",
+    "cached_pipeline_seconds": 0.05306363105773926,
+    "prediction": "OK",
+    "map_sha256": "a31241940f3cb87460bfa06db7d98cb5abfec3d50de36db949af64da81df547e"
+  },
+  {
+    "image": "macaroni1/test/good/0333.JPG",
+    "kind": "good",
+    "label": 0,
+    "score": 0.12090561588605245,
+    "map": "anomaly_maps/seed=7/macaroni1/test/good/0333.npy",
+    "cached_pipeline_seconds": 0.051389455795288086,
+    "prediction": "OK",
+    "map_sha256": "aa54b3f08ccae0ea52e11ab663db1dd6cbb852bdc3c00b3977c80ac090fcbe9e"
+  },
+  {
+    "image": "macaroni1/test/good/0363.JPG",
+    "kind": "good",
+    "label": 0,
+    "score": 0.11712967157363892,
+    "map": "anomaly_maps/seed=7/macaroni1/test/good/0363.npy",
+    "cached_pipeline_seconds": 0.05394148826599121,
+    "prediction": "OK",
+    "map_sha256": "872e96117c2f3946557471626e1b2991a0af67d9b77fb0044b1e782c93bed771"
+  },
+  {
+    "image": "macaroni1/test/good/0377.JPG",
+    "kind": "good",
+    "label": 0,
+    "score": 0.11896743774414062,
+    "map": "anomaly_maps/seed=7/macaroni1/test/good/0377.npy",
+    "cached_pipeline_seconds": 0.053897857666015625,
+    "prediction": "OK",
+    "map_sha256": "d8c5adb58b2f9e792ab4ff075c21638c17b64c46a8249b35bdb4fcb8ba0a855c"
+  },
+  {
+    "image": "macaroni1/test/good/0394.JPG",
+    "kind": "good",
+    "label": 0,
+    "score": 0.12107053796450297,
+    "map": "anomaly_maps/seed=7/macaroni1/test/good/0394.npy",
+    "cached_pipeline_seconds": 0.05240678787231445,
+    "prediction": "OK",
+    "map_sha256": "17dd374f15d4dd37b2fe08318fcba9d7382402beeb0af604df95126269647f52"
+  },
+  {
+    "image": "macaroni1/test/good/0400.JPG",
+    "kind": "good",
+    "label": 0,
+    "score": 0.12086817224820455,
+    "map": "anomaly_maps/seed=7/macaroni1/test/good/0400.npy",
+    "cached_pipeline_seconds": 0.0518803596496582,
+    "prediction": "OK",
+    "map_sha256": "aeed1afee30c49e0a07fe6c870f6d87bc7a3cbc28309bf93ef04ff0535942672"
+  },
+  {
+    "image": "macaroni1/test/good/0402.JPG",
+    "kind": "good",
+    "label": 0,
+    "score": 0.1343377153078715,
+    "map": "anomaly_maps/seed=7/macaroni1/test/good/0402.npy",
+    "cached_pipeline_seconds": 0.051914215087890625,
+    "prediction": "OK",
+    "map_sha256": "70ce1b35379eca4c74958b4ad064739077bbcf71ab92d9d9b4d84131040a57d6"
+  },
+  {
+    "image": "macaroni1/test/good/0417.JPG",
+    "kind": "good",
+    "label": 0,
+    "score": 0.155564546585083,
+    "map": "anomaly_maps/seed=7/macaroni1/test/good/0417.npy",
+    "cached_pipeline_seconds": 0.050637245178222656,
+    "prediction": "NG",
+    "map_sha256": "acb75f62bd9e49d5e3f6c3a1ebf6cf4a47fa58bcc38474c58373431abf065e29"
+  },
+  {
+    "image": "macaroni1/test/good/0423.JPG",
+    "kind": "good",
+    "label": 0,
+    "score": 0.11779129902521769,
+    "map": "anomaly_maps/seed=7/macaroni1/test/good/0423.npy",
+    "cached_pipeline_seconds": 0.0523076057434082,
+    "prediction": "OK",
+    "map_sha256": "968a396ccbb3d03827432be9801e15b7caba6685a032c05f82c54d0b21be4793"
+  },
+  {
+    "image": "macaroni1/test/good/0427.JPG",
+    "kind": "good",
+    "label": 0,
+    "score": 0.12978326280911764,
+    "map": "anomaly_maps/seed=7/macaroni1/test/good/0427.npy",
+    "cached_pipeline_seconds": 0.050933122634887695,
+    "prediction": "OK",
+    "map_sha256": "94b81d6056ac95a8dbe16307da55e9eaa2303f2febfc57419294a707e6fdc34d"
+  },
+  {
+    "image": "macaroni1/test/good/0457.JPG",
+    "kind": "good",
+    "label": 0,
+    "score": 0.1255970338980357,
+    "map": "anomaly_maps/seed=7/macaroni1/test/good/0457.npy",
+    "cached_pipeline_seconds": 0.05173802375793457,
+    "prediction": "OK",
+    "map_sha256": "40780292166ed5e64c8c0ea8a2fed70cd5b2d1a491f4d1112fd07293fc4c538a"
+  },
+  {
+    "image": "macaroni1/test/good/0469.JPG",
+    "kind": "good",
+    "label": 0,
+    "score": 0.11163746317227681,
+    "map": "anomaly_maps/seed=7/macaroni1/test/good/0469.npy",
+    "cached_pipeline_seconds": 0.05219841003417969,
+    "prediction": "OK",
+    "map_sha256": "a68e9859223e1fb95bda29c6d9584be193fcd119c77760671be64f7554211b76"
+  },
+  {
+    "image": "macaroni1/test/good/0479.JPG",
+    "kind": "good",
+    "label": 0,
+    "score": 0.12224954764048258,
+    "map": "anomaly_maps/seed=7/macaroni1/test/good/0479.npy",
+    "cached_pipeline_seconds": 0.053325653076171875,
+    "prediction": "OK",
+    "map_sha256": "f37cdd7f98ea7d0c1115a748bcdfca6336b3c4888f464d3a3c5cd7323264d1e3"
+  },
+  {
+    "image": "macaroni1/test/good/0483.JPG",
+    "kind": "good",
+    "label": 0,
+    "score": 0.11839526096979777,
+    "map": "anomaly_maps/seed=7/macaroni1/test/good/0483.npy",
+    "cached_pipeline_seconds": 0.05153965950012207,
+    "prediction": "OK",
+    "map_sha256": "14eeaa113185ecff682b35c0805ff7e3d345e79d197029d97ae49fbfa950c3d4"
+  },
+  {
+    "image": "macaroni1/test/good/0484.JPG",
+    "kind": "good",
+    "label": 0,
+    "score": 0.1428908864657084,
+    "map": "anomaly_maps/seed=7/macaroni1/test/good/0484.npy",
+    "cached_pipeline_seconds": 0.05187225341796875,
+    "prediction": "OK",
+    "map_sha256": "69267db3e860bf11b4b8180cdd20df62138c02b7123daa10f5956b62abdf1a5c"
+  },
+  {
+    "image": "macaroni1/test/good/0488.JPG",
+    "kind": "good",
+    "label": 0,
+    "score": 0.13687613010406494,
+    "map": "anomaly_maps/seed=7/macaroni1/test/good/0488.npy",
+    "cached_pipeline_seconds": 0.05163431167602539,
+    "prediction": "OK",
+    "map_sha256": "242686bec07ac761750d05375139966d77865cedc0da679b7849c57979ee1e88"
+  },
+  {
+    "image": "macaroni1/test/good/0490.JPG",
+    "kind": "good",
+    "label": 0,
+    "score": 0.12479902704556783,
+    "map": "anomaly_maps/seed=7/macaroni1/test/good/0490.npy",
+    "cached_pipeline_seconds": 0.05215120315551758,
+    "prediction": "OK",
+    "map_sha256": "bf110702fa75e0ab670bffb44c6eb7f7af1d7bad89463a00cca884bafda1806e"
+  },
+  {
+    "image": "macaroni1/test/good/0514.JPG",
+    "kind": "good",
+    "label": 0,
+    "score": 0.12286549011866252,
+    "map": "anomaly_maps/seed=7/macaroni1/test/good/0514.npy",
+    "cached_pipeline_seconds": 0.05767488479614258,
+    "prediction": "OK",
+    "map_sha256": "d71414310815b20516d44075c9f377355f620c8ca5615018e25ee56701c63094"
+  },
+  {
+    "image": "macaroni1/test/good/0518.JPG",
+    "kind": "good",
+    "label": 0,
+    "score": 0.1310848116874695,
+    "map": "anomaly_maps/seed=7/macaroni1/test/good/0518.npy",
+    "cached_pipeline_seconds": 0.05341219902038574,
+    "prediction": "OK",
+    "map_sha256": "8e90784dccbcfd453e9e6e7b0e6aa2dc4d2b93c86703d25a09556a950cf2524d"
+  },
+  {
+    "image": "macaroni1/test/good/0520.JPG",
+    "kind": "good",
+    "label": 0,
+    "score": 0.1110844870408376,
+    "map": "anomaly_maps/seed=7/macaroni1/test/good/0520.npy",
+    "cached_pipeline_seconds": 0.05245208740234375,
+    "prediction": "OK",
+    "map_sha256": "a5b9e22c0e377fdb5b05f85657b8a787b25d11a64fcdf88b7642464206747b61"
+  },
+  {
+    "image": "macaroni1/test/good/0525.JPG",
+    "kind": "good",
+    "label": 0,
+    "score": 0.12748812437057494,
+    "map": "anomaly_maps/seed=7/macaroni1/test/good/0525.npy",
+    "cached_pipeline_seconds": 0.0518033504486084,
+    "prediction": "OK",
+    "map_sha256": "f0e72e383874fa4e109338520bf564adbbb7d0f1ba95d4b8d2cd2d0d281d708d"
+  },
+  {
+    "image": "macaroni1/test/good/0545.JPG",
+    "kind": "good",
+    "label": 0,
+    "score": 0.13703521291414897,
+    "map": "anomaly_maps/seed=7/macaroni1/test/good/0545.npy",
+    "cached_pipeline_seconds": 0.05126690864562988,
+    "prediction": "OK",
+    "map_sha256": "9590907cf94776906f9e10eb901837ea72dd33572da6fcb4a57e7ba78ed26bed"
+  },
+  {
+    "image": "macaroni1/test/good/0552.JPG",
+    "kind": "good",
+    "label": 0,
+    "score": 0.13845929702123005,
+    "map": "anomaly_maps/seed=7/macaroni1/test/good/0552.npy",
+    "cached_pipeline_seconds": 0.05151557922363281,
+    "prediction": "OK",
+    "map_sha256": "98a23ea6b91524f5c42f04ed672b26112a27d5a2b7573ca79b060f3b6b6a4e4d"
+  },
+  {
+    "image": "macaroni1/test/good/0569.JPG",
+    "kind": "good",
+    "label": 0,
+    "score": 0.13923540910085042,
+    "map": "anomaly_maps/seed=7/macaroni1/test/good/0569.npy",
+    "cached_pipeline_seconds": 0.0515751838684082,
+    "prediction": "OK",
+    "map_sha256": "52c77b0a07d3c2f157bffd2be9ffb65bda65e63e7076bd4f56b63ad44fb519b0"
+  },
+  {
+    "image": "macaroni1/test/good/0615.JPG",
+    "kind": "good",
+    "label": 0,
+    "score": 0.13653241991996765,
+    "map": "anomaly_maps/seed=7/macaroni1/test/good/0615.npy",
+    "cached_pipeline_seconds": 0.05172991752624512,
+    "prediction": "OK",
+    "map_sha256": "0e487559af34d52ed3fdff0b3cf47f22f0a40f34560629eae124d1de8ed33122"
+  },
+  {
+    "image": "macaroni1/test/good/0617.JPG",
+    "kind": "good",
+    "label": 0,
+    "score": 0.11042013963063559,
+    "map": "anomaly_maps/seed=7/macaroni1/test/good/0617.npy",
+    "cached_pipeline_seconds": 0.052523136138916016,
+    "prediction": "OK",
+    "map_sha256": "0ceb8633ef63763b2bb8d5349ae6cb05551ecaf4df2728a4ec7c0ea93f99af2b"
+  },
+  {
+    "image": "macaroni1/test/good/0619.JPG",
+    "kind": "good",
+    "label": 0,
+    "score": 0.1293298085530599,
+    "map": "anomaly_maps/seed=7/macaroni1/test/good/0619.npy",
+    "cached_pipeline_seconds": 0.05215311050415039,
+    "prediction": "OK",
+    "map_sha256": "92ae86ba1e5e04b494c968052cea725e9208754d527790c6cfdd57cbffd14e8e"
+  },
+  {
+    "image": "macaroni1/test/good/0621.JPG",
+    "kind": "good",
+    "label": 0,
+    "score": 0.13698803186416625,
+    "map": "anomaly_maps/seed=7/macaroni1/test/good/0621.npy",
+    "cached_pipeline_seconds": 0.0503385066986084,
+    "prediction": "OK",
+    "map_sha256": "b808d95e2601dc8f8c7a1f7515e599982d33dd7be12e56f9293992ec1760ffa6"
+  },
+  {
+    "image": "macaroni1/test/good/0629.JPG",
+    "kind": "good",
+    "label": 0,
+    "score": 0.1338779052098592,
+    "map": "anomaly_maps/seed=7/macaroni1/test/good/0629.npy",
+    "cached_pipeline_seconds": 0.05182385444641113,
+    "prediction": "OK",
+    "map_sha256": "b0a529e3595e478874fe094d7152731cf933fdc4d1bcd3f3f0fe21493ac14095"
+  },
+  {
+    "image": "macaroni1/test/good/0631.JPG",
+    "kind": "good",
+    "label": 0,
+    "score": 0.13341181874275207,
+    "map": "anomaly_maps/seed=7/macaroni1/test/good/0631.npy",
+    "cached_pipeline_seconds": 0.04979825019836426,
+    "prediction": "OK",
+    "map_sha256": "02e575021b16ab207fd153133bfd22f46a8eaa02c20da67a9220a5843ddc1f81"
+  },
+  {
+    "image": "macaroni1/test/good/0648.JPG",
+    "kind": "good",
+    "label": 0,
+    "score": 0.13265010118484497,
+    "map": "anomaly_maps/seed=7/macaroni1/test/good/0648.npy",
+    "cached_pipeline_seconds": 0.05171513557434082,
+    "prediction": "OK",
+    "map_sha256": "730677e57c5167a81bae6815044d3ca0c4e4a5fc3029de232668caa2db43617f"
+  },
+  {
+    "image": "macaroni1/test/good/0654.JPG",
+    "kind": "good",
+    "label": 0,
+    "score": 0.13103036880493163,
+    "map": "anomaly_maps/seed=7/macaroni1/test/good/0654.npy",
+    "cached_pipeline_seconds": 0.05046820640563965,
+    "prediction": "OK",
+    "map_sha256": "188cbb34c623d9473f5dd5a2f86a2a3739e811d1d434e7c2133156937ad5b828"
+  },
+  {
+    "image": "macaroni1/test/good/0657.JPG",
+    "kind": "good",
+    "label": 0,
+    "score": 0.13080237905184428,
+    "map": "anomaly_maps/seed=7/macaroni1/test/good/0657.npy",
+    "cached_pipeline_seconds": 0.05180692672729492,
+    "prediction": "OK",
+    "map_sha256": "033d4e0359c2bff879cea13bae37d6b01f9c12b84e4ab0fdd27ed71aaab61ef5"
+  },
+  {
+    "image": "macaroni1/test/good/0659.JPG",
+    "kind": "good",
+    "label": 0,
+    "score": 0.1354670504728953,
+    "map": "anomaly_maps/seed=7/macaroni1/test/good/0659.npy",
+    "cached_pipeline_seconds": 0.05139493942260742,
+    "prediction": "OK",
+    "map_sha256": "ae9f06a221f82d26672b692845fdb5ae7b3f84a81529892d06666378906f1caf"
+  },
+  {
+    "image": "macaroni1/test/good/0674.JPG",
+    "kind": "good",
+    "label": 0,
+    "score": 0.12001056869824728,
+    "map": "anomaly_maps/seed=7/macaroni1/test/good/0674.npy",
+    "cached_pipeline_seconds": 0.052683115005493164,
+    "prediction": "OK",
+    "map_sha256": "f183189b4c29502f5c01d51e265c2d222e8748aee5ca363d663e8f5ade9e50fc"
+  },
+  {
+    "image": "macaroni1/test/good/0684.JPG",
+    "kind": "good",
+    "label": 0,
+    "score": 0.13153111735979717,
+    "map": "anomaly_maps/seed=7/macaroni1/test/good/0684.npy",
+    "cached_pipeline_seconds": 0.051491737365722656,
+    "prediction": "OK",
+    "map_sha256": "274b0c122c3894dda07c02a087583f2c2923372d613918582f81d3a661ba554b"
+  },
+  {
+    "image": "macaroni1/test/good/0685.JPG",
+    "kind": "good",
+    "label": 0,
+    "score": 0.13886651595433552,
+    "map": "anomaly_maps/seed=7/macaroni1/test/good/0685.npy",
+    "cached_pipeline_seconds": 0.05188727378845215,
+    "prediction": "OK",
+    "map_sha256": "8cb7a87b6d264897ff7b04b11b172c007df164aa38a8ed049ea5feaa1161cd17"
+  },
+  {
+    "image": "macaroni1/test/good/0688.JPG",
+    "kind": "good",
+    "label": 0,
+    "score": 0.15852243304252625,
+    "map": "anomaly_maps/seed=7/macaroni1/test/good/0688.npy",
+    "cached_pipeline_seconds": 0.05095195770263672,
+    "prediction": "NG",
+    "map_sha256": "a1a8baa2164e2c36b93eb591e83a9f382fc36262205d83abac4bcab2b8d61ef2"
+  },
+  {
+    "image": "macaroni1/test/good/0690.JPG",
+    "kind": "good",
+    "label": 0,
+    "score": 0.14558810393015545,
+    "map": "anomaly_maps/seed=7/macaroni1/test/good/0690.npy",
+    "cached_pipeline_seconds": 0.051891326904296875,
+    "prediction": "OK",
+    "map_sha256": "b4e6883ecbb4f25f9947f981376e0f8fb68addcf409251c12ec27a683a3f2164"
+  },
+  {
+    "image": "macaroni1/test/good/0694.JPG",
+    "kind": "good",
+    "label": 0,
+    "score": 0.12769259413083395,
+    "map": "anomaly_maps/seed=7/macaroni1/test/good/0694.npy",
+    "cached_pipeline_seconds": 0.05047154426574707,
+    "prediction": "OK",
+    "map_sha256": "7fdab55725d9bdd2e2987c82e33d3c7f35ced6e87a1c968c2c2fa6932c8380b6"
+  },
+  {
+    "image": "macaroni1/test/good/0705.JPG",
+    "kind": "good",
+    "label": 0,
+    "score": 0.1291067143281301,
+    "map": "anomaly_maps/seed=7/macaroni1/test/good/0705.npy",
+    "cached_pipeline_seconds": 0.052748918533325195,
+    "prediction": "OK",
+    "map_sha256": "12ef21856ca8b400888f2f306e0f02e3d4f9c0a2fc8d705669927c6021ede5ef"
+  },
+  {
+    "image": "macaroni1/test/good/0725.JPG",
+    "kind": "good",
+    "label": 0,
+    "score": 0.13075357278188068,
+    "map": "anomaly_maps/seed=7/macaroni1/test/good/0725.npy",
+    "cached_pipeline_seconds": 0.05140066146850586,
+    "prediction": "OK",
+    "map_sha256": "c61d4da363fa5de86d0ac4253a4eafc2030dc3fb11388e479f480b232a3fe045"
+  },
+  {
+    "image": "macaroni1/test/good/0730.JPG",
+    "kind": "good",
+    "label": 0,
+    "score": 0.1200837234656016,
+    "map": "anomaly_maps/seed=7/macaroni1/test/good/0730.npy",
+    "cached_pipeline_seconds": 0.05353879928588867,
+    "prediction": "OK",
+    "map_sha256": "410cd53c75b32883a98d600c81da06b3c101e961bc1cd24c8a695eeee0358fbc"
+  },
+  {
+    "image": "macaroni1/test/good/0735.JPG",
+    "kind": "good",
+    "label": 0,
+    "score": 0.13540971477826436,
+    "map": "anomaly_maps/seed=7/macaroni1/test/good/0735.npy",
+    "cached_pipeline_seconds": 0.05282473564147949,
+    "prediction": "OK",
+    "map_sha256": "5a3457735b4336b153c0a3f30211927f21d07db6b4519fb69bbbbf89f61ff1ea"
+  },
+  {
+    "image": "macaroni1/test/good/0739.JPG",
+    "kind": "good",
+    "label": 0,
+    "score": 0.1261826793352763,
+    "map": "anomaly_maps/seed=7/macaroni1/test/good/0739.npy",
+    "cached_pipeline_seconds": 0.055500030517578125,
+    "prediction": "OK",
+    "map_sha256": "061e8da9d1263084d2342fea93c9ca61dd3827a5484a7e42242539f98b3e94f1"
+  },
+  {
+    "image": "macaroni1/test/good/0751.JPG",
+    "kind": "good",
+    "label": 0,
+    "score": 0.11484581430753073,
+    "map": "anomaly_maps/seed=7/macaroni1/test/good/0751.npy",
+    "cached_pipeline_seconds": 0.054570913314819336,
+    "prediction": "OK",
+    "map_sha256": "1686c493c0917772e99a3f10c697b2ffa234a1a1a887cf759edc76c4e49b033b"
+  },
+  {
+    "image": "macaroni1/test/good/0755.JPG",
+    "kind": "good",
+    "label": 0,
+    "score": 0.12804383834203084,
+    "map": "anomaly_maps/seed=7/macaroni1/test/good/0755.npy",
+    "cached_pipeline_seconds": 0.050763845443725586,
+    "prediction": "OK",
+    "map_sha256": "5db125f15797f64a30e33653802f4c27b2b1f98bb37dbd57c730ad60d68a88c4"
+  },
+  {
+    "image": "macaroni1/test/good/0764.JPG",
+    "kind": "good",
+    "label": 0,
+    "score": 0.12732919653256733,
+    "map": "anomaly_maps/seed=7/macaroni1/test/good/0764.npy",
+    "cached_pipeline_seconds": 0.05139446258544922,
+    "prediction": "OK",
+    "map_sha256": "4d9d7dd5a0d868704509d72a28b699abc64534d4862b4a90893a72ed6744b68f"
+  },
+  {
+    "image": "macaroni1/test/good/0768.JPG",
+    "kind": "good",
+    "label": 0,
+    "score": 0.14746150970458985,
+    "map": "anomaly_maps/seed=7/macaroni1/test/good/0768.npy",
+    "cached_pipeline_seconds": 0.050995826721191406,
+    "prediction": "OK",
+    "map_sha256": "9433d809ff761d13a3d6193660558aed76f7fa65db85f52dd58e3a6086fe9899"
+  },
+  {
+    "image": "macaroni1/test/good/0779.JPG",
+    "kind": "good",
+    "label": 0,
+    "score": 0.12314950227737427,
+    "map": "anomaly_maps/seed=7/macaroni1/test/good/0779.npy",
+    "cached_pipeline_seconds": 0.05063486099243164,
+    "prediction": "OK",
+    "map_sha256": "69b0774b65c17c1e8c3b7d04ba9c78df622384c0b19a5af650a7196a65fe01e5"
+  },
+  {
+    "image": "macaroni1/test/good/0784.JPG",
+    "kind": "good",
+    "label": 0,
+    "score": 0.13742050925890606,
+    "map": "anomaly_maps/seed=7/macaroni1/test/good/0784.npy",
+    "cached_pipeline_seconds": 0.0510861873626709,
+    "prediction": "OK",
+    "map_sha256": "27980592f38c88ab821b653e6f9ba8dea00053739ffd96b480455bcab77595b3"
+  },
+  {
+    "image": "macaroni1/test/good/0790.JPG",
+    "kind": "good",
+    "label": 0,
+    "score": 0.12845843235651652,
+    "map": "anomaly_maps/seed=7/macaroni1/test/good/0790.npy",
+    "cached_pipeline_seconds": 0.050528764724731445,
+    "prediction": "OK",
+    "map_sha256": "84e0f5a3b8446f3647d259a868acb03b6a2b77eefcfea9f7bb9e319389921feb"
+  },
+  {
+    "image": "macaroni1/test/good/0796.JPG",
+    "kind": "good",
+    "label": 0,
+    "score": 0.11291621128718059,
+    "map": "anomaly_maps/seed=7/macaroni1/test/good/0796.npy",
+    "cached_pipeline_seconds": 0.05214047431945801,
+    "prediction": "OK",
+    "map_sha256": "3497f8cf3427bda7bfedda2be63fad8cdac635541a99b525af7a3427d5dd29aa"
+  },
+  {
+    "image": "macaroni1/test/good/0797.JPG",
+    "kind": "good",
+    "label": 0,
+    "score": 0.1225936512152354,
+    "map": "anomaly_maps/seed=7/macaroni1/test/good/0797.npy",
+    "cached_pipeline_seconds": 0.051142215728759766,
+    "prediction": "OK",
+    "map_sha256": "61536cb450fcc382d39dad2d868406d64740cf554ae8c1bcabc6a526e4133c0f"
+  },
+  {
+    "image": "macaroni1/test/good/0800.JPG",
+    "kind": "good",
+    "label": 0,
+    "score": 0.11938212116559346,
+    "map": "anomaly_maps/seed=7/macaroni1/test/good/0800.npy",
+    "cached_pipeline_seconds": 0.05211019515991211,
+    "prediction": "OK",
+    "map_sha256": "73fbe61e6daf36862e9cd99f339e4402c5c65fb2d79cf31d5ecb9929f85257c8"
+  },
+  {
+    "image": "macaroni1/test/good/0804.JPG",
+    "kind": "good",
+    "label": 0,
+    "score": 0.12862897515296937,
+    "map": "anomaly_maps/seed=7/macaroni1/test/good/0804.npy",
+    "cached_pipeline_seconds": 0.0506744384765625,
+    "prediction": "OK",
+    "map_sha256": "199d9717bc8e903cad9e123b51f34f9620792b1026202ee294083cfd110816e6"
+  },
+  {
+    "image": "macaroni1/test/good/0811.JPG",
+    "kind": "good",
+    "label": 0,
+    "score": 0.14185312986373902,
+    "map": "anomaly_maps/seed=7/macaroni1/test/good/0811.npy",
+    "cached_pipeline_seconds": 0.05264735221862793,
+    "prediction": "OK",
+    "map_sha256": "94e4ac306c5fd698da8def537cef5f600c74f1f7d0903f74bfef9a7fae920cad"
+  },
+  {
+    "image": "macaroni1/test/good/0844.JPG",
+    "kind": "good",
+    "label": 0,
+    "score": 0.12766817808151246,
+    "map": "anomaly_maps/seed=7/macaroni1/test/good/0844.npy",
+    "cached_pipeline_seconds": 0.0512080192565918,
+    "prediction": "OK",
+    "map_sha256": "752ce9c3fdf8aba8e566508c1242ee566a8607c78d7460ca6db60da1acc28790"
+  },
+  {
+    "image": "macaroni1/test/good/0869.JPG",
+    "kind": "good",
+    "label": 0,
+    "score": 0.12907312115033467,
+    "map": "anomaly_maps/seed=7/macaroni1/test/good/0869.npy",
+    "cached_pipeline_seconds": 0.052002668380737305,
+    "prediction": "OK",
+    "map_sha256": "e5e90c9017bd111fbae2a9cbdd5dd4c57dfeee86f30f6a0e5c8b4a2bc10e3ec1"
+  },
+  {
+    "image": "macaroni1/test/good/0871.JPG",
+    "kind": "good",
+    "label": 0,
+    "score": 0.12840176622072855,
+    "map": "anomaly_maps/seed=7/macaroni1/test/good/0871.npy",
+    "cached_pipeline_seconds": 0.04958176612854004,
+    "prediction": "OK",
+    "map_sha256": "096ae7dfd60e8d2dae17b27307f457f256cf31d286bcde30359287113d78d20b"
+  },
+  {
+    "image": "macaroni1/test/good/0892.JPG",
+    "kind": "good",
+    "label": 0,
+    "score": 0.11554768085479736,
+    "map": "anomaly_maps/seed=7/macaroni1/test/good/0892.npy",
+    "cached_pipeline_seconds": 0.05269885063171387,
+    "prediction": "OK",
+    "map_sha256": "18f3e6c1c765430b865f67ea87432a6ef457647a890257b635f0852436894463"
+  },
+  {
+    "image": "macaroni1/test/good/0900.JPG",
+    "kind": "good",
+    "label": 0,
+    "score": 0.12673628727595013,
+    "map": "anomaly_maps/seed=7/macaroni1/test/good/0900.npy",
+    "cached_pipeline_seconds": 0.06016278266906738,
+    "prediction": "OK",
+    "map_sha256": "c41237fe1a9a1f55898e50989d779498c675a9bfe3d1b87eb42bc783b75e67d9"
+  },
+  {
+    "image": "macaroni1/test/good/0920.JPG",
+    "kind": "good",
+    "label": 0,
+    "score": 0.13042609095573426,
+    "map": "anomaly_maps/seed=7/macaroni1/test/good/0920.npy",
+    "cached_pipeline_seconds": 0.05264759063720703,
+    "prediction": "OK",
+    "map_sha256": "643cce62300a3c5c95c8f5d1b086149ff60ce4b4c794fc55c602045ddbd31fcd"
+  },
+  {
+    "image": "macaroni1/test/good/0923.JPG",
+    "kind": "good",
+    "label": 0,
+    "score": 0.12953137159347533,
+    "map": "anomaly_maps/seed=7/macaroni1/test/good/0923.npy",
+    "cached_pipeline_seconds": 0.050568342208862305,
+    "prediction": "OK",
+    "map_sha256": "72b7b0feb8fc66d3977a5a06d10f93f390175823146b80ddd56eac6c13e4d065"
+  },
+  {
+    "image": "macaroni1/test/good/0935.JPG",
+    "kind": "good",
+    "label": 0,
+    "score": 0.12201698025067648,
+    "map": "anomaly_maps/seed=7/macaroni1/test/good/0935.npy",
+    "cached_pipeline_seconds": 0.052216291427612305,
+    "prediction": "OK",
+    "map_sha256": "3ca64e9194899e887ee2446d30699bbc444503569b4086e6ca768b5844cd1f43"
+  },
+  {
+    "image": "macaroni1/test/good/0952.JPG",
+    "kind": "good",
+    "label": 0,
+    "score": 0.11779583891232809,
+    "map": "anomaly_maps/seed=7/macaroni1/test/good/0952.npy",
+    "cached_pipeline_seconds": 0.05211901664733887,
+    "prediction": "OK",
+    "map_sha256": "6bb8676cc076cbd5efc367ad20f50a3842ecf1f41ee76d6e8cecc9338365c1e5"
+  },
+  {
+    "image": "macaroni1/test/good/0953.JPG",
+    "kind": "good",
+    "label": 0,
+    "score": 0.12962637941042582,
+    "map": "anomaly_maps/seed=7/macaroni1/test/good/0953.npy",
+    "cached_pipeline_seconds": 0.052500009536743164,
+    "prediction": "OK",
+    "map_sha256": "220c9ee9d4379003eb4ec6da752dc4c7f73cd2e012cd374a26c2cc616ad04ef7"
+  },
+  {
+    "image": "macaroni1/test/good/0964.JPG",
+    "kind": "good",
+    "label": 0,
+    "score": 0.16454649567604065,
+    "map": "anomaly_maps/seed=7/macaroni1/test/good/0964.npy",
+    "cached_pipeline_seconds": 0.05017280578613281,
+    "prediction": "NG",
+    "map_sha256": "f1ec48b50a1914469e5788c06333fdcc9cbbcc349ecaf2f6f2a283cd927f76e5"
+  },
+  {
+    "image": "macaroni1/test/good/0967.JPG",
+    "kind": "good",
+    "label": 0,
+    "score": 0.12934151490529378,
+    "map": "anomaly_maps/seed=7/macaroni1/test/good/0967.npy",
+    "cached_pipeline_seconds": 0.05193138122558594,
+    "prediction": "OK",
+    "map_sha256": "184a90203a895b6adaeb893e1659377acab5fe11bc18e6ee4dd09e2c8b37e516"
+  },
+  {
+    "image": "macaroni1/test/good/0974.JPG",
+    "kind": "good",
+    "label": 0,
+    "score": 0.121980086962382,
+    "map": "anomaly_maps/seed=7/macaroni1/test/good/0974.npy",
+    "cached_pipeline_seconds": 0.05130362510681152,
+    "prediction": "OK",
+    "map_sha256": "52afe31510306f397ae2bea69fed57689c894cad4895172026f5e13415ed54a1"
+  },
+  {
+    "image": "macaroni1/test/good/0985.JPG",
+    "kind": "good",
+    "label": 0,
+    "score": 0.13872142235438029,
+    "map": "anomaly_maps/seed=7/macaroni1/test/good/0985.npy",
+    "cached_pipeline_seconds": 0.052414894104003906,
+    "prediction": "OK",
+    "map_sha256": "6bd048f9fbc9ae060ce9fa7f40351dc4e12c7e9f17c14b787e8018530ebd63c7"
+  },
+  {
+    "image": "macaroni1/test/good/0994.JPG",
+    "kind": "good",
+    "label": 0,
+    "score": 0.12624106804529825,
+    "map": "anomaly_maps/seed=7/macaroni1/test/good/0994.npy",
+    "cached_pipeline_seconds": 0.051717281341552734,
+    "prediction": "OK",
+    "map_sha256": "a74b35531e609d2080557f3405cfc4d46e5dbc91d4eaf16bdc6ec06c52f72d88"
+  },
+  {
+    "image": "macaroni1/test/good/0996.JPG",
+    "kind": "good",
+    "label": 0,
+    "score": 0.13854890863100688,
+    "map": "anomaly_maps/seed=7/macaroni1/test/good/0996.npy",
+    "cached_pipeline_seconds": 0.05159592628479004,
+    "prediction": "OK",
+    "map_sha256": "0a650b4819fdad9f376419bbc960b70e48227555e18acceb732535b665a8efd9"
+  },
+  {
+    "image": "macaroni1/train/good/0000.JPG",
+    "kind": "calibration",
+    "label": 0,
+    "score": 0.12561033566792806,
+    "map": "anomaly_maps/seed=7/macaroni1/test/calibration/0000.npy",
+    "cached_pipeline_seconds": 0.059586286544799805,
+    "prediction": "OK",
+    "map_sha256": "cdaffcc42ac4c156efac69cfbde85eba6281dc767028bd298f761b2e8135ef06"
+  },
+  {
+    "image": "macaroni1/train/good/0001.JPG",
+    "kind": "calibration",
+    "label": 0,
+    "score": 0.1305993378162384,
+    "map": "anomaly_maps/seed=7/macaroni1/test/calibration/0001.npy",
+    "cached_pipeline_seconds": 0.06171441078186035,
+    "prediction": "OK",
+    "map_sha256": "e20b356e844ccee597e60b2cb94fc1e66a8cb5db7ef53af3a66786a50592bb41"
+  },
+  {
+    "image": "macaroni1/train/good/0002.JPG",
+    "kind": "calibration",
+    "label": 0,
+    "score": 0.1421601911385854,
+    "map": "anomaly_maps/seed=7/macaroni1/test/calibration/0002.npy",
+    "cached_pipeline_seconds": 0.05692481994628906,
+    "prediction": "OK",
+    "map_sha256": "f2d180b17e0a2ecd20889780cd3d3b4d8766d7ee9935d7b2fbd6b69e792e649d"
+  },
+  {
+    "image": "macaroni1/train/good/0003.JPG",
+    "kind": "calibration",
+    "label": 0,
+    "score": 0.13135108947753907,
+    "map": "anomaly_maps/seed=7/macaroni1/test/calibration/0003.npy",
+    "cached_pipeline_seconds": 0.055283308029174805,
+    "prediction": "OK",
+    "map_sha256": "9582309a78c3e4f022e095d51370a7fbc145ca3a9aa1e3cd6693e970865e3014"
+  },
+  {
+    "image": "macaroni1/train/good/0004.JPG",
+    "kind": "calibration",
+    "label": 0,
+    "score": 0.12169402639071146,
+    "map": "anomaly_maps/seed=7/macaroni1/test/calibration/0004.npy",
+    "cached_pipeline_seconds": 0.0855104923248291,
+    "prediction": "OK",
+    "map_sha256": "4c4cb94ec993fa40dc503d027efc5aed82b5dfb994291257581f65b5173c229a"
+  },
+  {
+    "image": "macaroni1/train/good/0005.JPG",
+    "kind": "calibration",
+    "label": 0,
+    "score": 0.14955407977104188,
+    "map": "anomaly_maps/seed=7/macaroni1/test/calibration/0005.npy",
+    "cached_pipeline_seconds": 0.041880130767822266,
+    "prediction": "OK",
+    "map_sha256": "8acb14834b4316adde0239d76046954913fa96d9e643c3c69d277ebf9bf7beba"
+  },
+  {
+    "image": "macaroni1/train/good/0006.JPG",
+    "kind": "calibration",
+    "label": 0,
+    "score": 0.13491123517354328,
+    "map": "anomaly_maps/seed=7/macaroni1/test/calibration/0006.npy",
+    "cached_pipeline_seconds": 0.03329014778137207,
+    "prediction": "OK",
+    "map_sha256": "d9808aad3fce3dd2123f3d5eafddf55d28aba5301fb99749c176503da0a5a7fb"
+  },
+  {
+    "image": "macaroni1/train/good/0007.JPG",
+    "kind": "calibration",
+    "label": 0,
+    "score": 0.12947970430056255,
+    "map": "anomaly_maps/seed=7/macaroni1/test/calibration/0007.npy",
+    "cached_pipeline_seconds": 0.03302884101867676,
+    "prediction": "OK",
+    "map_sha256": "cd2ed1d10805a4f48edd4b8f776bb2c0c3bbe3d2b06d9d557767e880319aa962"
+  },
+  {
+    "image": "macaroni1/train/good/0008.JPG",
+    "kind": "calibration",
+    "label": 0,
+    "score": 0.14044153491655986,
+    "map": "anomaly_maps/seed=7/macaroni1/test/calibration/0008.npy",
+    "cached_pipeline_seconds": 0.034914493560791016,
+    "prediction": "OK",
+    "map_sha256": "56742fd288da49fef52821a93708689fe340af47e2e6523608dcb14ad79dbf15"
+  },
+  {
+    "image": "macaroni1/train/good/0009.JPG",
+    "kind": "calibration",
+    "label": 0,
+    "score": 0.21493196686108906,
+    "map": "anomaly_maps/seed=7/macaroni1/test/calibration/0009.npy",
+    "cached_pipeline_seconds": 0.03287220001220703,
+    "prediction": "NG",
+    "map_sha256": "21fad5b64870017d522eec1323010b6befe08e083277fb85307197947b95e108"
+  },
+  {
+    "image": "macaroni1/train/good/0010.JPG",
+    "kind": "calibration",
+    "label": 0,
+    "score": 0.11926310857137044,
+    "map": "anomaly_maps/seed=7/macaroni1/test/calibration/0010.npy",
+    "cached_pipeline_seconds": 0.03628420829772949,
+    "prediction": "OK",
+    "map_sha256": "adcc1fce7a09780dcba5634d8745e10322dc8472e835ceeb681308c5f10c4c93"
+  },
+  {
+    "image": "macaroni1/train/good/0012.JPG",
+    "kind": "calibration",
+    "label": 0,
+    "score": 0.12079038421312968,
+    "map": "anomaly_maps/seed=7/macaroni1/test/calibration/0012.npy",
+    "cached_pipeline_seconds": 0.03792691230773926,
+    "prediction": "OK",
+    "map_sha256": "42190cd706f9ae8e7c0f8fbcb73080cf3200d68e8e1b1779945d1c9e3ebcc489"
+  },
+  {
+    "image": "macaroni1/train/good/0014.JPG",
+    "kind": "calibration",
+    "label": 0,
+    "score": 0.12027983665466309,
+    "map": "anomaly_maps/seed=7/macaroni1/test/calibration/0014.npy",
+    "cached_pipeline_seconds": 0.03588676452636719,
+    "prediction": "OK",
+    "map_sha256": "011ee0472012e8893df462aba02ae7c9584f7b93e122e51830bb14fb8be464ea"
+  },
+  {
+    "image": "macaroni1/train/good/0015.JPG",
+    "kind": "calibration",
+    "label": 0,
+    "score": 0.1212545613447825,
+    "map": "anomaly_maps/seed=7/macaroni1/test/calibration/0015.npy",
+    "cached_pipeline_seconds": 0.03732442855834961,
+    "prediction": "OK",
+    "map_sha256": "b92be77cac4a2c1afc4d20bcd1155cfa6ea78a0c3d746335bb6678e5120a8162"
+  },
+  {
+    "image": "macaroni1/train/good/0017.JPG",
+    "kind": "calibration",
+    "label": 0,
+    "score": 0.12245610157648722,
+    "map": "anomaly_maps/seed=7/macaroni1/test/calibration/0017.npy",
+    "cached_pipeline_seconds": 0.03469061851501465,
+    "prediction": "OK",
+    "map_sha256": "4f3e078302d2062ac143adea4cc5a582c16806fcce3364d618fed738ad0b447c"
+  },
+  {
+    "image": "macaroni1/train/good/0018.JPG",
+    "kind": "calibration",
+    "label": 0,
+    "score": 0.13361118833223978,
+    "map": "anomaly_maps/seed=7/macaroni1/test/calibration/0018.npy",
+    "cached_pipeline_seconds": 0.03304600715637207,
+    "prediction": "OK",
+    "map_sha256": "8583194d0fda298e2ddb4f9cad2448bfbcf9cee804c2c2266bcc8153432fe76f"
+  },
+  {
+    "image": "macaroni1/train/good/0019.JPG",
+    "kind": "calibration",
+    "label": 0,
+    "score": 0.12859092950820922,
+    "map": "anomaly_maps/seed=7/macaroni1/test/calibration/0019.npy",
+    "cached_pipeline_seconds": 0.032730817794799805,
+    "prediction": "OK",
+    "map_sha256": "69b4b1eb491a02e64ddc59658904b809619e371acb37bf9b321c71db0dbd349c"
+  },
+  {
+    "image": "macaroni1/train/good/0020.JPG",
+    "kind": "calibration",
+    "label": 0,
+    "score": 0.1404057463010152,
+    "map": "anomaly_maps/seed=7/macaroni1/test/calibration/0020.npy",
+    "cached_pipeline_seconds": 0.03514289855957031,
+    "prediction": "OK",
+    "map_sha256": "ce303b9bcf28d54cf5366e38068187ed23124ad18c279b3470cd10e9017a09f6"
+  },
+  {
+    "image": "macaroni1/train/good/0021.JPG",
+    "kind": "calibration",
+    "label": 0,
+    "score": 0.12101132273674012,
+    "map": "anomaly_maps/seed=7/macaroni1/test/calibration/0021.npy",
+    "cached_pipeline_seconds": 0.033467769622802734,
+    "prediction": "OK",
+    "map_sha256": "1667c7b2b526bf8a984d2111eeab916d72a1c167743fb66835134fbfd93f076e"
+  },
+  {
+    "image": "macaroni1/train/good/0022.JPG",
+    "kind": "calibration",
+    "label": 0,
+    "score": 0.11677432854970296,
+    "map": "anomaly_maps/seed=7/macaroni1/test/calibration/0022.npy",
+    "cached_pipeline_seconds": 0.03358650207519531,
+    "prediction": "OK",
+    "map_sha256": "9dc600371ac358446c1b91e55d594fa67619e1ecfcfe248fe3b064f7130da599"
+  },
+  {
+    "image": "macaroni1/train/good/0023.JPG",
+    "kind": "calibration",
+    "label": 0,
+    "score": 0.13414907455444336,
+    "map": "anomaly_maps/seed=7/macaroni1/test/calibration/0023.npy",
+    "cached_pipeline_seconds": 0.03328299522399902,
+    "prediction": "OK",
+    "map_sha256": "5358333a9c29153c24091287983d63e885ef47754e0f97be8b5e949258984d73"
+  },
+  {
+    "image": "macaroni1/train/good/0025.JPG",
+    "kind": "calibration",
+    "label": 0,
+    "score": 0.11815753976504008,
+    "map": "anomaly_maps/seed=7/macaroni1/test/calibration/0025.npy",
+    "cached_pipeline_seconds": 0.03477907180786133,
+    "prediction": "OK",
+    "map_sha256": "4fc405b2886ce9f5bfd8b4ed6075e94bf7f9dd04b96680a0535c0868fa089fef"
+  },
+  {
+    "image": "macaroni1/train/good/0028.JPG",
+    "kind": "calibration",
+    "label": 0,
+    "score": 0.12799296577771505,
+    "map": "anomaly_maps/seed=7/macaroni1/test/calibration/0028.npy",
+    "cached_pipeline_seconds": 0.0338900089263916,
+    "prediction": "OK",
+    "map_sha256": "ee9cbc0364de3d477c514b6b42c26d39dca434d2edd8659f095d7a08ed8863df"
+  },
+  {
+    "image": "macaroni1/train/good/0029.JPG",
+    "kind": "calibration",
+    "label": 0,
+    "score": 0.1327836235364278,
+    "map": "anomaly_maps/seed=7/macaroni1/test/calibration/0029.npy",
+    "cached_pipeline_seconds": 0.034668684005737305,
+    "prediction": "OK",
+    "map_sha256": "6fbda03db4e85b780e9d8f9883557aec46269f40d62d716c4c5f9ff562876ee8"
+  },
+  {
+    "image": "macaroni1/train/good/0030.JPG",
+    "kind": "calibration",
+    "label": 0,
+    "score": 0.12088582515716553,
+    "map": "anomaly_maps/seed=7/macaroni1/test/calibration/0030.npy",
+    "cached_pipeline_seconds": 0.03370857238769531,
+    "prediction": "OK",
+    "map_sha256": "1253ad4c1591e244ad373f2c22bfb31b62cc5e0a219b27211163c3e17a52797e"
+  },
+  {
+    "image": "macaroni1/train/good/0031.JPG",
+    "kind": "calibration",
+    "label": 0,
+    "score": 0.12793229619661967,
+    "map": "anomaly_maps/seed=7/macaroni1/test/calibration/0031.npy",
+    "cached_pipeline_seconds": 0.034508466720581055,
+    "prediction": "OK",
+    "map_sha256": "3f1d5e980ee9635371ccaff14f2d826c8e84549c61f5b2def2af4549fa148c4c"
+  },
+  {
+    "image": "macaroni1/train/good/0032.JPG",
+    "kind": "calibration",
+    "label": 0,
+    "score": 0.11820184191068013,
+    "map": "anomaly_maps/seed=7/macaroni1/test/calibration/0032.npy",
+    "cached_pipeline_seconds": 0.03380441665649414,
+    "prediction": "OK",
+    "map_sha256": "ab354af15072c903c22fa3963514b28b1c89756e2b1419c800586669d2c720dd"
+  },
+  {
+    "image": "macaroni1/train/good/0033.JPG",
+    "kind": "calibration",
+    "label": 0,
+    "score": 0.11941311955451965,
+    "map": "anomaly_maps/seed=7/macaroni1/test/calibration/0033.npy",
+    "cached_pipeline_seconds": 0.03495311737060547,
+    "prediction": "OK",
+    "map_sha256": "932b4595f54e1b756ec628b285ca7b4792e479b83a43efdd24047b56b90a04fd"
+  },
+  {
+    "image": "macaroni1/train/good/0034.JPG",
+    "kind": "calibration",
+    "label": 0,
+    "score": 0.12193764050801595,
+    "map": "anomaly_maps/seed=7/macaroni1/test/calibration/0034.npy",
+    "cached_pipeline_seconds": 0.0342714786529541,
+    "prediction": "OK",
+    "map_sha256": "c1d33664823af7b9ae54e325284bc31846f80c440f3cdc0fbaa86be330323c37"
+  },
+  {
+    "image": "macaroni1/train/good/0035.JPG",
+    "kind": "calibration",
+    "label": 0,
+    "score": 0.1237185021241506,
+    "map": "anomaly_maps/seed=7/macaroni1/test/calibration/0035.npy",
+    "cached_pipeline_seconds": 0.0343170166015625,
+    "prediction": "OK",
+    "map_sha256": "4f5b7986407d457d07a4438c6ef61a2e06fd1ae656745536cdd52f2bb6f73ff7"
+  },
+  {
+    "image": "macaroni1/train/good/0036.JPG",
+    "kind": "calibration",
+    "label": 0,
+    "score": 0.11712226271629333,
+    "map": "anomaly_maps/seed=7/macaroni1/test/calibration/0036.npy",
+    "cached_pipeline_seconds": 0.0354616641998291,
+    "prediction": "OK",
+    "map_sha256": "ddf4b4e78e62e2259e336b37e5a1492b3babbba3512f93fe35dd61a7d949b814"
+  },
+  {
+    "image": "macaroni1/train/good/0037.JPG",
+    "kind": "calibration",
+    "label": 0,
+    "score": 0.1358856757481893,
+    "map": "anomaly_maps/seed=7/macaroni1/test/calibration/0037.npy",
+    "cached_pipeline_seconds": 0.033580780029296875,
+    "prediction": "OK",
+    "map_sha256": "e94b726d41e92662741cef6e615f7225306485ed0df7e1be87039a138aebf9df"
+  },
+  {
+    "image": "macaroni1/train/good/0038.JPG",
+    "kind": "calibration",
+    "label": 0,
+    "score": 0.12024175723393758,
+    "map": "anomaly_maps/seed=7/macaroni1/test/calibration/0038.npy",
+    "cached_pipeline_seconds": 0.03318977355957031,
+    "prediction": "OK",
+    "map_sha256": "5bc0786e386a0c1a1972d8ed30d99a004276ba0281b97118189f899463a83677"
+  },
+  {
+    "image": "macaroni1/train/good/0039.JPG",
+    "kind": "calibration",
+    "label": 0,
+    "score": 0.1345800995826721,
+    "map": "anomaly_maps/seed=7/macaroni1/test/calibration/0039.npy",
+    "cached_pipeline_seconds": 0.03577733039855957,
+    "prediction": "OK",
+    "map_sha256": "74f8fa7fc9848233f8b49f5bca104bbdeca42d3acb4f207a094a57adb2110593"
+  },
+  {
+    "image": "macaroni1/train/good/0040.JPG",
+    "kind": "calibration",
+    "label": 0,
+    "score": 0.129213676850001,
+    "map": "anomaly_maps/seed=7/macaroni1/test/calibration/0040.npy",
+    "cached_pipeline_seconds": 0.03803586959838867,
+    "prediction": "OK",
+    "map_sha256": "d399ea838eee76b636a91b47c6e29492b7545f65c697b7a7d3300ab0dcc60b33"
+  },
+  {
+    "image": "macaroni1/train/good/0041.JPG",
+    "kind": "calibration",
+    "label": 0,
+    "score": 0.12877521912256876,
+    "map": "anomaly_maps/seed=7/macaroni1/test/calibration/0041.npy",
+    "cached_pipeline_seconds": 0.039568424224853516,
+    "prediction": "OK",
+    "map_sha256": "ec71604debf62217c85a32399058191a6fc35e0a43448782268196340a3f3cd0"
+  },
+  {
+    "image": "macaroni1/train/good/0042.JPG",
+    "kind": "calibration",
+    "label": 0,
+    "score": 0.12548628250757854,
+    "map": "anomaly_maps/seed=7/macaroni1/test/calibration/0042.npy",
+    "cached_pipeline_seconds": 0.044969797134399414,
+    "prediction": "OK",
+    "map_sha256": "8cde827333893d6f15376d566fe2750dbe82c736026e46cc98e83558ecc8d4d8"
+  },
+  {
+    "image": "macaroni1/train/good/0043.JPG",
+    "kind": "calibration",
+    "label": 0,
+    "score": 0.12285685737927755,
+    "map": "anomaly_maps/seed=7/macaroni1/test/calibration/0043.npy",
+    "cached_pipeline_seconds": 0.0347287654876709,
+    "prediction": "OK",
+    "map_sha256": "1bdc4c6996d36f4f216132a82b7e6cf4b63969ce884ffc5c0208ba17926ca9dd"
+  },
+  {
+    "image": "macaroni1/train/good/0044.JPG",
+    "kind": "calibration",
+    "label": 0,
+    "score": 0.15162690877914428,
+    "map": "anomaly_maps/seed=7/macaroni1/test/calibration/0044.npy",
+    "cached_pipeline_seconds": 0.034461021423339844,
+    "prediction": "NG",
+    "map_sha256": "6ee2f15c908d2139dc14c1c954a61d9cc6050a071a0aef1a12bb851299d3c2d0"
+  },
+  {
+    "image": "macaroni1/train/good/0045.JPG",
+    "kind": "calibration",
+    "label": 0,
+    "score": 0.11388015548388163,
+    "map": "anomaly_maps/seed=7/macaroni1/test/calibration/0045.npy",
+    "cached_pipeline_seconds": 0.0356755256652832,
+    "prediction": "OK",
+    "map_sha256": "b325022bd65a44d8d9874ce7bcd4ee28915d1e5819dd143baaac50bce07c070d"
+  },
+  {
+    "image": "macaroni1/train/good/0047.JPG",
+    "kind": "calibration",
+    "label": 0,
+    "score": 0.1370192845662435,
+    "map": "anomaly_maps/seed=7/macaroni1/test/calibration/0047.npy",
+    "cached_pipeline_seconds": 0.0332944393157959,
+    "prediction": "OK",
+    "map_sha256": "442962203813d3ebffcae7d617c89cb9306fb9449a2ec4b76ed72ebb8ae141b8"
+  },
+  {
+    "image": "macaroni1/train/good/0048.JPG",
+    "kind": "calibration",
+    "label": 0,
+    "score": 0.12278800209363301,
+    "map": "anomaly_maps/seed=7/macaroni1/test/calibration/0048.npy",
+    "cached_pipeline_seconds": 0.03299140930175781,
+    "prediction": "OK",
+    "map_sha256": "0f11c2749b4655926d16f0e0caaa6c2c9f193f3dfd268100a9ec97b5dac3dd70"
+  },
+  {
+    "image": "macaroni1/train/good/0049.JPG",
+    "kind": "calibration",
+    "label": 0,
+    "score": 0.12711066404978436,
+    "map": "anomaly_maps/seed=7/macaroni1/test/calibration/0049.npy",
+    "cached_pipeline_seconds": 0.03396010398864746,
+    "prediction": "OK",
+    "map_sha256": "3cc4148c1db6ad980525c137fa3e8191a43478156a77b0a5de9b02d2e77867a1"
+  },
+  {
+    "image": "macaroni1/train/good/0050.JPG",
+    "kind": "calibration",
+    "label": 0,
+    "score": 0.12592275937398276,
+    "map": "anomaly_maps/seed=7/macaroni1/test/calibration/0050.npy",
+    "cached_pipeline_seconds": 0.03895926475524902,
+    "prediction": "OK",
+    "map_sha256": "4fc6ae82cb00f28dbd6736d0258ec7c774ad9082339a1eb93287f19303a93334"
+  },
+  {
+    "image": "macaroni1/train/good/0051.JPG",
+    "kind": "calibration",
+    "label": 0,
+    "score": 0.12865934173266094,
+    "map": "anomaly_maps/seed=7/macaroni1/test/calibration/0051.npy",
+    "cached_pipeline_seconds": 0.03570675849914551,
+    "prediction": "OK",
+    "map_sha256": "cf6b4d36cbc2b54bfc67e8a53a08b6ed195dd0528650b47d65eba2e770ca7508"
+  },
+  {
+    "image": "macaroni1/train/good/0052.JPG",
+    "kind": "calibration",
+    "label": 0,
+    "score": 0.1340746561686198,
+    "map": "anomaly_maps/seed=7/macaroni1/test/calibration/0052.npy",
+    "cached_pipeline_seconds": 0.033660173416137695,
+    "prediction": "OK",
+    "map_sha256": "60f0edede0c04a1bc2cbf4a3dea0a540de882c3edd538fffb2af5aebfed74e6f"
+  },
+  {
+    "image": "macaroni1/train/good/0053.JPG",
+    "kind": "calibration",
+    "label": 0,
+    "score": 0.1219688097635905,
+    "map": "anomaly_maps/seed=7/macaroni1/test/calibration/0053.npy",
+    "cached_pipeline_seconds": 0.03497815132141113,
+    "prediction": "OK",
+    "map_sha256": "b79427aa8e74121bd4c9542d5e534b0714db7bd88eed64d8f981de7991fe0dcc"
+  },
+  {
+    "image": "macaroni1/train/good/0054.JPG",
+    "kind": "calibration",
+    "label": 0,
+    "score": 0.12962364355723063,
+    "map": "anomaly_maps/seed=7/macaroni1/test/calibration/0054.npy",
+    "cached_pipeline_seconds": 0.034722328186035156,
+    "prediction": "OK",
+    "map_sha256": "bb70af665562cdfc99d9eb24f14b31979060e01a396f90e2645354d8a0bdb7ce"
+  },
+  {
+    "image": "macaroni1/train/good/0055.JPG",
+    "kind": "calibration",
+    "label": 0,
+    "score": 0.12786516547203064,
+    "map": "anomaly_maps/seed=7/macaroni1/test/calibration/0055.npy",
+    "cached_pipeline_seconds": 0.0340731143951416,
+    "prediction": "OK",
+    "map_sha256": "22ade3ad51214a6887ba0c60060d07dca72536d729eb9d01e4ced43de22af25d"
+  },
+  {
+    "image": "macaroni1/train/good/0056.JPG",
+    "kind": "calibration",
+    "label": 0,
+    "score": 0.1372587243715922,
+    "map": "anomaly_maps/seed=7/macaroni1/test/calibration/0056.npy",
+    "cached_pipeline_seconds": 0.03541970252990723,
+    "prediction": "OK",
+    "map_sha256": "dca9c67268977f5721e2540880e379ed0655a58c959993f32da569ff0fdc32cd"
+  },
+  {
+    "image": "macaroni1/train/good/0057.JPG",
+    "kind": "calibration",
+    "label": 0,
+    "score": 0.13126105467478436,
+    "map": "anomaly_maps/seed=7/macaroni1/test/calibration/0057.npy",
+    "cached_pipeline_seconds": 0.041672706604003906,
+    "prediction": "OK",
+    "map_sha256": "1785ee9106b3f845560bb7fef6adc44aa561d4cd46dcc1a49bc7a2e5ba0aec17"
+  },
+  {
+    "image": "macaroni1/train/good/0058.JPG",
+    "kind": "calibration",
+    "label": 0,
+    "score": 0.14000691771507262,
+    "map": "anomaly_maps/seed=7/macaroni1/test/calibration/0058.npy",
+    "cached_pipeline_seconds": 0.03523063659667969,
+    "prediction": "OK",
+    "map_sha256": "85698cd27087fae33aa5c449a07ef71b2f5d6c8ef4cd00e1d13747f12556f090"
+  },
+  {
+    "image": "macaroni1/train/good/0059.JPG",
+    "kind": "calibration",
+    "label": 0,
+    "score": 0.12367313305536906,
+    "map": "anomaly_maps/seed=7/macaroni1/test/calibration/0059.npy",
+    "cached_pipeline_seconds": 0.03399801254272461,
+    "prediction": "OK",
+    "map_sha256": "eb675d7f04ed7fbe335be13b4bc66dd63966adf90f7fa83d70e5f6e8463dfcec"
+  },
+  {
+    "image": "macaroni1/train/good/0060.JPG",
+    "kind": "calibration",
+    "label": 0,
+    "score": 0.15052865942319235,
+    "map": "anomaly_maps/seed=7/macaroni1/test/calibration/0060.npy",
+    "cached_pipeline_seconds": 0.03442573547363281,
+    "prediction": "NG",
+    "map_sha256": "9f7cdf5c056afbbc1fb62853d461b10ab030325f875d93a81e1cc3d043243c8b"
+  },
+  {
+    "image": "macaroni1/train/good/0061.JPG",
+    "kind": "calibration",
+    "label": 0,
+    "score": 0.128645662466685,
+    "map": "anomaly_maps/seed=7/macaroni1/test/calibration/0061.npy",
+    "cached_pipeline_seconds": 0.0341038703918457,
+    "prediction": "OK",
+    "map_sha256": "5f0dc717e2cc7501ad8ec49d8c3fa79527ee2ac40c2eee8f2ed945ae6fff387c"
+  },
+  {
+    "image": "macaroni1/train/good/0062.JPG",
+    "kind": "calibration",
+    "label": 0,
+    "score": 0.12233358025550842,
+    "map": "anomaly_maps/seed=7/macaroni1/test/calibration/0062.npy",
+    "cached_pipeline_seconds": 0.03463268280029297,
+    "prediction": "OK",
+    "map_sha256": "122775cf59043d0c1f7bd1699a0a99912eb7c81cd925f5ef69521620c3ac62b4"
+  },
+  {
+    "image": "macaroni1/train/good/0063.JPG",
+    "kind": "calibration",
+    "label": 0,
+    "score": 0.12147276401519776,
+    "map": "anomaly_maps/seed=7/macaroni1/test/calibration/0063.npy",
+    "cached_pipeline_seconds": 0.03461766242980957,
+    "prediction": "OK",
+    "map_sha256": "5ab1f34c680cb9a66b583217126394c97b2cb3868c5c1bf2d4aeb61934d769f4"
+  },
+  {
+    "image": "macaroni1/train/good/0064.JPG",
+    "kind": "calibration",
+    "label": 0,
+    "score": 0.14192678531010947,
+    "map": "anomaly_maps/seed=7/macaroni1/test/calibration/0064.npy",
+    "cached_pipeline_seconds": 0.03497648239135742,
+    "prediction": "OK",
+    "map_sha256": "635fe9a888606e3e288c58a317606487db902963caea76e66d8b5fca35495a1d"
+  },
+  {
+    "image": "macaroni1/train/good/0065.JPG",
+    "kind": "calibration",
+    "label": 0,
+    "score": 0.1332281271616618,
+    "map": "anomaly_maps/seed=7/macaroni1/test/calibration/0065.npy",
+    "cached_pipeline_seconds": 0.034998416900634766,
+    "prediction": "OK",
+    "map_sha256": "c029360f01f1ef5ce822b8a2e7f68d7cc374daa5a8f88aa39e93c882b99b3ec8"
+  },
+  {
+    "image": "macaroni1/train/good/0066.JPG",
+    "kind": "calibration",
+    "label": 0,
+    "score": 0.14480956594149272,
+    "map": "anomaly_maps/seed=7/macaroni1/test/calibration/0066.npy",
+    "cached_pipeline_seconds": 0.03511524200439453,
+    "prediction": "OK",
+    "map_sha256": "6d2ca7accf7b76c9c0bdae21bab8ac45fdefb8925670c32d2b34a921e13a3340"
+  },
+  {
+    "image": "macaroni1/train/good/0067.JPG",
+    "kind": "calibration",
+    "label": 0,
+    "score": 0.1388073722521464,
+    "map": "anomaly_maps/seed=7/macaroni1/test/calibration/0067.npy",
+    "cached_pipeline_seconds": 0.035483598709106445,
+    "prediction": "OK",
+    "map_sha256": "02b98a105965121777877221cd2512c90cec28f1d74ee0c990b15e3cf8a7f154"
+  },
+  {
+    "image": "macaroni1/train/good/0068.JPG",
+    "kind": "calibration",
+    "label": 0,
+    "score": 0.12523213227589924,
+    "map": "anomaly_maps/seed=7/macaroni1/test/calibration/0068.npy",
+    "cached_pipeline_seconds": 0.03516507148742676,
+    "prediction": "OK",
+    "map_sha256": "8c0a245407697a7eae6db5bb82ec9f085434d0a806e14310a407b02eebfd80ae"
+  },
+  {
+    "image": "macaroni1/train/good/0069.JPG",
+    "kind": "calibration",
+    "label": 0,
+    "score": 0.12194516857465108,
+    "map": "anomaly_maps/seed=7/macaroni1/test/calibration/0069.npy",
+    "cached_pipeline_seconds": 0.03548312187194824,
+    "prediction": "OK",
+    "map_sha256": "6f301ef47ad96f7dd725a2beb95c3f26073a35ddffed0a58b283225efbf90632"
+  },
+  {
+    "image": "macaroni1/train/good/0070.JPG",
+    "kind": "calibration",
+    "label": 0,
+    "score": 0.12964025139808655,
+    "map": "anomaly_maps/seed=7/macaroni1/test/calibration/0070.npy",
+    "cached_pipeline_seconds": 0.034914493560791016,
+    "prediction": "OK",
+    "map_sha256": "097f568f755fb3f37592a0a69562a49b1b51f0bc192d25054b4b603495571bb3"
+  },
+  {
+    "image": "macaroni1/train/good/0071.JPG",
+    "kind": "calibration",
+    "label": 0,
+    "score": 0.12220234672228496,
+    "map": "anomaly_maps/seed=7/macaroni1/test/calibration/0071.npy",
+    "cached_pipeline_seconds": 0.034088850021362305,
+    "prediction": "OK",
+    "map_sha256": "bbe31104a24c38430f7407da9f928c3fffdb639598e84a57d1dbbb9584a6a076"
+  },
+  {
+    "image": "macaroni1/train/good/0072.JPG",
+    "kind": "calibration",
+    "label": 0,
+    "score": 0.1414660652478536,
+    "map": "anomaly_maps/seed=7/macaroni1/test/calibration/0072.npy",
+    "cached_pipeline_seconds": 0.03451085090637207,
+    "prediction": "OK",
+    "map_sha256": "77e2e28f1a1ee6125d4b206d8f43670bd0a212e0932d629903e4b7549f23a273"
+  },
+  {
+    "image": "macaroni1/train/good/0073.JPG",
+    "kind": "calibration",
+    "label": 0,
+    "score": 0.1364603002866109,
+    "map": "anomaly_maps/seed=7/macaroni1/test/calibration/0073.npy",
+    "cached_pipeline_seconds": 0.033875465393066406,
+    "prediction": "OK",
+    "map_sha256": "da1334967be55a3f4b5ce51a98a51f80d4954fba877ae5df8011c3ea8bd4fca7"
+  },
+  {
+    "image": "macaroni1/train/good/0074.JPG",
+    "kind": "calibration",
+    "label": 0,
+    "score": 0.12229660153388977,
+    "map": "anomaly_maps/seed=7/macaroni1/test/calibration/0074.npy",
+    "cached_pipeline_seconds": 0.03400754928588867,
+    "prediction": "OK",
+    "map_sha256": "3090911e9c64b33fd6d9d8d9892fabf0d39d54d6b0b74d357358c5f7648c413e"
+  },
+  {
+    "image": "macaroni1/train/good/0075.JPG",
+    "kind": "calibration",
+    "label": 0,
+    "score": 0.13931116859118145,
+    "map": "anomaly_maps/seed=7/macaroni1/test/calibration/0075.npy",
+    "cached_pipeline_seconds": 0.03386521339416504,
+    "prediction": "OK",
+    "map_sha256": "21998d1197395dc9cf09f0371aa4d05aa89bcce6f1a86c33803a6ce284e4170c"
+  },
+  {
+    "image": "macaroni1/train/good/0076.JPG",
+    "kind": "calibration",
+    "label": 0,
+    "score": 0.13856502374013266,
+    "map": "anomaly_maps/seed=7/macaroni1/test/calibration/0076.npy",
+    "cached_pipeline_seconds": 0.035599708557128906,
+    "prediction": "OK",
+    "map_sha256": "14dca7065bb9cd01026ac229fc9a05abe1e7df0594c099076e368828a04622e4"
+  },
+  {
+    "image": "macaroni1/train/good/0077.JPG",
+    "kind": "calibration",
+    "label": 0,
+    "score": 0.10824780464172364,
+    "map": "anomaly_maps/seed=7/macaroni1/test/calibration/0077.npy",
+    "cached_pipeline_seconds": 0.03371906280517578,
+    "prediction": "OK",
+    "map_sha256": "8f363b76df3d60091ca06efbdec368b57c10ee6cdae0ea9d71b3259d104fcd76"
+  },
+  {
+    "image": "macaroni1/train/good/0078.JPG",
+    "kind": "calibration",
+    "label": 0,
+    "score": 0.13966832359631856,
+    "map": "anomaly_maps/seed=7/macaroni1/test/calibration/0078.npy",
+    "cached_pipeline_seconds": 0.03474020957946777,
+    "prediction": "OK",
+    "map_sha256": "cc67c74f2b046481226f04affcc84c6854ddef4d0400d218445d33233ed98271"
+  },
+  {
+    "image": "macaroni1/train/good/0079.JPG",
+    "kind": "calibration",
+    "label": 0,
+    "score": 0.1342949628829956,
+    "map": "anomaly_maps/seed=7/macaroni1/test/calibration/0079.npy",
+    "cached_pipeline_seconds": 0.034508466720581055,
+    "prediction": "OK",
+    "map_sha256": "cd055aade19a1296d4dfcbf03c12331e350091139a38a9ad16c7c4b7afd9960c"
+  },
+  {
+    "image": "macaroni1/train/good/0080.JPG",
+    "kind": "calibration",
+    "label": 0,
+    "score": 0.10779415766398112,
+    "map": "anomaly_maps/seed=7/macaroni1/test/calibration/0080.npy",
+    "cached_pipeline_seconds": 0.03459286689758301,
+    "prediction": "OK",
+    "map_sha256": "54cb3bbb2f4f043625e8fbeac3dc9c0fd4fa42aa4a42e0acc3ec31e4d524fa9f"
+  },
+  {
+    "image": "macaroni1/train/good/0081.JPG",
+    "kind": "calibration",
+    "label": 0,
+    "score": 0.11539144118626912,
+    "map": "anomaly_maps/seed=7/macaroni1/test/calibration/0081.npy",
+    "cached_pipeline_seconds": 0.034223318099975586,
+    "prediction": "OK",
+    "map_sha256": "bda78c1eed525081b78845e28085cc2ed2b9b9a651c84264709f74a1a487bd60"
+  },
+  {
+    "image": "macaroni1/train/good/0082.JPG",
+    "kind": "calibration",
+    "label": 0,
+    "score": 0.12328194379806519,
+    "map": "anomaly_maps/seed=7/macaroni1/test/calibration/0082.npy",
+    "cached_pipeline_seconds": 0.03448200225830078,
+    "prediction": "OK",
+    "map_sha256": "d01701a565043bfb940520ac1475a6e4fd47873476e2b103254cf9c8bd8b7c9d"
+  },
+  {
+    "image": "macaroni1/train/good/0083.JPG",
+    "kind": "calibration",
+    "label": 0,
+    "score": 0.1239401638507843,
+    "map": "anomaly_maps/seed=7/macaroni1/test/calibration/0083.npy",
+    "cached_pipeline_seconds": 0.03634500503540039,
+    "prediction": "OK",
+    "map_sha256": "3e86aae7bcc97ede8015d40cd72bfd620f396b77322a8a800c95dc4c3b5a6d40"
+  },
+  {
+    "image": "macaroni1/train/good/0084.JPG",
+    "kind": "calibration",
+    "label": 0,
+    "score": 0.12399678826332092,
+    "map": "anomaly_maps/seed=7/macaroni1/test/calibration/0084.npy",
+    "cached_pipeline_seconds": 0.03848862648010254,
+    "prediction": "OK",
+    "map_sha256": "bd785ebf95ae7f6239769587f5c61885ca6b1187de2835a28f217562db9f5c03"
+  },
+  {
+    "image": "macaroni1/train/good/0085.JPG",
+    "kind": "calibration",
+    "label": 0,
+    "score": 0.12571593125661215,
+    "map": "anomaly_maps/seed=7/macaroni1/test/calibration/0085.npy",
+    "cached_pipeline_seconds": 0.04559063911437988,
+    "prediction": "OK",
+    "map_sha256": "72bb33f421881ae3d0fec901d1c56e381602aeee628e25817c273b5c0741fbeb"
+  },
+  {
+    "image": "macaroni1/train/good/0086.JPG",
+    "kind": "calibration",
+    "label": 0,
+    "score": 0.1369346300760905,
+    "map": "anomaly_maps/seed=7/macaroni1/test/calibration/0086.npy",
+    "cached_pipeline_seconds": 0.0566403865814209,
+    "prediction": "OK",
+    "map_sha256": "84a6ad6bc6413883559e66594125a95eda45e96a74a25ab8da365074ac3445c1"
+  },
+  {
+    "image": "macaroni1/train/good/0087.JPG",
+    "kind": "calibration",
+    "label": 0,
+    "score": 0.12837263544400532,
+    "map": "anomaly_maps/seed=7/macaroni1/test/calibration/0087.npy",
+    "cached_pipeline_seconds": 0.05131196975708008,
+    "prediction": "OK",
+    "map_sha256": "2f4ee25ae975ee315fcad5493ef8b57df009e7c86ff016b3149cf1d4566836b8"
+  },
+  {
+    "image": "macaroni1/train/good/0088.JPG",
+    "kind": "calibration",
+    "label": 0,
+    "score": 0.13354183634122213,
+    "map": "anomaly_maps/seed=7/macaroni1/test/calibration/0088.npy",
+    "cached_pipeline_seconds": 0.05240035057067871,
+    "prediction": "OK",
+    "map_sha256": "030f0f97882dc33965c9a9c64fc77ee25b96f407eef7531dbda45b32556115a5"
+  },
+  {
+    "image": "macaroni1/train/good/0089.JPG",
+    "kind": "calibration",
+    "label": 0,
+    "score": 0.12332970301310221,
+    "map": "anomaly_maps/seed=7/macaroni1/test/calibration/0089.npy",
+    "cached_pipeline_seconds": 0.04945516586303711,
+    "prediction": "OK",
+    "map_sha256": "2d8f97c6a2921ced59be58857cc65de681f6fbedf31f18e06ad423a14e049e06"
+  },
+  {
+    "image": "macaroni1/train/good/0090.JPG",
+    "kind": "calibration",
+    "label": 0,
+    "score": 0.12427026629447938,
+    "map": "anomaly_maps/seed=7/macaroni1/test/calibration/0090.npy",
+    "cached_pipeline_seconds": 0.05146455764770508,
+    "prediction": "OK",
+    "map_sha256": "d2f37c4ba8dd8cb54eca56e623ddc32592daf45a2bfd398fff429f832f1ae678"
+  },
+  {
+    "image": "macaroni1/train/good/0091.JPG",
+    "kind": "calibration",
+    "label": 0,
+    "score": 0.1387837827205658,
+    "map": "anomaly_maps/seed=7/macaroni1/test/calibration/0091.npy",
+    "cached_pipeline_seconds": 0.04996299743652344,
+    "prediction": "OK",
+    "map_sha256": "cb36584d3eebfae247e173c39c75ca91bdb378ef9d0b7f8400bb09925111318e"
+  },
+  {
+    "image": "macaroni1/train/good/0092.JPG",
+    "kind": "calibration",
+    "label": 0,
+    "score": 0.12161739071210226,
+    "map": "anomaly_maps/seed=7/macaroni1/test/calibration/0092.npy",
+    "cached_pipeline_seconds": 0.05252265930175781,
+    "prediction": "OK",
+    "map_sha256": "f9ce3e1a1ee250b90424a150896633726bfe0ac4c6a83e6d3be4372f7f9ada7e"
+  },
+  {
+    "image": "macaroni1/train/good/0093.JPG",
+    "kind": "calibration",
+    "label": 0,
+    "score": 0.1250164806842804,
+    "map": "anomaly_maps/seed=7/macaroni1/test/calibration/0093.npy",
+    "cached_pipeline_seconds": 0.04941296577453613,
+    "prediction": "OK",
+    "map_sha256": "d00462395a176ff21b3abd8e0e558405ca1e1a2c3ee7d4c3a61b80ba5554f69c"
+  },
+  {
+    "image": "macaroni1/train/good/0094.JPG",
+    "kind": "calibration",
+    "label": 0,
+    "score": 0.12092817823092143,
+    "map": "anomaly_maps/seed=7/macaroni1/test/calibration/0094.npy",
+    "cached_pipeline_seconds": 0.043297767639160156,
+    "prediction": "OK",
+    "map_sha256": "b6f87384e062cb10aa857d0aba6d124108530efc5064fa9fe8204a664032b20e"
+  },
+  {
+    "image": "macaroni1/train/good/0095.JPG",
+    "kind": "calibration",
+    "label": 0,
+    "score": 0.12824124296506245,
+    "map": "anomaly_maps/seed=7/macaroni1/test/calibration/0095.npy",
+    "cached_pipeline_seconds": 0.03541135787963867,
+    "prediction": "OK",
+    "map_sha256": "e3f4c411306da84f8bc16eee2241c532e787e152039f800012beb207f569a689"
+  },
+  {
+    "image": "macaroni1/train/good/0096.JPG",
+    "kind": "calibration",
+    "label": 0,
+    "score": 0.11955939928690593,
+    "map": "anomaly_maps/seed=7/macaroni1/test/calibration/0096.npy",
+    "cached_pipeline_seconds": 0.0348207950592041,
+    "prediction": "OK",
+    "map_sha256": "6b500f52a82666e0c2e84e59a7d5a44492eea67acbe8803ff3dd5a39839ec3ca"
+  },
+  {
+    "image": "macaroni1/train/good/0097.JPG",
+    "kind": "calibration",
+    "label": 0,
+    "score": 0.13946443796157837,
+    "map": "anomaly_maps/seed=7/macaroni1/test/calibration/0097.npy",
+    "cached_pipeline_seconds": 0.035030364990234375,
+    "prediction": "OK",
+    "map_sha256": "417338a6065aa4b8a2b0680f793a524261c4e08f92f89b77cd6a6b3ba6ced0f0"
+  },
+  {
+    "image": "macaroni1/train/good/0098.JPG",
+    "kind": "calibration",
+    "label": 0,
+    "score": 0.1204388936360677,
+    "map": "anomaly_maps/seed=7/macaroni1/test/calibration/0098.npy",
+    "cached_pipeline_seconds": 0.036713600158691406,
+    "prediction": "OK",
+    "map_sha256": "9608a4b4f1f850d3128a89a32bbd08c7e0a21eebcfa9c31f941ef5031bb77f0d"
+  },
+  {
+    "image": "macaroni1/train/good/0099.JPG",
+    "kind": "calibration",
+    "label": 0,
+    "score": 0.12493918538093567,
+    "map": "anomaly_maps/seed=7/macaroni1/test/calibration/0099.npy",
+    "cached_pipeline_seconds": 0.03547072410583496,
+    "prediction": "OK",
+    "map_sha256": "23ed933c4e44cc41bc3f20bb09aab40b03c50766ef581aaf27ed65302b54b329"
+  },
+  {
+    "image": "macaroni1/train/good/0101.JPG",
+    "kind": "calibration",
+    "label": 0,
+    "score": 0.146804944674174,
+    "map": "anomaly_maps/seed=7/macaroni1/test/calibration/0101.npy",
+    "cached_pipeline_seconds": 0.039110660552978516,
+    "prediction": "OK",
+    "map_sha256": "f3c520e86abfff58f6d3ee9b42784d2c0653ee2b75ce7c897c366e7be461e1b4"
+  },
+  {
+    "image": "macaroni1/train/good/0102.JPG",
+    "kind": "calibration",
+    "label": 0,
+    "score": 0.12474505106608073,
+    "map": "anomaly_maps/seed=7/macaroni1/test/calibration/0102.npy",
+    "cached_pipeline_seconds": 0.03675508499145508,
+    "prediction": "OK",
+    "map_sha256": "061565bf4c598afe06f7dc5f2ca20672d5572c41542adcf69359c857125f01a8"
+  },
+  {
+    "image": "macaroni1/train/good/0103.JPG",
+    "kind": "calibration",
+    "label": 0,
+    "score": 0.15616212288538614,
+    "map": "anomaly_maps/seed=7/macaroni1/test/calibration/0103.npy",
+    "cached_pipeline_seconds": 0.036376953125,
+    "prediction": "NG",
+    "map_sha256": "92d745f0f4162afba5b4930a927c0897728cf1ed68cea4fe9e9806cb423c8ed2"
+  },
+  {
+    "image": "macaroni1/train/good/0104.JPG",
+    "kind": "calibration",
+    "label": 0,
+    "score": 0.12391837239265442,
+    "map": "anomaly_maps/seed=7/macaroni1/test/calibration/0104.npy",
+    "cached_pipeline_seconds": 0.03354310989379883,
+    "prediction": "OK",
+    "map_sha256": "79e984767b74cd6cee2b3ba7c09645801d7e210450de64f159dae7887fdc6282"
+  },
+  {
+    "image": "macaroni1/train/good/0105.JPG",
+    "kind": "calibration",
+    "label": 0,
+    "score": 0.14488784869511923,
+    "map": "anomaly_maps/seed=7/macaroni1/test/calibration/0105.npy",
+    "cached_pipeline_seconds": 0.03497600555419922,
+    "prediction": "OK",
+    "map_sha256": "abc5ecb8645c70b13d7c2b3eeb037ab57afe8dd38af26809dbe887c8ee484643"
+  },
+  {
+    "image": "macaroni1/train/good/0106.JPG",
+    "kind": "calibration",
+    "label": 0,
+    "score": 0.1279488980770111,
+    "map": "anomaly_maps/seed=7/macaroni1/test/calibration/0106.npy",
+    "cached_pipeline_seconds": 0.038544654846191406,
+    "prediction": "OK",
+    "map_sha256": "faff1c4adefa3359f685c6d52595bd67352b6ee75efe5d2b7d79d9e010799f7d"
+  },
+  {
+    "image": "macaroni1/train/good/0108.JPG",
+    "kind": "calibration",
+    "label": 0,
+    "score": 0.1297780672709147,
+    "map": "anomaly_maps/seed=7/macaroni1/test/calibration/0108.npy",
+    "cached_pipeline_seconds": 0.03570437431335449,
+    "prediction": "OK",
+    "map_sha256": "fe5acf139164f6988404642adb660d3a9dc4d3822691011c849fce9fdc1a1be3"
+  }
+]

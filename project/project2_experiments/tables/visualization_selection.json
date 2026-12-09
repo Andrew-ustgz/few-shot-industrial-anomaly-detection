@@ -1,0 +1,165 @@
+{
+  "fixed_setting": "1-shot seed 0",
+  "calibration_vmax": {
+    "template": 0.9341989755630493,
+    "anomalydino": 0.47232288122177124
+  },
+  "cases": [
+    {
+      "category": "candle",
+      "image": "candle/test/good/0011.JPG",
+      "truth": 0,
+      "shape": [
+        1168,
+        1284
+      ],
+      "mask": null,
+      "template": {
+        "image": "candle/test/good/0011.JPG",
+        "kind": "good",
+        "label": 0,
+        "score": 0.6987879276275635,
+        "map": "maps/good/0011.npz",
+        "nearest_reference": "candle/train/good/0023.JPG",
+        "cached_pipeline_seconds": 0.04929529898799956,
+        "prediction": "OK"
+      },
+      "anomalydino": {
+        "image": "candle/test/good/0011.JPG",
+        "kind": "good",
+        "label": 0,
+        "score": 0.18762669509107416,
+        "map": "anomaly_maps/seed=0/candle/test/good/0011.npy",
+        "cached_pipeline_seconds": 0.06530475616455078,
+        "prediction": "OK"
+      },
+      "case": "Normal product",
+      "figure": "figures/case_01_candle_0011.png"
+    },
+    {
+      "category": "candle",
+      "image": "candle/test/good/0046.JPG",
+      "truth": 0,
+      "shape": [
+        1168,
+        1284
+      ],
+      "mask": null,
+      "template": {
+        "image": "candle/test/good/0046.JPG",
+        "kind": "good",
+        "label": 0,
+        "score": 0.7240187525749207,
+        "map": "maps/good/0046.npz",
+        "nearest_reference": "candle/train/good/0023.JPG",
+        "cached_pipeline_seconds": 0.04814712284132838,
+        "prediction": "NG"
+      },
+      "anomalydino": {
+        "image": "candle/test/good/0046.JPG",
+        "kind": "good",
+        "label": 0,
+        "score": 0.22359408031810413,
+        "map": "anomaly_maps/seed=0/candle/test/good/0046.npy",
+        "cached_pipeline_seconds": 0.06020021438598633,
+        "prediction": "OK"
+      },
+      "case": "Template false alarm corrected",
+      "figure": "figures/case_02_candle_0046.png"
+    },
+    {
+      "category": "candle",
+      "image": "candle/test/bad/004.JPG",
+      "truth": 1,
+      "shape": [
+        1168,
+        1284
+      ],
+      "mask": "candle/ground_truth/bad/004.png",
+      "template": {
+        "image": "candle/test/bad/004.JPG",
+        "kind": "bad",
+        "label": 1,
+        "score": 0.7030116319656372,
+        "map": "maps/bad/004.npz",
+        "nearest_reference": "candle/train/good/0023.JPG",
+        "cached_pipeline_seconds": 0.05129150813445449,
+        "prediction": "OK"
+      },
+      "anomalydino": {
+        "image": "candle/test/bad/004.JPG",
+        "kind": "bad",
+        "label": 1,
+        "score": 0.2841192267157815,
+        "map": "anomaly_maps/seed=0/candle/test/bad/004.npy",
+        "cached_pipeline_seconds": 0.07891273498535156,
+        "prediction": "NG"
+      },
+      "case": "Defect detected by AnomalyDINO",
+      "figure": "figures/case_03_candle_004.png"
+    },
+    {
+      "category": "candle",
+      "image": "candle/test/bad/000.JPG",
+      "truth": 1,
+      "shape": [
+        1168,
+        1284
+      ],
+      "mask": "candle/ground_truth/bad/000.png",
+      "template": {
+        "image": "candle/test/bad/000.JPG",
+        "kind": "bad",
+        "label": 1,
+        "score": 0.6986662745475769,
+        "map": "maps/bad/000.npz",
+        "nearest_reference": "candle/train/good/0023.JPG",
+        "cached_pipeline_seconds": 0.05969377188012004,
+        "prediction": "OK"
+      },
+      "anomalydino": {
+        "image": "candle/test/bad/000.JPG",
+        "kind": "bad",
+        "label": 1,
+        "score": 0.2034904198213057,
+        "map": "anomaly_maps/seed=0/candle/test/bad/000.npy",
+        "cached_pipeline_seconds": 0.09077143669128418,
+        "prediction": "OK"
+      },
+      "case": "AnomalyDINO missed defect",
+      "figure": "figures/case_04_candle_000.png"
+    },
+    {
+      "category": "candle",
+      "image": "candle/test/bad/001.JPG",
+      "truth": 1,
+      "shape": [
+        1168,
+        1284
+      ],
+      "mask": "candle/ground_truth/bad/001.png",
+      "template": {
+        "image": "candle/test/bad/001.JPG",
+        "kind": "bad",
+        "label": 1,
+        "score": 0.7184211015701294,
+        "map": "maps/bad/001.npz",
+        "nearest_reference": "candle/train/good/0023.JPG",
+        "cached_pipeline_seconds": 0.05663754604756832,
+        "prediction": "NG"
+      },
+      "anomalydino": {
+        "image": "candle/test/bad/001.JPG",
+        "kind": "bad",
+        "label": 1,
+        "score": 0.3900710506872697,
+        "map": "anomaly_maps/seed=0/candle/test/bad/001.npy",
+        "cached_pipeline_seconds": 0.08497858047485352,
+        "prediction": "NG"
+      },
+      "case": "Defect detected by both",
+      "figure": "figures/case_05_candle_001.png"
+    }
+  ],
+  "test_exposure": "Labels and predictions inspected for descriptive error selection after fixed-method evaluation; future improvements require independent confirmation."
+}

@@ -1,0 +1,25 @@
+{
+  "settings": 72,
+  "test_exposure": "exploratory; same test set was inspected in earlier baseline error analysis",
+  "seed_sd": "sample standard deviation, ddof=1, over three seed-level six-category means",
+  "image_auroc_delta_by_shot": {
+    "1": 0.11834629629629634,
+    "2": 0.057681481481481556,
+    "4": 0.021887037037037094,
+    "8": -0.01597962962962962
+  },
+  "pixel_auroc_delta_by_shot": {
+    "1": -0.16667925656139826,
+    "2": -0.17296883267133922,
+    "4": -0.1737134586924124,
+    "8": -0.17700357442838677
+  },
+  "table_sha256": {
+    "sketch_paired_per_setting.csv": "8bd853874a7eb82c5bd8f3207dfb99b90d923a5bf486e7414691e92545d2b1fa",
+    "sketch_category_1shot_seed0.csv": "361ec855c474c32a8df2dda217c162cd749c097158c1860456f5ac6f1e5f5df4",
+    "sketch_seed_macro.csv": "44f5f771eeed17f4be98a51750446524f68fc274270566804101885c4fca87b1",
+    "sketch_shot_summary.csv": "b44842e76e59f4413cf62894d65eb82324452b9a73235b9bfefa707de71d386b",
+    "sketch_runtime_comparison.csv": "76354615b7eb7a3e62cfe026a4819d8d4b2f766baf9ac1bd1afb4f419323f298"
+  },
+  "figure": "figures/sketch_vs_rgb_reference_count.png"
+}

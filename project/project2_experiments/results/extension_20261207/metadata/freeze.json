@@ -1,0 +1,49 @@
+{
+  "signature": "51e9d24777d37507aef006613935d53f19f0e127d83e301e07e1b3bae70047d2",
+  "payload": {
+    "code": {
+      "protocol.py": "956d1b20df38e4642be76fd2a2e64baf7b79c4e2b97db1a79f043c351425b42b",
+      "run_sketch.py": "1964f569e58a20216c7bb6d64246846d32d954c17027ad4350fbb9c056ac65c5",
+      "run_experiments.py": "f52cfd4297e1511a96ac75325b577b93cc19d7f54111960de6cc673f7a5769ff",
+      "exact_auc.py": "13594a207d147cf7229827380901d06ad02ca2630d20d4a531aaddb5549751a0",
+      "execution_identity.py": "46920ed73335f7dd12054a15b7c1dd70ebc88d47a158a446131171e4a8cf1703",
+      "resource_monitor.py": "ec8c7aa320d7a8108b40224a5017c855a17e31585d66c4b5f8d76c4856424511",
+      "extension_protocol.py": "a12f91b8ae5448e7136dd6ef29b252edd3a3c01dece135aa282a45d9e326dee9",
+      "run_extension.py": "a88a28b822af1542e1cb132ef02551eca63b1b046b24d6c6d6be66c4fd2c9587",
+      "launch_extension.sh": "18cea52b4f0b773746ad6e36f1a544fb2e06ea12b3f2b009da58f32a8292b4f3"
+    },
+    "model": {
+      "weights_sha256": "b938bf1bc15cd2ec0feacfe3a1bb553fe8ea9ca46a7e1d8d00217f29aef60cd9",
+      "commits": {
+        "AnomalyDINO": "b9d1c2648e3a5247437d4d953d907a8f3d994457",
+        "dinov2": "7764ea0f912e53c92e82eb78a2a1631e92725fc8"
+      },
+      "versions": {
+        "torch": "2.5.1+cu124",
+        "torchvision": "0.20.1+cu124",
+        "numpy": "1.26.4",
+        "scipy": "1.14.1",
+        "scikit-learn": "1.5.2",
+        "pillow": "11.3.0",
+        "opencv-python-headless": "4.11.0.86",
+        "faiss-gpu-cu12": "1.9.0.post1"
+      },
+      "model": "dinov2_vits14",
+      "resolution": 448,
+      "precision": "float32"
+    },
+    "manifests": {
+      "macaroni1": "83169fbf73394f34ddbd1078f1394d5065e3858db3c1368ec1da46c74eb8862c",
+      "macaroni2": "3764dcf8353f2c6302df2d9fa7ea2b9ec9f8eb3216aa89e2b9cbd18a1008f5db",
+      "pcb1": "b9454e0d3fa06f565ce446014339ce195142087e960ad914162c16d7acb7049c",
+      "pcb2": "fa36349ed7485882825c41649286cf7896b960c3a8a303cf0d30ee6520aac75b",
+      "pcb3": "95fe334cdd7e6f2390c63270dc54fefedb7348ed444452b07e7f05e17b03ea5e",
+      "pcb4": "32642fac36bafed20834d354f4a04151fcf1cadf45fb038c4ac898e247a3a9b2"
+    },
+    "references": "136c9e49481a93c3b00f02ad4310fcfaf9110b38db6d4629455afd29c4240086",
+    "protocol": "6fca0aa3dfa9723a0ccc4ffbc2806fcbe673f1201f7cfd8dbe71156a6c725177",
+    "source_split": "a48557e6033318cb90556f706196bc9d247a776a23ea51aecee5a80dd0332995"
+  },
+  "frozen_unix": 1796613879.5670662,
+  "scope": "freeze before this extension run, after prior test exposure"
+}

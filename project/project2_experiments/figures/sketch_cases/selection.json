@@ -1,0 +1,86 @@
+{
+  "fixed_setting": "1-shot seed 0",
+  "selection_after_run_for_error_analysis": true,
+  "test_data_exposure": "All six categories were previously inspected during RGB baseline analysis; these examples are diagnostic, not an independent test set.",
+  "color_scale_max_from_calibration_maps": {
+    "template": 0.9337559938430786,
+    "sketch": 0.9381855726242065
+  },
+  "cases": [
+    {
+      "category": "cashew",
+      "image": "cashew/test/good/484.JPG",
+      "label": 0,
+      "mask": null,
+      "sketch_score": 0.6368563771247864,
+      "sketch_prediction": "NG",
+      "rgb_score": 0.30321112275123596,
+      "rgb_prediction": "OK",
+      "shape": [
+        1176,
+        1274
+      ],
+      "selection_reason": "normal image flagged as NG by sketch"
+    },
+    {
+      "category": "cashew",
+      "image": "cashew/test/bad/047.JPG",
+      "label": 1,
+      "mask": "cashew/ground_truth/bad/047.png",
+      "sketch_score": 0.6110440492630005,
+      "sketch_prediction": "OK",
+      "rgb_score": 0.45598316192626953,
+      "rgb_prediction": "OK",
+      "shape": [
+        1176,
+        1274
+      ],
+      "selection_reason": "defect image missed by sketch"
+    },
+    {
+      "category": "cashew",
+      "image": "cashew/test/bad/088.JPG",
+      "label": 1,
+      "mask": "cashew/ground_truth/bad/088.png",
+      "sketch_score": 0.6730166077613831,
+      "sketch_prediction": "NG",
+      "rgb_score": 0.43276965618133545,
+      "rgb_prediction": "OK",
+      "shape": [
+        1176,
+        1274
+      ],
+      "selection_reason": "defect image flagged as NG by sketch"
+    },
+    {
+      "category": "cashew",
+      "image": "cashew/test/good/377.JPG",
+      "label": 0,
+      "mask": null,
+      "sketch_score": 0.6073337197303772,
+      "sketch_prediction": "OK",
+      "rgb_score": 0.5129051804542542,
+      "rgb_prediction": "OK",
+      "shape": [
+        1176,
+        1274
+      ],
+      "selection_reason": "normal image correctly kept as OK"
+    },
+    {
+      "category": "pipe_fryum",
+      "image": "pipe_fryum/test/bad/001.JPG",
+      "label": 1,
+      "mask": "pipe_fryum/ground_truth/bad/001.png",
+      "sketch_score": 0.3360290825366974,
+      "sketch_prediction": "OK",
+      "rgb_score": 0.6172990202903748,
+      "rgb_prediction": "OK",
+      "shape": [
+        1154,
+        1300
+      ],
+      "selection_reason": "additional defect example from the fixed setting"
+    }
+  ]
+}

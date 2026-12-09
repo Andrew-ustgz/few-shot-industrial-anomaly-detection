@@ -1,0 +1,19 @@
+{
+  "method": "anomalydino",
+  "category": "macaroni1",
+  "shot": 1,
+  "seed": 0,
+  "test_images": 200,
+  "uncached_bank_seconds": 2.419813871383667,
+  "full_test_inference_seconds": 32.22560497978702,
+  "full_inference_mean_seconds": 0.1611280248989351,
+  "native_reconstruction_seconds": 15.55555340507999,
+  "max_abs_score_difference_vs_matrix": 0.0,
+  "peak_process_rss_bytes": 1404637184,
+  "gpu_process_peak_mib_sampled": 2030,
+  "gpu_peak_allocated_bytes": 126327808,
+  "scope": "all test images per category 1-shot seed0, caches disabled; decode through native map and score; exclude map writing and AUROC; bank measured separately",
+  "caches_disabled": true,
+  "resource_scope": "shared sequential benchmark process; after DINO is loaded CPU rows also include its resident memory; timings exclude that idle model",
+  "model_resident_in_process": true
+}

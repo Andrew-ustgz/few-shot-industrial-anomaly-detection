@@ -1,0 +1,136 @@
+{
+  "version": "exposed_extension_v1",
+  "study_type": "exploratory",
+  "test_data_previously_viewed": true,
+  "authorization": "2026-12-07 user confirmed test exposure and requested experiments",
+  "categories": [
+    "macaroni1",
+    "macaroni2",
+    "pcb1",
+    "pcb2",
+    "pcb3",
+    "pcb4"
+  ],
+  "shots": [
+    1,
+    2,
+    4,
+    8
+  ],
+  "seeds": [
+    0,
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9
+  ],
+  "methods": [
+    "template",
+    "sketch",
+    "anomalydino"
+  ],
+  "calibration": "first 100 lexicographically sorted normal training filenames, excluded from references",
+  "sampling": "numpy.default_rng(seed).permutation(sorted remaining filenames)[:shot]; nested across shot",
+  "threshold": "96th ascending calibration score, NG iff raw score strictly greater; ties OK",
+  "algorithms": "reuse frozen protocol.py RGB, run_sketch.py Canny and official AnomalyDINO via run_experiments.dino_run unchanged",
+  "pixel_metric": "all native pixels of all official test images including zero masks for normal images; exact tie-aware float64 CUDA AUROC",
+  "summary": "category equal weight; sample std ddof=1 over reference seeds; paired sketch minus template",
+  "failures": "1-shot seed0; FP largest score-threshold, FN smallest score-threshold; ties path order",
+  "matrix_timing": "DINO frozen feature/PCA caches allowed; matrix timings are cached pipeline costs",
+  "cost_protocol": "all test images per category 1-shot seed0, caches disabled; decode through native map and score; exclude map writing and AUROC; bank measured separately",
+  "inherited_rgb_dino": {
+    "version": "oral_v1",
+    "frozen_before_test_results": true,
+    "authorization_date": "2026-11-09",
+    "categories": [
+      "candle",
+      "capsules",
+      "cashew",
+      "chewinggum",
+      "fryum",
+      "pipe_fryum"
+    ],
+    "shots": [
+      1,
+      2,
+      4,
+      8
+    ],
+    "seeds": [
+      0,
+      1,
+      2
+    ],
+    "reference_selection": "sort normal training filenames; exclude first 20; slice candidates[seed*shots:(seed+1)*shots] as official code",
+    "nested_across_shots": "seed 0 nested; seeds 1 and 2 not generally nested",
+    "geometry": "PIL bicubic resize short edge 448 preserving aspect ratio; top-left crop to multiples of 14; if a reference has a different resulting shape, cv2.INTER_CUBIC resize that reference to the query geometry and clip to [0,1] for template subtraction only",
+    "template": {
+      "rgb_range": [
+        0,
+        1
+      ],
+      "selection": "minimum whole-image mean absolute RGB difference",
+      "pixel_score": "channel-mean absolute difference for selected template",
+      "smoothing": "scipy.ndimage.gaussian_filter sigma=1 in input coordinates; mode=reflect; truncate=4",
+      "image_score": "mean of top max(1,floor(0.01*N)) input-map pixels"
+    },
+    "anomalydino": {
+      "commit": "b9d1c2648e3a5247437d4d953d907a8f3d994457",
+      "model": "dinov2_vits14",
+      "resolution": 448,
+      "preprocess": "agnostic",
+      "reference_augmentation_angles": [
+        0,
+        45,
+        90,
+        135,
+        180,
+        225,
+        270,
+        315
+      ],
+      "mask_reference_images": false,
+      "mask_query_images": true,
+      "distance": "official normalized squared L2 divided by 2",
+      "neighbors": 1,
+      "faiss_location": "GPU exact GpuIndexFlatL2, float32; official GPU branch",
+      "precision": "float32 backbone and FAISS; official float64 output distance map",
+      "image_score": "official mean_top1p on output patch distances, including zeros of masked patches",
+      "pixel_reconstruction": "official dists2map: bilinear resize to original image dimensions, then Gaussian sigma=4 in original coordinates",
+      "rng": "PCA seeded deterministically per feature content; cached PCA output reused without fitting on test labels"
+    },
+    "pixel_evaluation": {
+      "resolution": "each original image's native height and width",
+      "template_upsample": "cv2.INTER_LINEAR from input anomaly map to original dimensions; no additional smoothing",
+      "anomalydino_upsample": "official dists2map",
+      "ground_truth": "native binary mask; all-zero native mask for every normal image",
+      "metric": "exact binary AUROC over all pixels of all test images within each category, without subsampling or per-image normalization; CPU sklearn reference or equivalent float64 CUDA rank computation including ties; first cashew AnomalyDINO setting also cross-checked against sklearn on all native pixels"
+    },
+    "threshold": "np.quantile(calibration image scores, 0.95, method=linear), strictly score>threshold gives NG",
+    "aggregation": "unweighted category mean within each seed; mean and sample standard deviation (ddof=1) across three seeds",
+    "fixed_category_comparison": "1-shot seed 0",
+    "visualization": "1-shot seed 0; each method has one global scale across all displayed images; max scale derived from that method's calibration maps, clipping disclosed; no per-image rescaling",
+    "scope": "Part 1 and Part 2 only; no Part 3; no publication or submission"
+  },
+  "inherited_sketch": {
+    "method": "grayscale Canny edge-map nearest-reference difference",
+    "geometry": "same protocol geometry: PIL bicubic short edge 448, aspect ratio preserved, top-left crop to multiples of 14",
+    "grayscale": "OpenCV COLOR_RGB2GRAY on uint8 RGB",
+    "prefilter": "OpenCV GaussianBlur 5x5, sigmaX=sigmaY=1.0, BORDER_REFLECT_101",
+    "edge_detector": "OpenCV Canny thresholds 50 and 150, apertureSize=3, L2gradient=true",
+    "edge_values": "binary edge pixels 1.0, background 0.0",
+    "shape_mismatch": "resize reference edge map to query geometry using INTER_NEAREST",
+    "reference_selection": "minimum whole-map mean absolute edge-map difference; one global reference per query",
+    "anomaly_map": "pixelwise absolute difference between binary query and selected reference sketch",
+    "smoothing": "scipy.ndimage.gaussian_filter sigma=1, mode=reflect, truncate=4.0 in 448-short-edge input coordinates",
+    "image_score": "mean of highest max(1,floor(0.01*N)) input-map pixels",
+    "calibration": "per-setting 95th percentile of the same 20 normal training calibration images, numpy linear method; NG iff score > threshold",
+    "pixel_evaluation": "exact AUROC on every original-resolution pixel of all normal and anomalous test images; normal masks are all zero; maps resized with INTER_LINEAR",
+    "test_data_was_previously_viewed": true
+  }
+}

@@ -1,0 +1,74 @@
+[
+  {
+    "method": "template",
+    "shot": 1,
+    "complete_seeds": 3,
+    "image_auroc_mean": 0.5316888888888889,
+    "image_auroc_std_ddof1": 0.006457599121945708,
+    "pixel_auroc_mean": 0.7598492501403653,
+    "pixel_auroc_std_ddof1": 0.007667067915193215
+  },
+  {
+    "method": "template",
+    "shot": 2,
+    "complete_seeds": 3,
+    "image_auroc_mean": 0.5628314814814814,
+    "image_auroc_std_ddof1": 0.04451051489495484,
+    "pixel_auroc_mean": 0.765525980142482,
+    "pixel_auroc_std_ddof1": 0.005771648963636185
+  },
+  {
+    "method": "template",
+    "shot": 4,
+    "complete_seeds": 3,
+    "image_auroc_mean": 0.5794425925925926,
+    "image_auroc_std_ddof1": 0.034913486699239035,
+    "pixel_auroc_mean": 0.7655047289931832,
+    "pixel_auroc_std_ddof1": 0.0038819804052256826
+  },
+  {
+    "method": "template",
+    "shot": 8,
+    "complete_seeds": 3,
+    "image_auroc_mean": 0.608,
+    "image_auroc_std_ddof1": 0.003866874196218787,
+    "pixel_auroc_mean": 0.7690837714011337,
+    "pixel_auroc_std_ddof1": 0.0039973871088169865
+  },
+  {
+    "method": "anomalydino",
+    "shot": 1,
+    "complete_seeds": 3,
+    "image_auroc_mean": 0.9460796296296295,
+    "image_auroc_std_ddof1": 0.010278090585830317,
+    "pixel_auroc_mean": 0.9776257129089925,
+    "pixel_auroc_std_ddof1": 0.0007412928637131899
+  },
+  {
+    "method": "anomalydino",
+    "shot": 2,
+    "complete_seeds": 3,
+    "image_auroc_mean": 0.9532537037037035,
+    "image_auroc_std_ddof1": 0.005686092339255087,
+    "pixel_auroc_mean": 0.9792475183462934,
+    "pixel_auroc_std_ddof1": 0.0008037121541208777
+  },
+  {
+    "method": "anomalydino",
+    "shot": 4,
+    "complete_seeds": 3,
+    "image_auroc_mean": 0.9615185185185186,
+    "image_auroc_std_ddof1": 0.0049120107689456845,
+    "pixel_auroc_mean": 0.980932513003636,
+    "pixel_auroc_std_ddof1": 0.0003199447443308556
+  },
+  {
+    "method": "anomalydino",
+    "shot": 8,
+    "complete_seeds": 3,
+    "image_auroc_mean": 0.9661574074074074,
+    "image_auroc_std_ddof1": 0.00697995660722057,
+    "pixel_auroc_mean": 0.9820790124691055,
+    "pixel_auroc_std_ddof1": 0.0002394283266750937
+  }
+]
