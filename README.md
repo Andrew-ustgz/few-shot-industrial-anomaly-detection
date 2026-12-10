@@ -1,8 +1,8 @@
 # Few-Shot Industrial Anomaly Detection
 
-AIAA 3201 Project 2 的代码与实验记录。本项目在 VisA 数据集上对比了 RGB 模板差分、Sketch 边缘比较和官方 AnomalyDINO 三种方法，研究正常参考图数量（shot 数）对异常识别、缺陷定位与 OK/NG 判定的影响。
+AIAA 3201 Project 2 的代码与实验记录。本项目在 VisA 数据集上对比了 RGB 模板差分、Sketch 边缘比较和官方 AnomalyDINO 三种方法，以 Sketch 表示对照为主要探索，研究参考预算、表示与评分对异常识别、缺陷定位和 OK/NG 判定的影响；另完成固定 3×3 局部池化的 AnomalyDINO 评分对照。
 
-[报告材料](project/material/00_README.md) · [实验报告](project/project2_experiments/ORAL_EXPERIMENT_RESULTS.md) · [基线分析](project/project2_experiments/BENCHMARK_DIAGNOSIS.md) · [文献阅读矩阵](project/papers/LITERATURE_READING_MATRIX.md)
+[局部池化复现](project/project2_experiments/SPATIAL_POOLING.md) · [早期报告材料](project/material/00_README.md) · [实验报告](project/project2_experiments/ORAL_EXPERIMENT_RESULTS.md) · [基线分析](project/project2_experiments/BENCHMARK_DIAGNOSIS.md) · [文献阅读矩阵](project/papers/LITERATURE_READING_MATRIX.md)
 
 ## 方法概述
 
@@ -11,12 +11,13 @@ AIAA 3201 Project 2 的代码与实验记录。本项目在 VisA 数据集上对
 | RGB 模板差分 | 选取全图 RGB L1 距离最近的正常参考图作为模板，计算局部像素差异并聚合为异常分数。 |
 | Sketch 边缘比较 | 使用固定参数的 Canny 算子提取边缘，比较待测图与最近正常参考图的边缘差异。 |
 | 官方 AnomalyDINO | 基于冻结的 DINOv2 提取特征，通过参考 patch 检索计算异常分数。 |
+| AnomalyDINO 局部池化 | 保持特征、参考和热图不变，以最高有效 3×3 patch 窗口均值替换图像评分，并与官方 Top1% 和单点 Max 对照。 |
 
-三种方法均以少量正常参考图和待测产品图作为输入，输出图像级异常分数与像素级热图。OK/NG 判定阈值由各方法在正常校准集上的分数确定；AUROC 衡量排序能力，阈值决定实际判定结果，评估时两者分开讨论。
+三个基础检测器均以少量正常参考图和待测产品图作为输入，输出图像级异常分数与像素级热图。OK/NG 判定阈值由各方法在正常校准集上的分数确定；AUROC 衡量排序能力，阈值决定实际判定结果，评估时两者分开讨论。
 
 ## 实验结果
 
-课程实验覆盖 6 个类别（candle、capsules、cashew、chewinggum、fryum、pipe_fryum），包含 1/2/4/8-shot 与 seed 0/1/2。RGB 与 AnomalyDINO 共完成 144 组配置，另有 72 组 Sketch 配置的汇总表与案例图。
+课程实验覆盖 6 个类别（candle、capsules、cashew、chewinggum、fryum、pipe_fryum），包含 1/2/4/8-shot 与参考设置 0/1/2。课程参考设置沿用官方排序连续切片，具体名单已保存，不是三次独立随机抽样。RGB 与 AnomalyDINO 共完成 144 组配置，另有 72 组 Sketch 配置的汇总表与案例图。
 
 扩展实验覆盖其余 6 个类别（macaroni1、macaroni2、pcb1、pcb2、pcb3、pcb4），采用相同的四档 shot 设置与 seed 0–9，三方法共完成 720 组配置及 18 项无缓存推理耗时测试。下表仅汇报扩展 6 类的结果（AUROC 单位为 %，取 6 类等权、10 组随机种子的均值；箭头表示 1-shot 到 8-shot 的变化）：
 
@@ -31,11 +32,24 @@ AIAA 3201 Project 2 的代码与实验记录。本项目在 VisA 数据集上对
 在扩展 6 类上，Sketch 的平均 Image AUROC 和 Pixel AUROC 均低于 RGB。从 1-shot 到 8-shot，Sketch 的 Image AUROC 从 40.42% 降至 39.27%，Pixel AUROC 从 77.41% 小幅升至 77.80%。AnomalyDINO 的两项 AUROC 均高于 RGB 和 Sketch，但较高的 Pixel AUROC 仍不足以保证整图 OK/NG 判定可靠。具体阈值误差分析见[报告材料](project/material/08_Experimental_Results.md)。
 
 > [!NOTE]
-> 测试图像和标签已用于前期的错误分析，因此 Sketch 与扩展实验的结果仅作探索性对比。课程实验使用 20 张正常校准图，扩展实验使用 100 张，两者的参考集抽样与重复次数不同，结果分开报告。Sketch 方法已实现，新的 AnomalyDINO 改进、最终课程报告及演示仍待完成。
+> 测试图像和标签已用于前期的错误分析，因此 Sketch 与扩展实验的结果仅作探索性对比。课程实验使用 20 张正常校准图，扩展实验使用 100 张，两者的参考集抽样与重复次数不同，结果分开报告。Sketch 与 AnomalyDINO 局部池化对照均已完成，最终课程 PDF 已定稿。局部池化只在课程六类评估，未在扩展六类验证。此次提交按要求将演示视频或项目页列为可选，当前不提供独立演示。中文 `project/material/` 保留为早期草稿，其中未实施 Part 3 的叙述已过时；最新方法和结果以本页及局部池化复现说明为准。
+
+## Part 3 局部池化结果与复现
+
+固定 3×3 局部窗口只修改 AnomalyDINO 图像评分，沿用课程六类全部 72 个参考设置；三个评分共 216 项结果已在原实验完成，本次公开代码与复现说明。1/2/4/8-shot 的官方 Image AUROC 为 94.61/95.33/96.15/96.62%，局部池化为 94.77/95.71/96.44/96.86%。8-shot 漏检率从 9.39% 降到 7.61%，误报率从 15.96% 升到 19.41%；这是操作点取舍，不代表固定误报率下可靠性提升。像素热图和 Pixel AUROC 保持不变。
+
+从仓库根目录可直接运行评分与回放测试，无需数据、GPU 或 patch 缓存：
+
+```sh
+cd project/project2_experiments
+python -m unittest test_spatial_scoring
+```
+
+测试使用合成数据，不等于重现正式指标。独立复算正式指标需要自己的回放输出或本地原归档，重新从 patch 图计算评分需要恢复未上传的缓存；本次没有公开逐图空间池化结果归档。方法定义、缓存生成及回放命令、完整路径成本口径见[局部池化复现说明](project/project2_experiments/SPATIAL_POOLING.md)。最终报告的重点是 Sketch 假设的检验及其失效条件，局部池化作为补充评分探索。
 
 ## 仓库结构与内容
 
-实验代码、冻结协议、参考集清单、统计表和案例图位于 [project/project2_experiments](project/project2_experiments/)，最新中文报告草稿位于 [project/material](project/material/00_README.md)。课程实验 RGB 与 AnomalyDINO 的全部 144 组 `metrics.json`、`scores.json`、`selection.json` 已从原归档恢复；扩展实验三方法的全部 720 组记录位于 [extension_20261207](project/project2_experiments/results/extension_20261207/)。
+实验代码、冻结协议、参考集清单、统计表和案例图位于 [project/project2_experiments](project/project2_experiments/)，早期中文报告草稿位于 [project/material](project/material/00_README.md)。课程实验 RGB 与 AnomalyDINO 的全部 144 组 `metrics.json`、`scores.json`、`selection.json` 已从原归档恢复；扩展实验三方法的全部 720 组记录位于 [extension_20261207](project/project2_experiments/results/extension_20261207/)。
 
 [研究计划](project/PROJECT2_PLAN.md) 与 [历史交接记录](project/PROJECT2_STATUS.md) 保留了各阶段状态；早期记录中的待办事项以最新进展及本页为准。
 
